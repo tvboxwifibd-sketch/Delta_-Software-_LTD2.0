@@ -41,7 +41,7 @@ h1,h2,h3,h4{line-height:1.28;font-weight:700;letter-spacing:-.015em}
 .sec.alt{background:var(--white)}
 .sec.dark{background:linear-gradient(160deg,var(--blue-x),var(--blue) 62%,#1B5AB8);color:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.16em;
-  text-transform:uppercase;color:var(--blue);background:var(--blue-soft);border:1px solid #D3E1FA;
+  text-transform:uppercase;color:var(--blue);background:var(--blue-soft);border:1px solid var(--c-d3e1fa);
   padding:7px 15px;border-radius:100px;margin-bottom:18px}
 .sec.dark .eyebrow{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.22)}
 .sec-head{text-align:center;max-width:730px;margin:0 auto 58px}
@@ -61,8 +61,8 @@ h1,h2,h3,h4{line-height:1.28;font-weight:700;letter-spacing:-.015em}
 .btn-blue{background:linear-gradient(135deg,var(--blue),var(--blue-l));color:#fff;box-shadow:0 10px 26px rgba(20,72,156,.28)}
 .btn-blue:hover{transform:translateY(-3px);box-shadow:0 16px 38px rgba(20,72,156,.38)}
 .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1.6px solid rgba(255,255,255,.42);backdrop-filter:blur(6px)}
-.btn-ghost:hover{background:#fff;color:var(--blue);transform:translateY(-3px)}
-.btn-line{background:#fff;color:var(--blue);border:1.6px solid var(--line);box-shadow:var(--sh-s)}
+.btn-ghost:hover{background:var(--white);color:var(--blue);transform:translateY(-3px)}
+.btn-line{background:var(--white);color:var(--blue);border:1.6px solid var(--line);box-shadow:var(--sh-s)}
 .btn-line:hover{border-color:var(--blue);color:var(--blue-d);transform:translateY(-3px);box-shadow:var(--sh)}
 .btn-sm{padding:11px 20px;font-size:14px}
 .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.32),transparent 70%);
@@ -92,23 +92,23 @@ header.scrolled .nav{min-height:64px}
 .brand-txt strong{display:block;font-size:16.5px;color:var(--blue-d);line-height:1.2;letter-spacing:-.01em}
 .brand-txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:.11em;text-transform:uppercase;font-weight:600}
 .menu{display:flex;align-items:center;gap:3px}
-.menu a{position:relative;padding:9px 13px;border-radius:10px;font-size:15px;font-weight:600;color:#2B3A50;transition:color .2s,background .2s}
+.menu a{position:relative;padding:9px 13px;border-radius:10px;font-size:15px;font-weight:600;color:var(--c-2b3a50);transition:color .2s,background .2s}
 .menu a::after{content:"";position:absolute;left:13px;right:13px;bottom:4px;height:2.5px;border-radius:2px;
   background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .32s var(--ease)}
 .menu a:hover{color:var(--blue)}
 .menu a:hover::after{transform:scaleX(1)}
 .nav-cta{display:flex;align-items:center;gap:10px}
-.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--white);align-items:center;justify-content:center}
 .burger span{display:block;width:19px;height:2px;background:var(--blue-d);border-radius:2px;position:relative;transition:transform .3s,opacity .3s}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:19px;height:2px;background:var(--blue-d);border-radius:2px;transition:transform .3s}
 .burger span::before{top:-6px}.burger span::after{top:6px}
 body.mnav .burger span{transform:rotate(45deg)}
 body.mnav .burger span::before{transform:translateY(6px) rotate(-90deg)}
 body.mnav .burger span::after{opacity:0}
-.mobile-menu{display:none;border-top:1px solid var(--line);background:#fff;padding:10px 0 18px;
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--white);padding:10px 0 18px;
   max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
 body.mnav .mobile-menu{max-height:70vh;overflow:auto}
-.mobile-menu a{display:block;padding:12px 22px;font-weight:600;border-bottom:1px solid #F1F5FB}
+.mobile-menu a{display:block;padding:12px 22px;font-weight:600;border-bottom:1px solid var(--c-f1f5fb)}
 .mobile-menu a:last-child{border:0}
 .mobile-menu .mm-cta{padding:14px 22px 0;display:flex;gap:10px;flex-wrap:wrap}
 
@@ -182,11 +182,11 @@ body.mnav .mobile-menu{max-height:70vh;overflow:auto}
 /* ---------- cards / grids ---------- */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-l);padding:34px 30px;box-shadow:var(--sh-s);
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r-l);padding:34px 30px;box-shadow:var(--sh-s);
   transition:transform .35s var(--ease),box-shadow .35s,border-color .3s;position:relative;overflow:hidden}
-.card:hover{transform:translateY(-8px);box-shadow:var(--sh-l);border-color:#C9DBF7}
+.card:hover{transform:translateY(-8px);box-shadow:var(--sh-l);border-color:var(--c-c9dbf7)}
 .card .ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-bottom:20px;
-  background:linear-gradient(135deg,var(--blue-soft),#DCE9FC);color:var(--blue);transition:transform .4s var(--ease),background .3s}
+  background:linear-gradient(135deg,var(--blue-soft),var(--c-dce9fc));color:var(--blue);transition:transform .4s var(--ease),background .3s}
 .card:hover .ico{transform:rotate(-7deg) scale(1.08);background:linear-gradient(135deg,var(--blue),var(--blue-l));color:#fff}
 .card h3{font-size:20px;margin-bottom:10px}
 .card p{color:var(--muted);font-size:15px;margin-bottom:18px}
@@ -199,9 +199,9 @@ body.mnav .mobile-menu{max-height:70vh;overflow:auto}
 
 /* ---------- packages ---------- */
 .pkgs{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.pkg{position:relative;background:#fff;border:1.6px solid var(--line);border-radius:var(--r-l);padding:30px 24px 26px;
+.pkg{position:relative;background:var(--white);border:1.6px solid var(--line);border-radius:var(--r-l);padding:30px 24px 26px;
   display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s,border-color .3s;overflow:hidden}
-.pkg:hover{transform:translateY(-9px);box-shadow:var(--sh-l);border-color:#BFD5F6}
+.pkg:hover{transform:translateY(-9px);box-shadow:var(--sh-l);border-color:var(--c-bfd5f6)}
 .pkg.hot{border-color:var(--blue);box-shadow:0 20px 50px rgba(20,72,156,.16)}
 .pkg.hot::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;
   background:linear-gradient(135deg,var(--blue),transparent 42%,var(--red));
@@ -219,7 +219,7 @@ body.mnav .mobile-menu{max-height:70vh;overflow:auto}
 .pkg .price b{font-size:27px;color:var(--ink);letter-spacing:-.02em}
 .pkg .price span{font-size:13px;color:var(--muted);font-weight:600}
 .pkg ul{list-style:none;display:grid;gap:9px;margin-bottom:22px;flex:1}
-.pkg li{display:flex;gap:9px;font-size:13.8px;color:#31445E;align-items:flex-start}
+.pkg li{display:flex;gap:9px;font-size:13.8px;color:var(--c-31445e);align-items:flex-start}
 .pkg li svg{color:var(--ok);flex:0 0 auto;margin-top:3px}
 .pkg .btn{width:100%}
 .pkg-note{text-align:center;color:var(--muted);font-size:13.5px;margin-top:26px}
@@ -258,20 +258,20 @@ body.mnav .mobile-menu{max-height:70vh;overflow:auto}
 
 /* ---------- coverage ---------- */
 .cov-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
-.cov-box{background:#fff;border:1px solid var(--line);border-radius:var(--r-l);padding:32px;box-shadow:var(--sh)}
+.cov-box{background:var(--white);border:1px solid var(--line);border-radius:var(--r-l);padding:32px;box-shadow:var(--sh)}
 .cov-box label{font-size:13.5px;font-weight:700;color:var(--muted);display:block;margin-bottom:9px}
 .cov-input{display:flex;gap:10px;flex-wrap:wrap}
 .cov-input input{flex:1;min-width:190px;padding:14px 18px;border-radius:12px;border:1.6px solid var(--line);
-  font-family:inherit;font-size:15px;transition:border-color .2s,box-shadow .2s;background:#FBFDFF;color:var(--ink)}
+  font-family:inherit;font-size:15px;transition:border-color .2s,box-shadow .2s;background:var(--c-fbfdff);color:var(--ink)}
 .cov-input input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(20,72,156,.11)}
 .cov-result{margin-top:16px;font-size:14.5px;font-weight:600;min-height:26px;display:flex;align-items:center;gap:8px;
   opacity:0;transform:translateY(-6px);transition:opacity .3s,transform .3s}
 .cov-result.show{opacity:1;transform:none}
 .cov-result.ok{color:var(--ok)}.cov-result.no{color:var(--red)}
 .area-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.area-tags span{font-size:12.5px;background:var(--blue-soft);color:var(--blue-d);border:1px solid #D3E1FA;
+.area-tags span{font-size:12.5px;background:var(--blue-soft);color:var(--blue-d);border:1px solid var(--c-d3e1fa);
   padding:5px 12px;border-radius:100px;font-weight:600}
-.cov-map{position:relative;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);background:#EAF1FC;aspect-ratio:4/3.2}
+.cov-map{position:relative;border-radius:var(--r-l);overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh);background:var(--c-eaf1fc);aspect-ratio:4/3.2}
 .cov-map svg{width:100%;height:100%}
 .ping{fill:var(--red);animation:ping 2.6s ease-out infinite;transform-origin:center}
 .ping.d2{animation-delay:.9s}.ping.d3{animation-delay:1.7s}
@@ -283,9 +283,9 @@ body.mnav .mobile-menu{max-height:70vh;overflow:auto}
 /* ---------- payment ---------- */
 .pay-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
 .steps{display:grid;gap:16px;counter-reset:s}
-.step{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;
+.step{display:flex;gap:16px;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;
   transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
-.step:hover{transform:translateX(6px);box-shadow:var(--sh);border-color:#C9DBF7}
+.step:hover{transform:translateX(6px);box-shadow:var(--sh);border-color:var(--c-c9dbf7)}
 .step .n{flex:0 0 auto;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-weight:800;font-size:14.5px;
   background:linear-gradient(135deg,var(--blue),var(--blue-l));color:#fff}
 .step b{display:block;font-size:15.5px;margin-bottom:2px}
@@ -304,12 +304,12 @@ body.mnav .mobile-menu{max-height:70vh;overflow:auto}
 .pay-secure{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#A9C6F0;margin-top:16px;justify-content:center}
 
 /* ---------- reviews ---------- */
-.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r-l);padding:32px 28px;box-shadow:var(--sh-s);
+.rev{background:var(--white);border:1px solid var(--line);border-radius:var(--r-l);padding:32px 28px;box-shadow:var(--sh-s);
   position:relative;transition:transform .35s var(--ease),box-shadow .35s}
 .rev:hover{transform:translateY(-7px);box-shadow:var(--sh-l)}
 .rev .q{position:absolute;top:14px;right:22px;font-size:62px;line-height:1;color:var(--blue-soft);font-family:Georgia,serif}
 .rev .stars{display:flex;gap:3px;margin-bottom:14px;color:#F59E0B}
-.rev p{font-size:14.8px;color:#31445E;margin-bottom:22px;position:relative;z-index:1}
+.rev p{font-size:14.8px;color:var(--c-31445e);margin-bottom:22px;position:relative;z-index:1}
 .rev .who{display:flex;align-items:center;gap:12px}
 .rev .av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;
   background:linear-gradient(135deg,var(--blue),var(--blue-l));font-size:16px}
@@ -318,8 +318,8 @@ body.mnav .mobile-menu{max-height:70vh;overflow:auto}
 
 /* ---------- faq ---------- */
 .faq{max-width:840px;margin:0 auto;display:grid;gap:12px}
-details{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh-s);overflow:hidden;transition:border-color .25s,box-shadow .25s}
-details[open]{border-color:#BFD5F6;box-shadow:var(--sh)}
+details{background:var(--white);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh-s);overflow:hidden;transition:border-color .25s,box-shadow .25s}
+details[open]{border-color:var(--c-bfd5f6);box-shadow:var(--sh)}
 summary{list-style:none;cursor:pointer;padding:19px 22px;font-weight:700;font-size:15.5px;display:flex;justify-content:space-between;gap:16px;align-items:center}
 summary::-webkit-details-marker{display:none}
 summary .pm{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--blue-soft);color:var(--blue);
@@ -379,14 +379,14 @@ footer li a:hover{color:#fff;padding-left:5px}
 /* ---------- branch manager — big footer feature ---------- */
 .mgrf{position:relative;overflow:hidden;padding:100px 0 112px;
   background:radial-gradient(900px 480px at 88% 6%,rgba(42,107,214,.13),transparent 62%),
-             linear-gradient(180deg,#fff 0%,#EDF4FD 100%)}
+             linear-gradient(180deg,var(--white) 0%,var(--c-edf4fd) 100%)}
 .mgrf::before{content:"";position:absolute;left:-130px;bottom:-150px;width:430px;height:430px;border-radius:50%;
   background:radial-gradient(circle,rgba(227,30,36,.15),transparent 68%);pointer-events:none}
 .mgrf .inner{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);
   gap:72px;align-items:center}
 .mgrf-photo{position:relative}
-.mgrf-frame{position:relative;border-radius:34px;overflow:hidden;aspect-ratio:4/5;border:9px solid #fff;
-  box-shadow:0 44px 100px rgba(11,27,51,.3);background:#EAF1FC}
+.mgrf-frame{position:relative;border-radius:34px;overflow:hidden;aspect-ratio:4/5;border:9px solid var(--white);
+  box-shadow:0 44px 100px rgba(11,27,51,.3);background:var(--c-eaf1fc)}
 .mgrf-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 9%;transform:scale(1.01);
   transition:transform 1.2s var(--ease)}
 .mgrf-photo:hover .mgrf-frame img{transform:scale(1.06)}
@@ -404,23 +404,23 @@ footer li a:hover{color:#fff;padding-left:5px}
 .mgrf-deco2{position:absolute;right:-22px;bottom:-22px;width:58%;height:58%;border-radius:34px;z-index:0;
   background:linear-gradient(135deg,var(--blue),var(--blue-l));opacity:.14}
 .mgrf-chip{position:absolute;top:20px;right:-26px;z-index:3;display:flex;align-items:center;gap:8px;
-  background:#fff;border:1px solid var(--line);border-radius:100px;padding:10px 18px;font-size:13px;
+  background:var(--white);border:1px solid var(--line);border-radius:100px;padding:10px 18px;font-size:13px;
   font-weight:800;color:var(--blue-d);box-shadow:var(--sh);animation:floaty 6.5s ease-in-out infinite}
 .mgrf-chip svg{color:var(--red)}
 .mgrf-copy h2{font-size:clamp(28px,3.9vw,45px);margin-bottom:8px;letter-spacing:-.025em}
 .mgrf-copy .role{color:var(--red);font-weight:800;font-size:15.5px;margin-bottom:18px}
-.mgrf-copy p.body{color:#38495F;font-size:16.5px;margin-bottom:24px;max-width:560px}
+.mgrf-copy p.body{color:var(--c-38495f);font-size:16.5px;margin-bottom:24px;max-width:560px}
 .mgrf-facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:26px}
-.mgrf-facts li{display:flex;gap:11px;align-items:flex-start;background:#fff;border:1px solid var(--line);
-  border-radius:15px;padding:14px 16px;font-size:14px;color:#31445E;box-shadow:var(--sh-s);
+.mgrf-facts li{display:flex;gap:11px;align-items:flex-start;background:var(--white);border:1px solid var(--line);
+  border-radius:15px;padding:14px 16px;font-size:14px;color:var(--c-31445e);box-shadow:var(--sh-s);
   transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
-.mgrf-facts li:hover{transform:translateY(-3px);border-color:#C9DBF7;box-shadow:var(--sh)}
+.mgrf-facts li:hover{transform:translateY(-3px);border-color:var(--c-c9dbf7);box-shadow:var(--sh)}
 .mgrf-facts svg{flex:0 0 auto;color:var(--blue);margin-top:2px}
 .mgrf-facts b{display:block;font-size:14.6px;color:var(--ink);line-height:1.35}
 .mgrf-facts small{color:var(--muted);font-size:12px}
 .mgrf-cta{display:flex;gap:11px;flex-wrap:wrap}
-.mgrf-quote{margin-top:26px;padding:20px 24px;border-left:3px solid var(--red);background:#fff;
-  border-radius:0 18px 18px 0;box-shadow:var(--sh-s);font-size:15.4px;color:#31445E;font-style:italic}
+.mgrf-quote{margin-top:26px;padding:20px 24px;border-left:3px solid var(--red);background:var(--white);
+  border-radius:0 18px 18px 0;box-shadow:var(--sh-s);font-size:15.4px;color:var(--c-31445e);font-style:italic}
 .mgrf-quote b{display:block;margin-top:10px;font-size:13.2px;color:var(--blue);font-weight:800;font-style:normal}
 /* ---------- reveal ---------- */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
@@ -480,6 +480,111 @@ footer li a:hover{color:#fff;padding-left:5px}
   .oc2{bottom:6%;right:-2%}
   .orbit-chip{font-size:11.5px;padding:7px 12px}
 }
+
+/* ==== delta i18n+theme (generated) ==== */
+:root{--c-fbfdff:#fbfdff;--c-edf4fd:#edf4fd;--c-eaf1fc:#eaf1fc;--c-dce9fc:#dce9fc;--c-f1f5fb:#f1f5fb;--c-d3e1fa:#d3e1fa;--c-c9dbf7:#c9dbf7;--c-bfd5f6:#bfd5f6;--c-c7dafb:#c7dafb;--c-2b3a50:#2b3a50;--c-31445e:#31445e;--c-38495f:#38495f;}
+:root[data-theme="dark"]{
+  --bg:#080F1B; --ink:#E7EEFA; --muted:#94A8C4; --line:#22314A;
+  --white:#0F1A2C; --blue-soft:#12233C; --red-soft:#2A161B;
+  --sh-s:0 2px 10px rgba(0,0,0,.45);
+  --sh:0 14px 40px rgba(0,0,0,.55);
+  --sh-l:0 30px 80px rgba(0,0,0,.65);
+  --c-fbfdff:#0E1828;--c-edf4fd:#101C2F;--c-eaf1fc:#132139;--c-dce9fc:#16243C;--c-f1f5fb:#101B2E;--c-d3e1fa:#25384F;--c-c9dbf7:#25384F;--c-bfd5f6:#28405C;--c-c7dafb:#28405C;--c-2b3a50:#C6D4E8;--c-31445e:#C6D4E8;--c-38495f:#C6D4E8;
+}
+:root[data-theme="dark"] body{background:radial-gradient(1200px 600px at 80% -8%,#0D2038,#080F1B 65%) no-repeat,#080F1B}
+:root[data-theme="dark"] header#hdr{background:rgba(9,17,30,.92);box-shadow:0 1px 0 var(--line)}
+:root[data-theme="dark"] .mobile-menu{background:#0B1728}
+:root[data-theme="dark"] .burger span,
+:root[data-theme="dark"] .burger span::before,
+:root[data-theme="dark"] .burger span::after{background:var(--ink)}
+:root[data-theme="dark"] img{filter:none}
+:root[data-theme="dark"] .btn-line{color:#8FBBFF;border-color:#2C4260}
+:root[data-theme="dark"] .btn-line:hover{color:#fff;border-color:#8FBBFF}
+:root[data-theme="dark"] .ico{background:linear-gradient(135deg,#16243C,#1E3352);color:#8FBBFF}
+:root[data-theme="dark"] .card:hover .ico{background:linear-gradient(135deg,var(--blue),#3E86F0);color:#fff}
+:root[data-theme="dark"] .sec.dark{background:linear-gradient(160deg,#061733,#0E2E5C 62%,#14489C)}
+:root[data-theme="dark"] .mgrf{background:radial-gradient(900px 480px at 88% 6%,rgba(42,107,214,.20),transparent 62%),linear-gradient(180deg,#0A1424 0%,#0D1B2E)}
+:root[data-theme="dark"] .mgrf-plate{background:rgba(10,20,36,.94);border:1px solid var(--line)}
+:root[data-theme="dark"] .mgrf-plate b{color:#EAF1FB}
+:root[data-theme="dark"] .mgrf-plate span{color:#9FB4D0}
+:root[data-theme="dark"] .brand-txt strong{color:#E9F0FB}
+:root[data-theme="dark"] .brand-txt span{color:#8FA5C2}
+:root[data-theme="dark"] .sec:not(.dark) .eyebrow{color:#8CBCFF}
+:root[data-theme="dark"] .blue,
+:root[data-theme="dark"] .pkg .spd,
+:root[data-theme="dark"] .card .more,
+:root[data-theme="dark"] .pkg-note a,
+:root[data-theme="dark"] .mgrf-quote b,
+:root[data-theme="dark"] .area-tags span{color:#7FB0FF}
+:root[data-theme="dark"] .area-tags span{background:#15243C;border-color:#243752}
+:root[data-theme="dark"] .pkg.hot{border-color:#3E86F0;box-shadow:0 20px 50px rgba(62,134,240,.20)}
+:root[data-theme="dark"] .cov-map{background:#101C2F}
+:root[data-theme="dark"] #mGrad stop:first-child{stop-color:#0E1B2E}
+:root[data-theme="dark"] #mGrad stop:last-child{stop-color:#14263F}
+:root[data-theme="dark"] .cov-map svg g[stroke="#C6D9F5"]{stroke:#20334D}
+:root[data-theme="dark"] .cov-map svg text[fill="#5A6B84"]{fill:#93A7C2}
+:root[data-theme="dark"] .cov-map svg text[fill="#14489C"]{fill:#7FB0FF}
+:root[data-theme="dark"] .cov-legend{background:rgba(12,22,38,.92);color:#DCE7F6}
+
+/* ---- language + theme control cluster ---- */
+.ctl{display:flex;align-items:center;gap:8px}
+.seg{display:flex;align-items:center;gap:2px;background:var(--c-f1f5fb);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{font-size:12.5px;font-weight:700;line-height:1;padding:6px 10px;border-radius:999px;color:var(--muted);transition:background .18s,color .18s,box-shadow .18s}
+.seg button:hover{color:var(--blue)}
+.seg button[aria-pressed="true"]{background:var(--white);color:var(--blue);box-shadow:var(--sh-s)}
+:root[data-theme="dark"] .seg{background:#0B1728}
+:root[data-theme="dark"] .seg button[aria-pressed="true"]{background:var(--blue);color:#fff;box-shadow:none}
+:root[data-theme="dark"] .seg button:hover{color:#7FB0FF}
+.tbtn{width:37px;height:37px;border-radius:50%;border:1px solid var(--line);background:var(--white);display:grid;place-items:center;color:var(--ink);transition:border-color .18s,color .18s,transform .18s}
+.tbtn:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-1px)}
+:root[data-theme="dark"] .tbtn:hover{color:#FFD166;border-color:#FFD166}
+.ctl-mm{margin-top:12px;width:100%;justify-content:flex-start}
+
+/* ---- new connection request form ---- */
+.con-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.85fr);gap:26px;align-items:start}
+.con-form{background:var(--white);border:1px solid var(--line);border-radius:var(--r-l);padding:28px;box-shadow:var(--sh)}
+.con-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.con-form label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:14px}
+.con-form label i{color:var(--red);font-style:normal}
+.con-form label em{font-style:normal;font-weight:600;opacity:.8}
+.con-form input,.con-form select,.con-form textarea{width:100%;margin-top:7px;padding:13px 15px;border-radius:12px;border:1.6px solid var(--line);background:var(--c-fbfdff);color:var(--ink);font-family:inherit;font-size:15px;font-weight:600;transition:border-color .2s,box-shadow .2s}
+.con-form textarea{resize:vertical;line-height:1.55}
+.con-form input::placeholder,.con-form textarea::placeholder{font-weight:500;color:var(--muted);opacity:.9}
+.con-form input:focus,.con-form select:focus,.con-form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(20,72,156,.11)}
+.con-form input.bad{border-color:var(--red);box-shadow:0 0 0 4px rgba(227,30,36,.10)}
+.con-err{display:none;margin:-4px 0 12px;font-size:13.5px;font-weight:700;color:var(--red)}
+.con-err.show{display:block}
+.con-acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.con-acts-col{flex-direction:column;align-items:stretch}
+.con-acts .btn{justify-content:center}
+.con-note{margin-top:14px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.con-card{background:linear-gradient(150deg,#07204C,#14489C 72%);color:#fff;border-radius:var(--r-l);padding:26px;box-shadow:var(--sh-l)}
+.con-tick{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;color:#6FE3B0;margin-bottom:14px}
+.con-card>b{font-size:17px}
+.con-ref{font-size:13px;color:#BFD4F5;margin-top:6px}
+.con-ref span{color:#fff;font-weight:800}
+.con-sum{margin-top:10px;font-size:14px;color:#DCE9FC}
+.con-card .btn-line{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.40)}
+.con-card .btn-line:hover{background:rgba(255,255,255,.18);color:#fff;border-color:#fff}
+.con-card .con-note{color:#C7DAFB}
+.con-perks{list-style:none;margin-top:18px;display:grid;gap:10px;padding:0}
+.con-perks li{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 15px;box-shadow:var(--sh-s)}
+.con-perks svg{color:var(--ok);flex:0 0 auto;margin-top:3px}
+body.has-chat .float{right:auto;left:18px;bottom:20px}
+body.has-chat .float a,body.has-chat .float button{box-shadow:var(--sh)}
+@media(max-width:720px){body.has-chat .float{display:none}}   /* the chat bubble covers support on phones */
+@media(max-width:980px){.con-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.con-row{grid-template-columns:1fr}}
+:root[lang="en"] .menu{gap:1px}
+:root[lang="en"] .menu a{font-size:13px;padding:9px 7px;white-space:nowrap;letter-spacing:-.005em}
+:root[lang="en"] .hero h1{text-wrap:balance}
+:root[lang="en"] .btn{letter-spacing:0}
+:root[lang="en"] .brand-txt span{font-size:10px;letter-spacing:.045em}
+@media(max-width:1180px){:root[lang="en"] .menu a{font-size:12px;padding:9px 5px}}
+@media(max-width:720px){.tb-right>.ctl{display:none}}
+@media(min-width:721px){.ctl-mm{display:none}}
+:root[lang="en"] .tb-right>.ctl .seg button{padding:5px 8px}
+/* ==== end delta i18n+theme ==== */
 </style>
 </head>
 <body>
@@ -487,9 +592,9 @@ footer li a:hover{color:#fff;padding-left:5px}
 <div class="topbar">
   <div class="wrap">
     <div class="tb-left">
-      <a href="tel:01719394430">
+      <a href="tel:+8809638486065">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-        ০১৭১৯৩৯৪৪৩০
+        ০৯৬৩৮-৪৮৬০৬৫
       </a>
       <a href="mailto:sminternet.wifi@gmail.com">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
@@ -498,7 +603,15 @@ footer li a:hover{color:#fff;padding-left:5px}
       <span class="tb-badge"><span class="dot"></span> নেটওয়ার্ক সচল</span>
     </div>
     <div class="tb-right">
-      <a href="https://isp.surokkhait.com/client/login">
+      <div class="ctl" id="ctl">
+        <div class="seg" role="group" aria-label="Language" id="langSeg">
+          <button type="button" data-lang="bn">বাংলা</button><button type="button" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="tbtn" id="themeBtn" aria-label="Theme">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+      </div>
+      <a href="https://radius.yetfix.com/customer_login">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg>
         কাস্টমার লগইন
       </a>
@@ -530,9 +643,10 @@ footer li a:hover{color:#fff;padding-left:5px}
         <a href="#payment">বিল পেমেন্ট</a>
         <a href="#reviews">রিভিউ</a>
         <a href="#faq">জিজ্ঞাসা</a>
+        <a href="/downloads/" style="color:#E31E24">ডাউনলোড</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-red btn-sm" href="tel:01719394430">
+        <a class="btn btn-red btn-sm" href="tel:+8809638486065">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
           নিউ কানেকশন
         </a>
@@ -548,11 +662,12 @@ footer li a:hover{color:#fff;padding-left:5px}
     <a href="#payment">বিল পেমেন্ট</a>
     <a href="#reviews">কাস্টমার রিভিউ</a>
     <a href="#faq">সাধারণ জিজ্ঞাসা</a>
-    <a href="https://isp.surokkhait.com/client/login">কাস্টমার লগইন</a>
+    <a href="https://radius.yetfix.com/customer_login">কাস্টমার লগইন</a>
     <a href="/hotspot/">হটস্পট পোর্টাল</a>
+    <a href="/downloads/">সফটওয়্যার ডাউনলোড</a>
     <div class="mm-cta">
-      <a class="btn btn-red btn-sm" href="tel:01719394430">কল করুন</a>
-      <a class="btn btn-line btn-sm" href="https://isp.surokkhait.com/client/login">বিল পে করুন</a>
+      <a class="btn btn-red btn-sm" href="tel:+8809638486065">কল করুন</a>
+      <a class="btn btn-line btn-sm" href="https://radius.yetfix.com/customer_login">বিল পে করুন</a>
     </div>
   </div>
 </header>
@@ -572,7 +687,7 @@ footer li a:hover{color:#fff;padding-left:5px}
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
             নিউ কানেকশন নিন
           </a>
-          <a class="btn btn-ghost" href="https://isp.surokkhait.com/client/login">
+          <a class="btn btn-ghost" href="https://radius.yetfix.com/customer_login">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
             অনলাইন বিল পে
           </a>
@@ -649,13 +764,13 @@ footer li a:hover{color:#fff;padding-left:5px}
         <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M3 12h18"/></svg></div>
         <h3>কর্পোরেট ইন্টারনেট</h3>
         <p>এন্টারপ্রাইজ গ্রেড কানেক্টিভিটি, ডেডিকেটেড ব্যান্ডউইথ আর SLA গ্যারান্টি — ব্যবসার জন্য নির্ভরযোগ্য লাইন।</p>
-        <a class="more" href="tel:01719394430">সেলস-এ কল করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="more" href="tel:+8809638486065">সেলস-এ কল করুন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
       <article class="card reveal" data-d="3">
         <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18V9M10 18V4M16 18v-5M22 18h-2"/><path d="M2 21h20"/></svg></div>
         <h3>ডেডিকেটেড ব্যান্ডউইথ</h3>
         <p>নিশ্চিত স্পিড, প্রায়োরিটি সাপোর্ট ও রিয়েল IP — ভারী ব্যান্ডউইথ নির্ভর কাজের জন্য আদর্শ।</p>
-        <a class="more" href="tel:01719394430">কোটেশন নিন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="more" href="tel:+8809638486065">কোটেশন নিন <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
     </div>
   </div>
@@ -681,7 +796,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ফাইবার অপটিক</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> রিয়েল IP (+৳৩০০)</li>
         </ul>
-        <a class="btn btn-line" href="tel:01719394430">শুরু করুন</a>
+        <a class="btn btn-line" href="tel:+8809638486065">শুরু করুন</a>
       </article>
 
       <article class="pkg hot reveal" data-d="2">
@@ -696,7 +811,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ফাইবার অপটিক</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> রিয়েল IP (+৳৩০০)</li>
         </ul>
-        <a class="btn btn-blue" href="tel:01719394430">শুরু করুন</a>
+        <a class="btn btn-blue" href="tel:+8809638486065">শুরু করুন</a>
       </article>
 
       <article class="pkg reveal" data-d="3">
@@ -711,7 +826,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ফাইবার অপটিক</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> রিয়েল IP (+৳৩০০)</li>
         </ul>
-        <a class="btn btn-line" href="tel:01719394430">শুরু করুন</a>
+        <a class="btn btn-line" href="tel:+8809638486065">শুরু করুন</a>
       </article>
 
       <article class="pkg reveal" data-d="4">
@@ -725,7 +840,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ফাইবার অপটিক</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> রিয়েল IP (+৳৩০০)</li>
         </ul>
-        <a class="btn btn-line" href="tel:01719394430">শুরু করুন</a>
+        <a class="btn btn-line" href="tel:+8809638486065">শুরু করুন</a>
       </article>
 
       <article class="pkg reveal" data-d="1">
@@ -739,7 +854,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ফাইবার অপটিক</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> রিয়েল IP (+৳৩০০)</li>
         </ul>
-        <a class="btn btn-line" href="tel:01719394430">শুরু করুন</a>
+        <a class="btn btn-line" href="tel:+8809638486065">শুরু করুন</a>
       </article>
 
       <article class="pkg reveal" data-d="2">
@@ -754,7 +869,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ফাইবার অপটিক</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> রিয়েল IP (+৳৩০০)</li>
         </ul>
-        <a class="btn btn-line" href="tel:01719394430">শুরু করুন</a>
+        <a class="btn btn-line" href="tel:+8809638486065">শুরু করুন</a>
       </article>
 
       <article class="pkg reveal" data-d="3">
@@ -769,10 +884,10 @@ footer li a:hover{color:#fff;padding-left:5px}
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> SLA গ্যারান্টি</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ডেডিকেটেড ম্যানেজার</li>
         </ul>
-        <a class="btn btn-blue" href="tel:01719394430">সেলস টিম</a>
+        <a class="btn btn-blue" href="tel:+8809638486065">সেলস টিম</a>
       </article>
     </div>
-    <p class="pkg-note">সব প্যাকেজে ২৪ ঘণ্টা আনলিমিটেড ডাটা · রিয়েল IP নিতে মাসে অতিরিক্ত ৳৩০০ · <a href="tel:01719394430">বিস্তারিত জানতে কল করুন</a></p>
+    <p class="pkg-note">সব প্যাকেজে ২৪ ঘণ্টা আনলিমিটেড ডাটা · রিয়েল IP নিতে মাসে অতিরিক্ত ৳৩০০ · <a href="tel:+8809638486065">বিস্তারিত জানতে কল করুন</a></p>
   </div>
 </section>
 
@@ -789,7 +904,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <div><b>&lt;৫ms</b><span>Latency</span></div>
           <div><b>MAX</b><span>Speed</span></div>
         </div>
-        <p class="speed-note">ডেমো অ্যানিমেশন — আসল ফলাফল পেতে সরাসরি সাপোর্টে কল করুন: ০১৭১৯৩৯৪৪৩০</p>
+        <p class="speed-note">ডেমো অ্যানিমেশন — আসল ফলাফল পেতে সরাসরি সাপোর্টে কল করুন: ০৯৬৩৮-৪৮৬০৬৫</p>
       </div>
       <div class="reveal" data-d="2">
         <div class="gauge">
@@ -925,7 +1040,7 @@ footer li a:hover{color:#fff;padding-left:5px}
       <div class="pay-card reveal" data-d="2">
         <h3>আজই বিল পরিশোধ করুন</h3>
         <p>লাইন চালু রাখতে সময়মতো বিল দিন। বকেয়া থাকলে সেলফকেয়ার থেকে সাথে সাথে পরিশোধ করতে পারবেন।</p>
-        <a class="btn btn-red" href="https://isp.surokkhait.com/client/login">
+        <a class="btn btn-red" href="https://radius.yetfix.com/customer_login">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
           সেলফকেয়ারে লগইন করুন
         </a>
@@ -937,6 +1052,191 @@ footer li a:hover{color:#fff;padding-left:5px}
     </div>
   </div>
 </section>
+
+<!-- ===== NEW CONNECTION FORM ===== -->
+<section class="sec alt" id="connection">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">New Connection</span>
+      <h2>নতুন কনেকশন <span class="blue">নিতে চান?</span></h2>
+      <p>ফর্মটা পূরণ করে পাঠান — টিম ২৪ ঘণ্টার মধ্যে কল দেবে। জরুরি হলে সরাসরি <a href="tel:+8809638486065" style="color:var(--red);font-weight:700">০৯৬৩৮-৪৮৬০৬৫</a>-এ কল করুন।</p>
+    </div>
+    <div class="con-grid reveal" data-d="2">
+      <form class="con-form" id="conForm" novalidate autocomplete="on">
+        <div class="con-row">
+          <label for="cName">আপনার নাম <i>*</i>
+            <input id="cName" name="name" type="text" placeholder="যেমন: মো. রফিকুল ইসলাম" autocomplete="name" required>
+          </label>
+          <label for="cPhone">মোবাইল নম্বর <i>*</i>
+            <input id="cPhone" name="phone" type="tel" inputmode="numeric" placeholder="01XXXXXXXXX" autocomplete="tel" maxlength="14" required>
+          </label>
+        </div>
+        <div class="con-row">
+          <label for="cArea">এলাকা / উপজেলা <i>*</i>
+            <input id="cArea" name="area" type="text" placeholder="যেমন: মিঠাপুকুর, রংপুর সদর" list="areaList" required>
+            <datalist id="areaList">
+              <option value="রংপুর সদর"></option><option value="মিঠাপুকুর"></option>
+              <option value="বদরগঞ্জ"></option><option value="গঙ্গাচড়া"></option>
+              <option value="কাউনিয়া"></option><option value="পীরগঞ্জ"></option>
+              <option value="পীরগাছা"></option><option value="তারাগঞ্জ"></option>
+            </datalist>
+          </label>
+          <label for="cPkg">প্যাকেজ বেছে নিন
+            <select id="cPkg" name="pkg">
+              <option value="">যেটা পছন্দ — বলুন</option>
+              <option value="20 Mbps — Delta Student (৳525/month)">২০ Mbps · Student · ৳৫২৫</option>
+              <option value="30 Mbps — Delta Bachelor (৳630/month)">৩০ Mbps · Bachelor · ৳৬৩০</option>
+              <option value="40 Mbps — Delta Couple (৳735/month)">৪০ Mbps · Couple · ৳৭৩৫</option>
+              <option value="50 Mbps — Delta Family (৳840/month)">৫০ Mbps · Family · ৳৮৪০</option>
+              <option value="60 Mbps (৳1050/month)">৬০ Mbps · ৳১০৫০</option>
+              <option value="80 Mbps (৳1260/month)">৮০ Mbps · ৳১২৬০</option>
+              <option value="Corporate / Dedicated bandwidth">কর্পোরেট / ডেডিকেটেড</option>
+            </select>
+          </label>
+        </div>
+        <label for="cAddr">বাসার ঠিকানা
+          <input id="cAddr" name="addr" type="text" placeholder="বাসা / রোড / ল্যান্ডমার্ক">
+        </label>
+        <label for="cNote">কিছু বলতে চান? <em>(ঐচ্ছিক)</em>
+          <textarea id="cNote" name="note" rows="2" placeholder="ইনস্টলেশনের সুবিধাজনক সময়, বর্তমান প্রোভাইডার ইত্যাদি"></textarea>
+        </label>
+        <div class="con-err" id="conErr" role="alert" aria-live="polite"></div>
+        <div class="con-acts">
+          <button class="btn btn-red" type="submit" id="conSend">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            রিকোয়েস্ট তৈরি করুন
+          </button>
+          <a class="btn btn-line" href="tel:+8809638486065">কল করুন ০৯৬৩৮-৪৮৬০৬৫</a>
+        </div>
+        <p class="con-note">সাবমিট করলে আপনার তথ্য দিয়ে রেফারেন্স নম্বরসহ একটা রিকোয়েস্ট তৈরি হবে — সেটা <b>ইমেইলে</b> পাঠাতে বা <b>কপি</b> করে হোয়াটসঅ্যাপ/মেসেঞ্জারে দিতে পারবেন। কোনো তথ্য সার্ভারে জমা হয় না।</p>
+      </form>
+
+      <aside class="con-side">
+        <div class="con-card" id="conResult" hidden>
+          <div class="con-tick">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+          </div>
+          <b>রিকোয়েস্ট তৈরি হয়েছে</b>
+          <p class="con-ref">রেফারেন্স: <span id="conRef">—</span></p>
+          <p class="con-sum" id="conSum"></p>
+          <div class="con-acts con-acts-col">
+            <a class="btn btn-red" id="conMail" href="#">ইমেইলে পাঠান</a>
+            <button class="btn btn-line" type="button" id="conCopy">বিস্তারিত কপি করুন</button>
+            <a class="btn btn-line" href="tel:+8809638486065">সরাসরি কল করুন</a>
+          </div>
+          <p class="con-note" id="conHint">ইমেইল বাটনে চাপলে আপনার মেইল অ্যাপ খুলবে — শুধু Send চাপুন।</p>
+        </div>
+        <ul class="con-perks" id="conPerks">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> <span>২৪–৪৮ ঘণ্টায় ইনস্টলেশন</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> <span>সেটআপ সম্পূর্ণ ফ্রি</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> <span>অনলাইন বিল পেমেন্ট, ২৪/৭ সাপোর্ট</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> <span>সাপোর্ট: ০৯৬৩৮-৪৮৬০৬৫</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<script>
+/* New-connection request: validate -> build a reference -> hand off to mail/copy.
+   Nothing leaves the browser unless the visitor presses "email" / copies it. */
+(function () {
+  var f = document.getElementById('conForm');
+  if (!f) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var err = $('conErr'), res = $('conResult'), sum = $('conSum'), ref = $('conRef'),
+      mail = $('conMail'), copyBtn = $('conCopy'), perks = $('conPerks'), hint = $('conHint');
+  var AREAS = ['রংপুর সদর', 'মিঠাপুকুর', 'বদরগঞ্জ', 'গঙ্গাচড়া', 'কাউনিয়া', 'পীরগঞ্জ', 'পীরগাছা', 'তারাগঞ্জ',
+    'rangpur', 'mithapukur', 'badarganj', 'gangachara', 'kaunia', 'pirganj', 'pirgachha', 'taraganj'];
+
+  function say(msg) {
+    err.textContent = msg || '';
+    err.classList.toggle('show', !!msg);
+  }
+  function val(id) { return ($(id).value || '').replace(/\s+/g, ' ').trim(); }
+  function bnNum(n) {
+    return String(n).replace(/[0-9]/g, function (d) { return '০১২৩৪৫৬৭৮৯'[+d]; });
+  }
+
+  // the coverage checker's input pre-fills the area field
+  var covBtn = document.getElementById('covBtn'), covIn = document.getElementById('area');
+  if (covBtn && covIn) {
+    covBtn.addEventListener('click', function () {
+      var v = (covIn.value || '').trim();
+      if (v && !val('cArea')) $('cArea').value = v;
+    });
+  }
+
+  function build() {
+    var name = val('cName'), phone = val('cPhone'), area = val('cArea'),
+        pkg = val('cPkg'), addr = val('cAddr'), note = val('cNote');
+    var digits = phone.replace(/[০-৯]/g, function (d) { return '০১২৩৪৫৬৭৮৯'.indexOf(d); }).replace(/[^0-9]/g, '');
+    if (name.length < 3) { say('আপনার নাম লিখুন (কমপক্ষে ৩ অক্ষর)।'); $('cName').focus(); return null; }
+    if (!/^01[3-9]\d{8}$/.test(digits)) { say('মোবাইল নম্বর ১১ ডিজিটের হতে হবে — যেমন ০১৭XXXXXXXX।'); $('cPhone').focus(); return null; }
+    if (area.length < 2) { say('এলাকা বা উপজেলার নাম লিখুন।'); $('cArea').focus(); return null; }
+    var known = AREAS.some(function (a) { return area.toLowerCase().indexOf(a) > -1 || a.indexOf(area.toLowerCase()) > -1; });
+    say('');
+    return { name: name, phone: digits, area: area, pkg: pkg || 'যেটা পছন্দ — বলুন', addr: addr, note: note, known: known };
+  }
+
+  function line(d) {
+    var L = [];
+    L.push('নতুন কানেকশন রিকোয়েস্ট');
+    L.push('রেফারেন্স: ' + d.ref);
+    L.push('নাম: ' + d.name);
+    L.push('মোবাইল: ' + d.phone);
+    L.push('এলাকা: ' + d.area + (d.known ? '' : ' (লিস্টের বাইরে)'));
+    L.push('প্যাকেজ: ' + d.pkg);
+    if (d.addr) L.push('ঠিকানা: ' + d.addr);
+    if (d.note) L.push('নোট: ' + d.note);
+    L.push('তারিখ: ' + new Date().toLocaleString('bn-BD'));
+    L.push('সাপোর্ট: 09638-486065');
+    return L.join('\n');
+  }
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = build();
+    if (!d) return;
+    d.ref = 'NC-' + Math.floor(100000 + Math.random() * 900000);
+    var text = line(d);
+    d.text = text;
+    res.hidden = false;
+    perks.hidden = true;
+    ref.textContent = d.ref;
+    sum.textContent = d.name + ' · ' + d.area + ' · ' + d.pkg;
+    mail.href = 'mailto:sminternet.wifi@gmail.com'
+      + '?subject=' + encodeURIComponent('নতুন কানেকশন রিকোয়েস্ট ' + d.ref)
+      + '&body=' + encodeURIComponent(text);
+    hint.textContent = d.known
+      ? 'আপনার এলাকা আমাদের কাভারেজ লিস্টে আছে — টিম কল দেবে।'
+      : 'এলাকাটা লিস্টে পাইনি — তবু পাঠান, টিম ফোনে ফাইনাল কনফার্ম করবে।';
+    copyBtn.setAttribute('data-text', text);
+    try {
+      var all = JSON.parse(localStorage.getItem('delta.requests') || '[]');
+      all.push({ ref: d.ref, at: new Date().toISOString(), text: text });
+      localStorage.setItem('delta.requests', JSON.stringify(all.slice(-20)));
+    } catch (err2) {}
+    'name phone area pkg addr note'.split(' ').forEach(function (k) { d[k] = ''; });
+    res.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  copyBtn.addEventListener('click', function () {
+    var text = copyBtn.getAttribute('data-text') || '';
+    function done() { copyBtn.textContent = 'কপি হয়েছে ✓'; setTimeout(function () { copyBtn.textContent = 'বিস্তারিত কপি করুন'; }, 2000); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { say('কপি করা গেল না — টেক্সটটা হাতে কপি করুন।'); }
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
 
 <!-- ===== REVIEWS ===== -->
 <section class="sec alt" id="reviews">
@@ -985,7 +1285,223 @@ footer li a:hover{color:#fff;padding-left:5px}
       </article>
     </div>
   </div>
-</section>
+<!-- delta review-cta v1 -->
+<style>
+/* ---- review collection (leave a review) ---- */
+.revf{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:26px;align-items:start;margin-top:34px}
+.revf-intro{background:var(--white);border:1px solid var(--line);border-radius:var(--r-l);padding:28px;box-shadow:var(--sh-s)}
+.revf-intro h3{font-size:19px;margin-bottom:10px}
+.revf-intro p{font-size:14.6px;color:var(--muted);line-height:1.7}
+.revf-intro ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.revf-intro li{display:flex;gap:9px;align-items:flex-start;font-size:13.6px;color:var(--muted)}
+.revf-intro li svg{color:var(--ok);flex:0 0 auto;margin-top:2px}
+.revf-form{background:var(--white);border:1px solid var(--line);border-radius:var(--r-l);padding:26px;box-shadow:var(--sh)}
+.revf-form label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:14px}
+.revf-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.revf-form input,.revf-form textarea{width:100%;margin-top:7px;padding:13px 15px;border-radius:12px;border:1.6px solid var(--line);
+  background:var(--c-f7faff,#F7FAFF);color:var(--ink);font:inherit;font-size:14.5px;transition:border-color .2s,box-shadow .2s}
+.revf-form textarea{resize:vertical;line-height:1.55;min-height:96px}
+.revf-form input::placeholder,.revf-form textarea::placeholder{font-weight:500;color:var(--muted);opacity:.9}
+.revf-form input:focus,.revf-form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(20,72,156,.11)}
+.revf-form input.bad,.revf-form textarea.bad{border-color:var(--red);box-shadow:0 0 0 4px rgba(227,30,36,.10)}
+.revf-stars{display:flex;gap:6px;margin-top:7px}
+.revf-stars button{width:40px;height:40px;border-radius:11px;border:1.6px solid var(--line);background:transparent;
+  display:grid;place-items:center;color:#C3CFE0;cursor:pointer;transition:transform .18s,color .18s,border-color .18s,background .18s}
+.revf-stars button:hover{transform:translateY(-2px);border-color:#F59E0B;color:#F59E0B}
+.revf-stars button.on{color:#F59E0B;border-color:#F7C873;background:rgba(245,158,11,.12)}
+.revf-acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:4px}
+.revf-err{display:none;font-size:13.5px;font-weight:700;color:var(--red)}
+.revf-err.show{display:block}
+.revf-note{margin-top:14px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.revf-ok{margin-top:16px;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(150deg,#07204C,#14489C 72%);
+  color:#fff;padding:20px 22px;box-shadow:var(--sh-l)}
+.revf-ok[hidden]{display:none}
+.revf-ok b{font-size:16px}
+.revf-ok .rref{font-size:13px;color:#BFD4F5;margin:6px 0 10px}
+.revf-ok .rref span{color:#fff;font-weight:800}
+.revf-ok .rsum{font-size:14px;color:#DCE9FC;line-height:1.6;white-space:pre-line;margin-bottom:14px}
+.revf-ok .rstars{color:#FFD166;letter-spacing:2px;font-size:15px;margin-bottom:6px;display:block}
+.revf-ok .btn-line{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.40)}
+.revf-ok .btn-line:hover{background:rgba(255,255,255,.18);color:#fff;border-color:#fff}
+.revf-ok .revf-note{color:#C7DAFB}
+:root[data-theme="dark"] .revf-form input,:root[data-theme="dark"] .revf-form textarea{background:#0B1728}
+@media(max-width:980px){.revf{grid-template-columns:1fr}}
+@media(max-width:560px){.revf-row{grid-template-columns:1fr}.revf-stars button{width:44px;height:44px}}
+</style>
+<div class="wrap"><div class="revf reveal">
+  <div class="revf-intro">
+    <h3>আপনার অভিজ্ঞতা জানান</h3>
+    <p>সার্ভিস নিয়ে আপনার মতামত আমাদের কাছে গুরুত্বপূর্ণ। রিভিউ পাঠালে টিম যাচাই করে ওয়েবসাইটে যোগ করে দেয়।</p>
+    <ul>
+      <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg><span>নাম, এলাকা ও রেটিংসহ রিভিউ তৈরি হবে</span></li>
+      <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg><span>ইমেইলে পাঠান, বা কপি করে মেসেজে দিন</span></li>
+      <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg><span>কোনো তথ্য সার্ভারে জমা হয় না</span></li>
+    </ul>
+  </div>
+  <form class="revf-form" id="revForm" novalidate>
+    <div class="revf-row">
+      <label>আপনার নাম
+        <input id="rName" name="rName" type="text" placeholder="যেমন: মো. রফিকুল ইসলাম" autocomplete="name">
+      </label>
+      <label>এলাকা / উপজেলা
+        <input id="rArea" name="rArea" type="text" placeholder="যেমন: মিঠাপুকুর, রংপুর সদর..." autocomplete="address-level2">
+      </label>
+    </div>
+    <label>রেটিং দিন
+      <span class="revf-stars" id="revStars" role="radiogroup" aria-label="রেটিং">
+        <button type="button" data-v="1" aria-label="১ স্টার" aria-checked="false" role="radio"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1L12 2Z"/></svg></button>
+        <button type="button" data-v="2" aria-label="২ স্টার" aria-checked="false" role="radio"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1L12 2Z"/></svg></button>
+        <button type="button" data-v="3" aria-label="৩ স্টার" aria-checked="false" role="radio"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1L12 2Z"/></svg></button>
+        <button type="button" data-v="4" aria-label="৪ স্টার" aria-checked="false" role="radio"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1L12 2Z"/></svg></button>
+        <button type="button" data-v="5" aria-label="৫ স্টার" aria-checked="false" role="radio"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1L12 2Z"/></svg></button>
+      </span>
+    </label>
+    <label>আপনার রিভিউ
+      <textarea id="rText" name="rText" rows="3" placeholder="স্পিড, সাপোর্ট আর ইনস্টলেশন কেমন ছিল — নিজের ভাষায় লিখুন"></textarea>
+    </label>
+    <div class="revf-acts">
+      <button type="submit" class="btn btn-red">রিভিউ জমা দিন</button>
+      <span class="revf-err" id="rErr" role="alert"></span>
+    </div>
+    <p class="revf-note">সাবমিট করলে আপনার নাম, এলাকা, রেটিং দিয়ে একটা রিভিউ তৈরি হবে — সেটা ইমেইলে পাঠাতে বা কপি করতে পারবেন। কোনো তথ্য সার্ভারে জমা হয় না।</p>
+    <div class="revf-ok" id="rResult" hidden>
+      <b>রিভিউ প্রস্তুত — ধন্যবাদ!</b>
+      <div class="rref">রেফারেন্স: <span id="rRef">—</span></div>
+      <span class="rstars" id="rStarsOut"></span>
+      <div class="rsum" id="rSum"></div>
+      <div class="revf-acts">
+        <a class="btn btn-line btn-sm" id="rMail" href="#">ইমেইলে পাঠান</a>
+        <button type="button" class="btn btn-line btn-sm" id="rCopy">বিস্তারিত কপি করুন</button>
+      </div>
+      <p class="revf-note">ইমেইল বাটনে চাপলে আপনার মেইল অ্যাপ খুলবে — শুধু Send চাপুন।</p>
+    </div>
+  </form>
+</div></div>
+<script>
+/* Delta review collection — client-side only, no server, no external deps */
+(function () {
+  var f = document.getElementById('revForm'); if (!f) return;
+  var stars = document.getElementById('revStars'), err = document.getElementById('rErr'),
+      out = document.getElementById('rResult'), refEl = document.getElementById('rRef'),
+      sumEl = document.getElementById('rSum'), stEl = document.getElementById('rStarsOut'),
+      mail = document.getElementById('rMail'), copy = document.getElementById('rCopy'),
+      name = document.getElementById('rName'), area = document.getElementById('rArea'),
+      text = document.getElementById('rText');
+  var MAILTO = 'sminternet.wifi@gmail.com', rating = 0, last = null;
+
+  function bn() { return document.documentElement.lang === 'bn'; }
+  function toBn(s) {
+    return String(s).replace(/[0-9]/g, function (d) { return String.fromCharCode(0x09E6 + (+d)); });
+  }
+  function num(n) { return bn() ? toBn(n) : String(n); }
+  function store(k, v) {
+    try {
+      if (v === undefined) { var raw = localStorage.getItem('delta.' + k); return raw ? JSON.parse(raw) : null; }
+      localStorage.setItem('delta.' + k, JSON.stringify(v));
+    } catch (e) { return null; }
+  }
+  function say(msg) {
+    err.textContent = msg || '';
+    err.className = 'revf-err' + (msg ? ' show' : '');
+  }
+  function toast(msg, ok) {
+    copy.textContent = msg;
+    if (ok !== false) setTimeout(function () { copy.textContent = bn() ? 'বিস্তারিত কপি করুন' : 'Copy the details'; }, 1900);
+  }
+
+  stars.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('button[data-v]') : null;
+    if (!b) return;
+    rating = +b.getAttribute('data-v');
+    [].forEach.call(stars.querySelectorAll('button'), function (x) {
+      var on = +x.getAttribute('data-v') <= rating;
+      x.className = on ? 'on' : '';
+      x.setAttribute('aria-checked', +x.getAttribute('data-v') === rating ? 'true' : 'false');
+    });
+    say('');
+  });
+
+  function build() {
+    var v = rating, line = '';
+    for (var i = 0; i < 5; i++) line += i < v ? '★' : '☆';
+    var d = new Date(), ds = ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + '/' + d.getFullYear();
+    return {
+      ref: 'RV-' + String(Math.floor(100000 + Math.random() * 900000)),
+      name: name.value.trim(), area: area.value.trim(), rating: v, text: text.value.trim(),
+      date: ds, stars: line
+    };
+  }
+
+  function summary(r) {
+    return (bn()
+      ? ['নাম: ' + r.name, 'এলাকা: ' + (r.area || '—'), 'রেটিং: ' + num(r.rating) + ' / ' + num(5), 'রিভিউ: ' + r.text, 'তারিখ: ' + toBn(r.date)]
+      : ['Name: ' + r.name, 'Area: ' + (r.area || '—'), 'Rating: ' + r.rating + ' / 5', 'Review: ' + r.text, 'Date: ' + r.date]).join('\n');
+  }
+
+  function paint() {
+    if (!last) return;
+    refEl.textContent = last.ref;
+    sumEl.textContent = summary(last);
+    stEl.textContent = last.stars;
+    var subj = (bn() ? 'Delta কাস্টমার রিভিউ ' : 'Delta customer review ') + last.ref;
+    var body = (bn() ? 'Delta Software LTD — কাস্টমার রিভিউ\nরেফারেন্স: ' : 'Delta Software LTD — customer review\nReference: ')
+      + last.ref + '\n\n' + summary(last) + '\n\n' + (bn() ? 'সাপোর্ট: ০৯৬৩৮-৪৮৬০৬৫' : 'Support: 09638-486065');
+    last.body = body;
+    last.subject = subj;
+    mail.setAttribute('href', 'mailto:' + MAILTO + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body));
+    copy.textContent = bn() ? 'বিস্তারিত কপি করুন' : 'Copy the details';
+  }
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    name.className = area.className = text.className = '';
+    if (!rating) { say(bn() ? 'রেটিং বেছে নিন (১–৫ স্টার)।' : 'Please choose a rating (1–5 stars).'); return; }
+    if (name.value.trim().length < 3) {
+      name.className = 'bad';
+      say(bn() ? 'আপনার নাম লিখুন (কমপক্ষে ৩ অক্ষর)।' : 'Please enter your name (at least 3 characters).');
+      return;
+    }
+    if (text.value.trim().length < 10) {
+      text.className = 'bad';
+      say(bn() ? 'রিভিউ অন্তত ১০ অক্ষরের হতে হবে।' : 'The review must be at least 10 characters.');
+      return;
+    }
+    say('');
+    last = build();
+    var all = store('reviews') || [];
+    all.unshift(last);
+    store('reviews', all.slice(0, 25));
+    paint();
+    out.hidden = false;
+    if (out.scrollIntoView) out.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+
+  copy.addEventListener('click', function () {
+    if (!last) return;
+    var t = last.body;
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = t; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.top = '-1000px';
+      document.body.appendChild(ta); ta.select();
+      var done = false;
+      try { done = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      toast(done ? (bn() ? 'কপি হয়েছে ✓' : 'Copied ✓') : (bn() ? 'কপি করা গেল না — হাতে কপি করুন' : 'Copy failed — please copy by hand'), done);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(function () { toast(bn() ? 'কপি হয়েছে ✓' : 'Copied ✓'); }, fallback);
+    } else fallback();
+  });
+
+  /* keep the generated block in the page language */
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('.seg button')) setTimeout(paint, 60);
+  });
+})();
+</script>
+<!-- /delta review-cta v1 -->
+  </section>
 
 <!-- ===== FAQ ===== -->
 <section class="sec" id="faq">
@@ -997,7 +1513,7 @@ footer li a:hover{color:#fff;padding-left:5px}
     <div class="faq">
       <details class="reveal" open>
         <summary>নিউ কানেকশন কীভাবে নেব? <span class="pm"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">প্যাকেজ বেছে নিয়ে হটলাইনে কল করুন (০১৭১৯৩৯৪৪৩০) অথবা অফিসে যোগাযোগ করুন। আপনার এলাকায় কভারেজ থাকলে টিম ২৪–৪৮ ঘণ্টার মধ্যে ইনস্টলেশন করে দেবে — সেটআপ ফ্রি।</div>
+        <div class="ans">প্যাকেজ বেছে নিয়ে হটলাইনে কল করুন (০৯৬৩৮-৪৮৬০৬৫) অথবা অফিসে যোগাযোগ করুন। আপনার এলাকায় কভারেজ থাকলে টিম ২৪–৪৮ ঘণ্টার মধ্যে ইনস্টলেশন করে দেবে — সেটআপ ফ্রি।</div>
       </details>
       <details class="reveal" data-d="1">
         <summary>বিল অনলাইনে পরিশোধ করা যায়? <span class="pm"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -1005,7 +1521,7 @@ footer li a:hover{color:#fff;padding-left:5px}
       </details>
       <details class="reveal" data-d="2">
         <summary>ইন্টারনেট ডাউন হলে কী করব? <span class="pm"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="ans">প্রথমে রাউটার/ONU একবার পাওয়ার অফ করে ৩০ সেকেন্ড পর আবার চালু করুন। তাতেও না হলে পোর্টাল থেকে সাপোর্ট টিকেট খুলুন অথবা সরাসরি কল করুন ০১৭১৯৩৯৪৪৩০ — ২৪/৭ টিম আছে।</div>
+        <div class="ans">প্রথমে রাউটার/ONU একবার পাওয়ার অফ করে ৩০ সেকেন্ড পর আবার চালু করুন। তাতেও না হলে পোর্টাল থেকে সাপোর্ট টিকেট খুলুন অথবা সরাসরি কল করুন ০৯৬৩৮-৪৮৬০৬৫ — ২৪/৭ টিম আছে।</div>
       </details>
       <details class="reveal" data-d="3">
         <summary>আমার বর্তমান ISP থেকে লাইন নিতে পারব? <span class="pm"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -1020,16 +1536,43 @@ footer li a:hover{color:#fff;padding-left:5px}
 </section>
 
 <!-- ===== CTA ===== -->
+<!-- delta inline chat v1 -->
+<style>
+/* ---- inline live chat (Chatzy iframe) ---- */
+.chatsec .chatframe{max-width:900px;margin:26px auto 0;background:var(--white);border:1px solid var(--line);
+  border-radius:var(--r-l);box-shadow:var(--sh);overflow:hidden}
+.chatsec #chatFrame{display:block;width:100%;border:0;background:var(--white)}
+.chatsec .chatfall{max-width:900px;margin:14px auto 0;font-size:13px;line-height:1.65;color:var(--muted);text-align:center}
+.chatsec .chatfall a{color:var(--blue);font-weight:700}
+:root[data-theme="dark"] .chatsec .chatframe{background:#0B1728}
+:root[data-theme="dark"] .chatsec .chatfall a{color:#7FB0FF}
+@media(max-width:640px){.chatsec #chatFrame{height:560px!important}}
+</style>
+<section class="sec chatsec" id="chat">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Live chat</span>
+      <h2>লাইভ <span class="blue">চ্যাট</span></h2>
+      <p>প্যাকেজ, বিল নাকি লাইন ডাউন — যেকোনো বিষয়ে এখনই লিখুন, টিম সরাসরি উত্তর দেবে।</p>
+    </div>
+    <div class="chatframe reveal">
+      <iframe id="chatFrame" src="https://app.chatzy.ai/chatbot-iframe/eb132363-b5b7-45ce-8bf3-a6fe0ec01a6a" title="Chat with us" allow="microphone" style="width: 100%; height: 640px; border: 0;" loading="lazy"></iframe>
+    </div>
+    <p class="chatfall reveal">চ্যাট না খুললে সরাসরি কল করুন <a href="tel:+8809638486065">০৯৬৩৮-৪৮৬০৬৫</a> — ২৪/৭ সাপোর্ট।</p>
+  </div>
+</section>
+<!-- /delta inline chat v1 -->
+
 <section class="cta">
   <div class="wrap">
     <h2>প্রস্তুত তো <span class="red">সত্যিকারের স্পিডের</span> জন্য?</h2>
     <p>আজই লাইন নিন — ইনস্টলেশন ২৪–৪৮ ঘণ্টায়, সেটআপ সম্পূর্ণ ফ্রি। আপনার এলাকায় কভারেজ আছে কিনা ফোনেই জেনে নিন।</p>
     <div class="row">
-      <a class="btn btn-red" href="tel:01719394430">
+      <a class="btn btn-red" href="tel:+8809638486065">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-        নিউ কানেকশন: ০১৭১৯৩৯৪৪৩০
+        নিউ কানেকশন: ০৯৬৩৮-৪৮৬০৬৫
       </a>
-      <a class="btn btn-ghost" href="https://isp.surokkhait.com/client/login">সেলফকেয়ার পোর্টাল</a>
+      <a class="btn btn-ghost" href="https://radius.yetfix.com/customer_login">সেলফকেয়ার পোর্টাল</a>
     </div>
     <div class="cta-perks">
       <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> ২৪–৪৮ ঘণ্টায় ইনস্টলেশন</span>
@@ -1074,7 +1617,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           </li>
           <li>
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-            <span><b>০১৭১৯৩৯৪৪৩০</b><small>সরাসরি হটলাইন</small></span>
+            <span><b>০৯৬৩৮-৪৮৬০৬৫</b><small>সরাসরি হটলাইন</small></span>
           </li>
           <li>
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
@@ -1086,11 +1629,11 @@ footer li a:hover{color:#fff;padding-left:5px}
           </li>
         </ul>
         <div class="mgrf-cta">
-          <a class="btn btn-red" href="tel:01719394430">
+          <a class="btn btn-red" href="tel:+8809638486065">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
             সরাসরি কল করুন
           </a>
-          <a class="btn btn-line" href="https://wa.me/8801719394430">
+          <a class="btn btn-line" href="https://wa.me/8809638486065">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5Z"/><path d="M8.5 9.5c0 3 2.5 5.5 5.5 5.5"/></svg>
             হোয়াটসঅ্যাপ
           </a>
@@ -1120,7 +1663,7 @@ footer li a:hover{color:#fff;padding-left:5px}
           <a href="https://deltasoftwareandcommunication.com/" aria-label="Main website">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></svg>
           </a>
-          <a href="tel:01719394430" aria-label="Call">
+          <a href="tel:+8809638486065" aria-label="Call">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
           </a>
           <a href="mailto:sminternet.wifi@gmail.com" aria-label="Email">
@@ -1142,19 +1685,21 @@ footer li a:hover{color:#fff;padding-left:5px}
       <div>
         <h4>দ্রুত লিংক</h4>
         <ul>
-          <li><a href="https://isp.surokkhait.com/client/login">কাস্টমার লগইন</a></li>
+          <li><a href="https://radius.yetfix.com/customer_login">কাস্টমার লগইন</a></li>
           <li><a href="/hotspot/">হটস্পট পোর্টাল</a></li>
+          <li><a href="/downloads/">সফটওয়্যার ডাউনলোড</a></li>
           <li><a href="#payment">অনলাইন বিল পেমেন্ট</a></li>
           <li><a href="#faq">সাধারণ জিজ্ঞাসা</a></li>
+          <li><a href="#chat">লাইভ চ্যাট</a></li>
           <li><a href="https://deltasoftwareandcommunication.com/">মেইন ওয়েবসাইট</a></li>
         </ul>
       </div>
       <div>
         <h4>যোগাযোগ</h4>
         <div class="f-contact">
-          <a href="tel:01719394430">
+          <a href="tel:+8809638486065">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-            <span>০১৭১৯৩৯৪৪৩০<br><small style="color:#6E8DB8">হটলাইন: ০৯৬১১-৬৭৮০৬৪</small></span>
+            <span>০৯৬৩৮-৪৮৬০৬৫<br><small style="color:#6E8DB8">হটলাইন: ০৯৬৩৮-৪৮৬০৬৫</small></span>
           </a>
           <a href="mailto:sminternet.wifi@gmail.com">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
@@ -1176,7 +1721,7 @@ footer li a:hover{color:#fff;padding-left:5px}
 
 <!-- ===== FLOATING ===== -->
 <div class="float">
-  <a class="f-call" href="tel:01719394430" aria-label="কল করুন">
+  <a class="f-call" href="tel:+8809638486065" aria-label="কল করুন">
     <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
   </a>
   <button class="f-top" id="toTop" aria-label="উপরে যান">
@@ -1329,10 +1874,10 @@ footer li a:hover{color:#fff;padding-left:5px}
     // Replace AREAS with the exact union/ward list the field team confirms.
     var hit = AREAS.some(function(a){ return q.indexOf(a.toLowerCase()) > -1 || a.toLowerCase().indexOf(q) > -1; });
     if (hit){
-      covRes.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> সম্ভাব্য কভারেজ এলাকা — অফিস থেকে ফাইনাল কনফার্ম করুন: ০১৭১৯৩৯৪৪৩০';
+      covRes.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg> সম্ভাব্য কভারেজ এলাকা — অফিস থেকে ফাইনাল কনফার্ম করুন: ০৯৬৩৮-৪৮৬০৬৫';
       covRes.classList.add('ok');
     } else {
-      covRes.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg> লিস্টে পাইনি — তবু কল করুন, সম্প্রসারণ চলছে: ০১৭১৯৩৯৪৪৩০';
+      covRes.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg> লিস্টে পাইনি — তবু কল করুন, সম্প্রসারণ চলছে: ০৯৬৩৮-৪৮৬০৬৫';
       covRes.classList.add('no');
     }
     covRes.classList.add('show');
@@ -1346,5 +1891,204 @@ footer li a:hover{color:#fff;padding-left:5px}
   yr.textContent = toBn(y);
 })();
 </script>
+<!-- delta i18n+theme runtime -->
+<script>window.__DELTA_DICT__={"০৯৬৩৮-৪৮৬০৬৫": "09638-486065", "নেটওয়ার্ক সচল": "Network online", "কাস্টমার লগইন": "Customer login", "হটস্পট পোর্টাল": "Hotspot portal", "সেবা": "Services", "প্যাকেজ": "Packages", "স্পিড টেস্ট": "Speed Test", "কভারেজ": "Coverage", "বিল পেমেন্ট": "Pay Bill", "রিভিউ": "Reviews", "জিজ্ঞাসা": "FAQ", "ডাউনলোড": "Downloads", "নিউ কানেকশন": "New Connection", "প্যাকেজ ও মূল্য": "Packages & Pricing", "কভারেজ এরিয়া": "Coverage Area", "কাস্টমার রিভিউ": "Customer Reviews", "সাধারণ জিজ্ঞাসা": "FAQ", "সফটওয়্যার ডাউনলোড": "Software Downloads", "কল করুন": "Call Now", "বিল পে করুন": "Pay Bill", "Delta ফাইবার · ২৪/৭ সাপোর্ট চালু": "Delta Fiber · 24/7 support is live", "গতি থামে না,": "Speed that never stops,", "বাফারও": "and no buffering", "নয়": "at all", "২০–৮০ Mbps ফাইবার ব্রডব্যান্ড · অনলাইন বিল পেমেন্ট · ২৪/৭ লোকাল সাপোর্ট — রংপুরে।": "20–80 Mbps fiber broadband · online bill payment · 24/7 local support — in Rangpur.", "নিউ কানেকশন নিন": "Get a New Connection", "অনলাইন বিল পে": "Pay Bill Online", "২৪–৪৮ ঘণ্টায় ইনস্টলেশন": "Installation in 24–48 hours", "ফ্রি প্রফেশনাল সেটআপ": "Free professional setup", "ফাইবার ও PPPoE লাইন": "Fiber & PPPoE line", "২০ Mbps থেকে শুরু": "Starting at 20 Mbps", "২৪/৭ কেয়ার": "24/7 care", "BDIX রুট": "BDIX route", "ফাইবার অপটিক ব্যাকবোন": "Fiber optic backbone", "বিকাশ · নগদ · কার্ড পেমেন্ট": "bKash · Nagad · Card payment", "আনলিমিটেড ডাটা": "Unlimited data", "২৪/৭ ফোন ও ফিল্ড সাপোর্ট": "24/7 phone & field support", "সেলফকেয়ার পোর্টাল": "Self-care portal", "৯৯.৯৯% আপটাইম লক্ষ্য": "99.99% uptime target", "আমাদের": "Our", "প্রতিটি ডিজিটাল লাইফস্টাইলের জন্য ফাইবার কানেকশন — বাসা, অফিস কিংবা ব্যবসার জন্য।": "A fiber connection for every digital lifestyle — home, office or business.", "হোম ইন্টারনেট": "Home Internet", "স্ট্রিমিং, গেমিং আর ওয়ার্ক-ফ্রম-হোমের জন্য দ্রুত স্পিড — আনলিমিটেড ডাটা, কোনো ক্যাপ নেই।": "Fast speed for streaming, gaming and work-from-home — unlimited data, no caps.", "প্যাকেজ দেখুন": "View packages", "কর্পোরেট ইন্টারনেট": "Corporate Internet", "এন্টারপ্রাইজ গ্রেড কানেক্টিভিটি, ডেডিকেটেড ব্যান্ডউইথ আর SLA গ্যারান্টি — ব্যবসার জন্য নির্ভরযোগ্য লাইন।": "Enterprise-grade connectivity, dedicated bandwidth and SLA guarantee — a reliable line for business.", "সেলস-এ কল করুন": "Call sales", "ডেডিকেটেড ব্যান্ডউইথ": "Dedicated Bandwidth", "নিশ্চিত স্পিড, প্রায়োরিটি সাপোর্ট ও রিয়েল IP — ভারী ব্যান্ডউইথ নির্ভর কাজের জন্য আদর্শ।": "Guaranteed speed, priority support and real IP — ideal for bandwidth-heavy work.", "কোটেশন নিন": "Get a quote", "সহজ, স্বচ্ছ": "Simple, transparent", "আপনার প্রয়োজন অনুযায়ী প্যাকেজ বেছে নিন। সব প্যাকেজে আনলিমিটেড ডাটা, ফাইবার লাইন ও ২৪/৭ সাপোর্ট।": "Pick the package that fits your needs. Every package includes unlimited data, a fiber line and 24/7 support.", "২০": "20", "বেসিক পড়াশোনা ও হালকা ব্রাউজিংয়ের জন্য": "For basic study and light browsing", "৳৫২৫": "৳525", "/মাস": "/month", "২০ Mbps স্পিড": "20 Mbps speed", "২৪/৭ সাপোর্ট": "24/7 support", "ফাইবার অপটিক": "Fiber optic", "রিয়েল IP (+৳৩০০)": "Real IP (+৳300)", "শুরু করুন": "Get Started", "জনপ্রিয়": "Popular", "৩০": "30", "একক ইউজার ও HD স্ট্রিমিংয়ের জন্য দারুণ": "Great for a single user and HD streaming", "৳৬৩০": "৳630", "৩০ Mbps স্পিড": "30 Mbps speed", "বেস্ট সেলার": "Best Seller", "৪০": "40", "ছোট পরিবার ও একাধিক ডিভাইসের জন্য": "For small families and multiple devices", "৳৭৩৫": "৳735", "৪০ Mbps স্পিড": "40 Mbps speed", "৫০": "50", "ভারী ব্যবহার ও ৪K স্ট্রিমিংয়ের জন্য": "For heavy usage and 4K streaming", "৳৮৪০": "৳840", "৫০ Mbps স্পিড": "50 Mbps speed", "৬০": "60", "বড় পরিবারের জন্য সর্বোচ্চ সুবিধা": "Maximum value for a large family", "৳১০৫০": "৳1050", "৬০ Mbps স্পিড": "60 Mbps speed", "গেমার্স চয়েস": "Gamers' Choice", "৮০": "80", "এলিট কানেক্টিভিটির প্রিমিয়াম পারফরম্যান্স": "Premium performance for elite connectivity", "৳১২৬০": "৳1260", "৮০ Mbps স্পিড": "80 Mbps speed", "গেমিং অপটিমাইজড রুট": "Gaming-optimized route", "বিজনেস": "Business", "কাস্টম": "Custom", "ব্যবসার প্রয়োজন অনুযায়ী ডেডিকেটেড ব্যান্ডউইথ": "Dedicated bandwidth sized to your business", "আলোচনা": "Custom", "সাপেক্ষে": "pricing", "কাস্টম স্পিড": "Custom speed", "প্রায়োরিটি সাপোর্ট": "Priority support", "SLA গ্যারান্টি": "SLA guarantee", "ডেডিকেটেড ম্যানেজার": "Dedicated manager", "সেলস টিম": "Sales team", "সব প্যাকেজে ২৪ ঘণ্টা আনলিমিটেড ডাটা · রিয়েল IP নিতে মাসে অতিরিক্ত ৳৩০০ ·": "Every package includes 24-hour unlimited data · real IP costs an extra ৳300 per month ·", "বিস্তারিত জানতে কল করুন": "Call for details", "আপনার লাইনের গতি": "Your line speed —", "যাচাই": "Check", "করুন": "now", "আপনার কানেকশনের অবস্থা, লেটেন্সি ও স্পিড — এক নজরে দেখে নিন।": "Your connection status, latency and speed — all at a glance.", "৯৯.৯%": "99.9%", "<৫ms": "<5ms", "ডেমো অ্যানিমেশন — আসল ফলাফল পেতে সরাসরি সাপোর্টে কল করুন: ০৯৬৩৮-৪৮৬০৬৫": "Demo animation — for real results call support directly: 09638-486065", "রেডি টু টেস্ট": "Ready to test", "০": "0", "সন্তুষ্ট কাস্টমার": "Happy customers", "জেলা কাভারেজ": "Districts covered", "উপজেলা কাভারেজ": "Upazilas covered", "আপটাইম লক্ষ্য": "Uptime target", "কেন": "Why", "স্থানীয় সাপোর্ট, স্থিতিশীল স্পিড আর সহজ বিল পেমেন্ট — এই তিনটাই আমাদের অগ্রাধিকার।": "Local support, stable speed and easy bill payment — these three are our priority.", "ফাইবার কানেকশন": "Fiber connection", "স্টেবল PPPoE লাইন ও ম্যানেজড নেটওয়ার্ক — প্রতিদিন একই স্পিড।": "Stable PPPoE line and a managed network — the same speed every day.", "বাফারলেস স্ট্রিমিং": "Buffer-free streaming", "ইউটিউব, ফেসবুক ও HD স্ট্রিমিংয়ের জন্য অপটিমাইজড BDIX রুট।": "BDIX routes optimized for YouTube, Facebook and HD streaming.", "ফোন, টিকেট ও ফিল্ড সাপোর্ট — সমস্যায় দ্রুত সমাধান।": "Phone, ticket and field support — quick fixes when something goes wrong.", "সেলফকেয়ার অ্যাপ": "Self-care app", "বিল দেখুন, অনলাইনে পরিশোধ করুন, টিকেট খুলুন — ঘরে বসেই।": "View bills, pay online, open tickets — all from home.", "আপনার এলাকায়": "Is service", "সার্ভিস": "available", "আছে?": "in your area?", "এলাকার নাম লিখে চেক করুন — আমাদের টিম ফোনে ফাইনাল কনফার্ম করে দেবে।": "Type your area name and check — our team will confirm the details by phone.", "আপনার এলাকা / উপজেলা": "Your area / upazila", "চেক করুন": "Check", "রংপুর সদর": "Rangpur Sadar", "মিঠাপুকুর": "Mithapukur", "বদরগঞ্জ": "Badarganj", "গঙ্গাচড়া": "Gangachara", "কাউনিয়া": "Kaunia", "পীরগঞ্জ": "Pirganj", "পীরগাছা": "Pirgachha", "তারাগঞ্জ": "Taraganj", "লাইভ পপ": "Live POP", "ফাইবার রুট": "Fiber route", "অনলাইন": "Online", "সেলফকেয়ার পোর্টালে লগইন করে ঘরে বসেই বিল পরিশোধ করুন — কোনো লাইনে দাঁড়ানো নেই।": "Log in to the self-care portal and pay from home — no standing in line.", "১": "1", "কাস্টমার লগইন করুন": "Log in as customer", "আপনার PPPoE ইউজারনেম ও পাসওয়ার্ড দিয়ে সেলফকেয়ার পোর্টালে প্রবেশ করুন।": "Enter the self-care portal with your PPPoE username and password.", "২": "2", "বিলস মেনু খুলুন": "Open the Bills menu", "চলতি ও বকেয়া ইনভয়েস এক জায়গায় দেখুন, কত দিন বাকি তাও দেখাবে।": "See current and due invoices in one place, with the days remaining.", "৩": "3", "পেমেন্ট করুন": "Make the payment", "বিকাশ, নগদ বা কার্ড গেটওয়ে দিয়ে পে করুন — সাথে সাথেই রিসিট পাবেন।": "Pay with bKash, Nagad or the card gateway — the receipt arrives instantly.", "ক্যাশ কাউন্টার": "Cash counter", "আজই বিল পরিশোধ করুন": "Pay your bill today", "লাইন চালু রাখতে সময়মতো বিল দিন। বকেয়া থাকলে সেলফকেয়ার থেকে সাথে সাথে পরিশোধ করতে পারবেন।": "Pay on time to keep your line running. If anything is due you can clear it instantly from self-care.", "সেলফকেয়ারে লগইন করুন": "Log in to self-care", "এনক্রিপ্টেড ও নিরাপদ পেমেন্ট": "Encrypted and secure payment", "কাস্টমাররা যা": "What customers", "বলেন": "say", "প্রতিদিন আমাদের সেবা নিচ্ছেন এমন হাজারো গ্রাহকের অভিজ্ঞতা।": "Real experiences from thousands of customers who use our service every day.", "“Delta ইন্টারনেট আমার ওয়ার্ক-ফ্রম-হোম অভিজ্ঞতা পুরোটাই বদলে দিয়েছে। স্পিড অসাধারণ আর কানেকশন একদম স্টেবল।”": "“Delta Internet completely changed my work-from-home experience. The speed is excellent and the connection is rock solid.”", "ম": "M", "মো. মহসিন": "Md. Mohsin", "ফ্রিল্যান্সার": "Freelancer", "“আমাদের ব্যবসার লাইন Delta-তে শিফট করেছি, খুবই সন্তুষ্ট। সাপোর্ট টিম দ্রুত সাড়া দেয় আর আপটাইম নিয়ে দুশ্চিন্তা নেই।”": "“We moved our business line to Delta and we are very happy. The support team responds fast and we never worry about uptime.”", "ন": "N", "নাহিদুল ইসলাম": "Nahidul Islam", "হোম ইউজার": "Home user", "“অবশেষে এমন একটি ISP যারা কথা রাখে। থ্রটলিং নেই, লুকানো চার্জ নেই — শুধু দ্রুত আর নির্ভরযোগ্য ইন্টারনেট।”": "“Finally an ISP that keeps its word. No throttling, no hidden charges — just fast, reliable internet.”", "ক": "K", "কনক হোসেন": "Kanak Hossain", "গ্রাফিক্স ডিজাইনার": "Graphics designer", "সাধারণ": "General", "নিউ কানেকশন কীভাবে নেব?": "How do I get a new connection?", "প্যাকেজ বেছে নিয়ে হটলাইনে কল করুন (০৯৬৩৮-৪৮৬০৬৫) অথবা অফিসে যোগাযোগ করুন। আপনার এলাকায় কভারেজ থাকলে টিম ২৪–৪৮ ঘণ্টার মধ্যে ইনস্টলেশন করে দেবে — সেটআপ ফ্রি।": "Choose a package and call the hotline (09638-486065) or visit the office. If coverage is available in your area, our team installs within 24–48 hours — setup is free.", "বিল অনলাইনে পরিশোধ করা যায়?": "Can I pay the bill online?", "হ্যাঁ। সেলফকেয়ার পোর্টালে লগইন করে bKash, Nagad বা কার্ড গেটওয়ে দিয়ে পেমেন্ট করতে পারবেন। পেমেন্টের সাথে সাথেই রিসিট পাবেন, আর লাইনও সাথে সাথে অ্যাক্টিভ হবে।": "Yes. Log in to the self-care portal and pay with bKash, Nagad or the card gateway. You get the receipt immediately and the line is activated right away.", "ইন্টারনেট ডাউন হলে কী করব?": "What should I do if the internet goes down?", "প্রথমে রাউটার/ONU একবার পাওয়ার অফ করে ৩০ সেকেন্ড পর আবার চালু করুন। তাতেও না হলে পোর্টাল থেকে সাপোর্ট টিকেট খুলুন অথবা সরাসরি কল করুন ০৯৬৩৮-৪৮৬০৬৫ — ২৪/৭ টিম আছে।": "First power-cycle the router/ONU: switch it off, wait 30 seconds, then switch it back on. If that does not help, open a support ticket in the portal or call 09638-486065 — the team is available 24/7.", "আমার বর্তমান ISP থেকে লাইন নিতে পারব?": "Can I switch over from my current ISP?", "পারবেন। আপনার বর্তমান কানেকশন থাকলেও Delta-র টিম নতুন ফাইবার লাইন টেনে দেবে — আগের লাইন বন্ধ করা বা না করা আপনার সিদ্ধান্ত, আমরা জোর করি না।": "Yes. Even if your current connection is active, Delta's team will run a new fiber line — whether you keep the old one is your decision; we never force it.", "হটস্পট ভাউচার কীভাবে ব্যবহার করব?": "How do I use a hotspot voucher?", "Wi-Fi পোর্টালে গিয়ে ভাউচার কোড লিখে লগইন করুন। ভাউচার দৈনিক বা সাপ্তাহিক ভিত্তিতে পাওয়া যায় — বিস্তারিত জানতে কল করুন।": "Open the Wi-Fi portal, enter the voucher code and log in. Vouchers are available on a daily or weekly basis — call for details.", "প্রস্তুত তো": "Ready for", "সত্যিকারের স্পিডের": "real speed", "জন্য?": "?", "আজই লাইন নিন — ইনস্টলেশন ২৪–৪৮ ঘণ্টায়, সেটআপ সম্পূর্ণ ফ্রি। আপনার এলাকায় কভারেজ আছে কিনা ফোনেই জেনে নিন।": "Get your line today — installation within 24–48 hours, setup completely free. Find out by phone whether coverage is available in your area.", "নিউ কানেকশন: ০৯৬৩৮-৪৮৬০৬৫": "New connection: 09638-486065", "ফ্রি সেটআপ": "Free setup", "১৭৫+ সক্রিয় লাইন": "175+ active lines", "মাহমুদুল হাসান": "Mahmudul Hasan", "নেতৃত্বে": "leadership", "ব্রাঞ্চ ম্যানেজার · Delta Software LTD — রংপুর শাখা": "Branch Manager · Delta Software LTD — Rangpur branch", "রংপুর অঞ্চলে ডেল্টা ফাইবারের প্রতিটি লাইন, প্রতিটি ইনস্টলেশন আর প্রতিটি কাস্টমার কলের পেছনে একটাই লক্ষ্য — নির্ভরযোগ্য সংযোগ। ব্রাঞ্চ ম্যানেজার হিসেবে তিনি মিঠাপুকুর পপের নেটওয়ার্ক, ফিল্ড টিম ও কাস্টমার কেয়ার সরাসরি সমন্বয় করেন। নতুন কানেকশন, লাইন ডাউন, বিল সংক্রান্ত জটিলতা কিংবা সার্ভিসের মান — যেকোনো বিষয়ে সরাসরি তাঁর সাথে কথা বলা যাবে।": "Behind every line, every installation and every customer call in the Rangpur region there is one single goal — a reliable connection. As branch manager he directly coordinates the network of the Mithapukur POP, the field team and customer care. A new connection, a line going down, a billing complication or the quality of service — on any of these you can speak to him directly.", "রংপুর ও মিঠাপুকুর পপ": "Rangpur & Mithapukur POP", "সরাসরি হটলাইন": "Direct hotline", "সকাল ৯টা – রাত ৮টা": "9 AM – 8 PM", "প্রতিদিন কাস্টমার কেয়ার": "Customer care every day", "অফিসিয়াল ইমেইল": "Official email", "সরাসরি কল করুন": "Call directly", "হোয়াটসঅ্যাপ": "WhatsApp", "“আমার কাছে ইন্টারনেট শুধু একটা লাইন নয় — প্রতিটা বাসার ভরসা। লাইন নামলে সেটা আমার নিজের দায়িত্ব।”": "“To me the internet is not just a line — it is every home's trust. If the line goes down, that is my own responsibility.”", "— মাহমুদুল হাসান, ব্রাঞ্চ ম্যানেজার": "— Mahmudul Hasan, Branch Manager", "রংপুর ও মিঠাপুকুরে ফাইবার হোম ব্রডব্যান্ড, কর্পোরেট লাইন ও ডেডিকেটেড ব্যান্ডউইথ সেবা। অনলাইন বিল পেমেন্ট আর ২৪/৭ কাস্টমার কেয়ার — এক জায়গায়।": "Fiber home broadband, corporate lines and dedicated bandwidth service in Rangpur and Mithapukur. Online bill payment and 24/7 customer care — in one place.", "ব্রাঞ্চ ম্যানেজার": "Branch Manager", "দ্রুত লিংক": "Quick links", "অনলাইন বিল পেমেন্ট": "Online bill payment", "মেইন ওয়েবসাইট": "Main website", "যোগাযোগ": "Contact", "হটলাইন: ০৯৬৩৮-৪৮৬০৬৫": "Hotline: 09638-486065", "মিঠাপুকুর, রংপুর": "Mithapukur, Rangpur", "ব্রাঞ্চ অফিস · শনি–বৃহস্পতি ৯টা–৮টা": "Branch office · Sat–Thu, 9 AM–8 PM", "২০২৬": "2026", "Delta Software LTD. সর্বস্বত্ব সংরক্ষিত।": "Delta Software LTD. All rights reserved.", "Branch Manager: মাহমুদুল হাসান · Powered by": "Branch Manager: Mahmudul Hasan · Powered by", "মেনু": "Menu", "যেমন: মিঠাপুকুর, রংপুর সদর...": "e.g. Mithapukur, Rangpur Sadar...", "মাহমুদুল হাসান — ব্রাঞ্চ ম্যানেজার, Delta Software LTD": "Mahmudul Hasan — Branch Manager, Delta Software LTD", "উপরে যান": "Back to top", "Delta Software LTD | ফাইবার ইন্টারনেট, অনলাইন বিল পেমেন্ট ও ২৪/৭ সাপোর্ট": "Delta Software LTD | Fiber Internet, Online Bill Payment & 24/7 Support", "Delta Software LTD — রংপুর ও মিঠাপুকুরে ফাইবার হোম ব্রডব্যান্ড, কর্পোরেট লাইন, ডেডিকেটেড ব্যান্ডউইথ, অনলাইন বিল পেমেন্ট ও ২৪/৭ কাস্টমার কেয়ার।": "Delta Software LTD — fiber home broadband, corporate lines, dedicated bandwidth, online bill payment and 24/7 customer care in Rangpur and Mithapukur.", "নতুন কনেকশন": "New Connection", "নিতে চান?": "— get started?", "ফর্মটা পূরণ করে পাঠান — টিম ২৪ ঘণ্টার মধ্যে কল দেবে। জরুরি হলে সরাসরি": "Fill the form and send it — the team will call within 24 hours. If it is urgent, call", "-এ কল করুন।": " directly.", "আপনার নাম": "Your name", "মোবাইল নম্বর": "Mobile number", "এলাকা / উপজেলা": "Area / upazila", "প্যাকেজ বেছে নিন": "Choose a package", "বাসার ঠিকানা": "Home address", "কিছু বলতে চান?": "Anything to add?", "(ঐচ্ছিক)": "(optional)", "যেমন: মো. রফিকুল ইসলাম": "e.g. Md. Rafiqul Islam", "বাসা / রোড / ল্যান্ডমার্ক": "House / road / landmark", "ইনস্টলেশনের সুবিধাজনক সময়, বর্তমান প্রোভাইডার ইত্যাদি": "A convenient time for installation, your current provider, etc.", "যেটা পছন্দ — বলুন": "Not sure — advise me", "কর্পোরেট / ডেডিকেটেড ব্যান্ডউইথ": "Corporate / dedicated bandwidth", "কর্পোরেট / ডেডিকেটেড": "Corporate / dedicated", "রিকোয়েস্ট তৈরি করুন": "Create request", "কল করুন ০৯৬৩৮-৪৮৬০৬৫": "Call 09638-486065", "সাবমিট করলে আপনার তথ্য দিয়ে রেফারেন্স নম্বরসহ একটা রিকোয়েস্ট তৈরি হবে — সেটা": "Submitting builds a request with a reference number — you can then send it", "ইমেইলে": "by email", "পাঠাতে বা": "or", "কপি": "copy", "করে হোয়াটসঅ্যাপ/মেসেঞ্জারে দিতে পারবেন। কোনো তথ্য সার্ভারে জমা হয় না।": "it and paste it into WhatsApp or Messenger. Nothing is stored on a server.", "রিকোয়েস্ট তৈরি হয়েছে": "Request created", "রেফারেন্স:": "Reference:", "ইমেইলে পাঠান": "Send by email", "বিস্তারিত কপি করুন": "Copy the details", "কপি হয়েছে ✓": "Copied ✓", "ইমেইল বাটনে চাপলে আপনার মেইল অ্যাপ খুলবে — শুধু Send চাপুন।": "The email button opens your mail app — just press Send.", "আপনার এলাকা আমাদের কাভারেজ লিস্টে আছে — টিম কল দেবে।": "Your area is on our coverage list — the team will call you.", "এলাকাটা লিস্টে পাইনি — তবু পাঠান, টিম ফোনে ফাইনাল কনফার্ম করবে।": "That area is not in the list — send it anyway, the team will confirm by phone.", "সেটআপ সম্পূর্ণ ফ্রি": "Setup completely free", "অনলাইন বিল পেমেন্ট, ২৪/৭ সাপোর্ট": "Online bill payment, 24/7 support", "সাপোর্ট: ০৯৬৩৮-৪৮৬০৬৫": "Support: 09638-486065", "আপনার নাম লিখুন (কমপক্ষে ৩ অক্ষর)।": "Please enter your name (at least 3 characters).", "মোবাইল নম্বর ১১ ডিজিটের হতে হবে — যেমন ০১৭XXXXXXXX।": "The mobile number must be 11 digits — e.g. 017XXXXXXXX.", "এলাকা বা উপজেলার নাম লিখুন।": "Please enter your area or upazila.", "কপি করা গেল না — টেক্সটটা হাতে কপি করুন।": "Copy failed — please copy the text by hand.", "টেস্ট চলছে…": "Testing…", "পিং যাচাই হচ্ছে…": "Checking ping…", "ডাউনলোড মাপা হচ্ছে…": "Measuring download…", "আপলোড মাপা হচ্ছে…": "Measuring upload…", "ফলাফল প্রস্তুত": "Result ready", "ডেমো সম্পন্ন ✓": "Demo complete ✓", "আবার টেস্ট": "Test again", "এলাকার নাম লিখুন।": "Please enter an area name.", "সম্ভাব্য কভারেজ এলাকা — অফিস থেকে ফাইনাল কনফার্ম করুন: ০৯৬৩৮-৪৮৬০৬৫": "Likely coverage area — confirm the final details with the office: 09638-486065", "লিস্টে পাইনি — তবু কল করুন, সম্প্রসারণ চলছে: ০৯৬৩৮-৪৮৬০৬৫": "Not found in the list — call us anyway, expansion is ongoing: 09638-486065", "আপনার অভিজ্ঞতা জানান": "Share your experience", "সার্ভিস নিয়ে আপনার মতামত আমাদের কাছে গুরুত্বপূর্ণ। রিভিউ পাঠালে টিম যাচাই করে ওয়েবসাইটে যোগ করে দেয়।": "Your opinion about our service matters. Once you send a review, our team verifies it and adds it to the website.", "নাম, এলাকা ও রেটিংসহ রিভিউ তৈরি হবে": "A review is built with your name, area and rating", "ইমেইলে পাঠান, বা কপি করে মেসেজে দিন": "Send it by email, or copy it into a message", "কোনো তথ্য সার্ভারে জমা হয় না": "Nothing is stored on a server", "রেটিং দিন": "Your rating", "রেটিং": "Rating", "১ স্টার": "1 star", "২ স্টার": "2 stars", "৩ স্টার": "3 stars", "৪ স্টার": "4 stars", "৫ স্টার": "5 stars", "আপনার রিভিউ": "Your review", "স্পিড, সাপোর্ট আর ইনস্টলেশন কেমন ছিল — নিজের ভাষায় লিখুন": "How were the speed, support and installation — tell us in your own words", "রিভিউ জমা দিন": "Submit review", "সাবমিট করলে আপনার নাম, এলাকা, রেটিং দিয়ে একটা রিভিউ তৈরি হবে — সেটা ইমেইলে পাঠাতে বা কপি করতে পারবেন। কোনো তথ্য সার্ভারে জমা হয় না।": "Submitting builds a review from your name, area and rating — you can then send it by email or copy it. Nothing is stored on a server.", "রিভিউ প্রস্তুত — ধন্যবাদ!": "Review ready — thank you!", "লাইভ": "Live", "চ্যাট": "Chat", "প্যাকেজ, বিল নাকি লাইন ডাউন — যেকোনো বিষয়ে এখনই লিখুন, টিম সরাসরি উত্তর দেবে।": "Package, bill or a line that is down — write to us now and the team answers right away.", "চ্যাট না খুললে সরাসরি কল করুন": "If the chat does not open, call us directly", "— ২৪/৭ সাপোর্ট।": "— 24/7 support.", "লাইভ চ্যাট": "Live chat"};
+/* Delta Software LTD — language (bn/en) + theme (light/dark) runtime.
+   Injected inline into index.html by preview/build.py — no external deps. */
+(function () {
+  var H = document.documentElement, BODY = document.body;
+  var DICT = window.__DELTA_DICT__ || {};
+  var BNR = /[\u0980-\u09FF]/;
+  var BNUM = /[\u09E6-\u09EF]/;
+
+  function norm(s) { return String(s).replace(/\s+/g, ' ').trim(); }
+  function lat(s) {
+    return String(s).replace(/[\u09E6-\u09EF]/g, function (d) {
+      return String(d.charCodeAt(0) - 0x09E6);
+    });
+  }
+  function has(k) { return Object.prototype.hasOwnProperty.call(DICT, k); }
+
+  /* storage is unavailable inside sandboxed iframes — never let it throw */
+  function load(k, d) { try { var v = localStorage.getItem('delta.' + k); return v === null ? d : v; } catch (e) { return d; } }
+  function save(k, v) { try { localStorage.setItem('delta.' + k, v); } catch (e) {} }
+
+  var LANG = load('lang', 'en');
+  var THEME = load('theme', 'dark');
+  if (LANG !== 'bn') LANG = 'en';
+  if (THEME !== 'light') THEME = 'dark';
+
+  var mem = new WeakMap();     // textNode -> original text
+  var amem = new WeakMap();    // element  -> {attr: original}
+  var head = { title: null, desc: null };
+
+  function trNode(n) {
+    if (!n || n.nodeType !== 3) return;
+    var p = n.parentNode;
+    if (!p) return;
+    var tag = p.nodeName;
+    if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'NOSCRIPT') return;
+    var cur = n.nodeValue;
+    if (!cur) return;
+    var key = norm(cur);
+    if (!key) return;
+
+    if (LANG === 'en') {
+      var out = has(key) ? DICT[key] : null;
+      if (out === null) {
+        if (!BNR.test(cur)) return;
+        out = lat(key);
+        if (out === key) return;
+      }
+      if (!mem.has(n)) mem.set(n, cur);
+      var lead = /^\s*/.exec(cur)[0], trail = /\s*$/.exec(cur)[0];
+      var next = lead + out + trail;
+      if (next !== cur) n.nodeValue = next;
+    } else if (mem.has(n)) {
+      var o = mem.get(n);
+      if (o !== n.nodeValue) n.nodeValue = o;
+    }
+  }
+
+  function walk(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { trNode(root); return; }
+    if (root.nodeType !== 1 && root.nodeType !== 9) return;
+    var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+    var n, list = [];
+    while ((n = tw.nextNode())) list.push(n);
+    for (var i = 0; i < list.length; i++) trNode(list[i]);
+  }
+
+  var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
+  function trAttrs() {
+    var els, i, j, el, a, v, store, key, out;
+    els = BODY.querySelectorAll('[placeholder],[title],[aria-label],[alt]');
+    for (i = 0; i < els.length; i++) {
+      el = els[i];
+      store = amem.get(el) || {};
+      for (j = 0; j < ATTRS.length; j++) {
+        a = ATTRS[j];
+        if (!el.hasAttribute(a)) continue;
+        v = el.getAttribute(a);
+        if (LANG === 'en') {
+          if (!(a in store)) store[a] = v;
+          key = norm(v);
+          out = has(key) ? DICT[key] : (BNR.test(v) ? lat(key) : null);
+          if (out !== null && out !== v) el.setAttribute(a, out);
+        } else if (a in store) {
+          if (el.getAttribute(a) !== store[a]) el.setAttribute(a, store[a]);
+        }
+      }
+      amem.set(el, store);
+    }
+  }
+
+  function trHead() {
+    var t = document.querySelector('title');
+    var d = document.querySelector('meta[name="description"]');
+    if (t) {
+      if (head.title === null) head.title = t.textContent;
+      var k = norm(head.title);
+      t.textContent = LANG === 'en' ? (has(k) ? DICT[k] : lat(k)) : head.title;
+    }
+    if (d) {
+      if (head.desc === null) head.desc = d.getAttribute('content') || '';
+      var k2 = norm(head.desc);
+      d.setAttribute('content', LANG === 'en' ? (has(k2) ? DICT[k2] : lat(k2)) : head.desc);
+    }
+  }
+
+  /* ---------- language ---------- */
+  var langSeg = document.getElementById('langSeg'),
+      langSegM = document.getElementById('langSegM');
+
+  function paintLang() {
+    var groups = [langSeg, langSegM];
+    for (var g = 0; g < groups.length; g++) {
+      if (!groups[g]) continue;
+      var bs = groups[g].querySelectorAll('button');
+      for (var i = 0; i < bs.length; i++) {
+        bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-lang') === LANG ? 'true' : 'false');
+      }
+    }
+  }
+
+  function applyLang(next, persist) {
+    LANG = next === 'bn' ? 'bn' : 'en';
+    if (persist) save('lang', LANG);
+    H.setAttribute('lang', LANG);
+    walk(BODY);
+    trAttrs();
+    trHead();
+    paintLang();
+  }
+
+  /* ---------- theme ---------- */
+  var themeBtn = document.getElementById('themeBtn'),
+      themeBtnM = document.getElementById('themeBtnM'),
+      iconSun = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 12H2M22 12h-2.2M5.6 5.6 4 4M20 20l-1.6-1.6M18.4 5.6 20 4M4 20l1.6-1.6"/></svg>',
+      iconMoon = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>';
+
+  function paintTheme() {
+    H.setAttribute('data-theme', THEME);
+    var tc = document.querySelector('meta[name="theme-color"]');
+    if (tc) tc.setAttribute('content', THEME === 'dark' ? '#080F1B' : '#14489C');
+    var btns = [themeBtn, themeBtnM];
+    for (var i = 0; i < btns.length; i++) {
+      if (!btns[i]) continue;
+      btns[i].innerHTML = THEME === 'dark' ? iconSun : iconMoon;
+      btns[i].setAttribute('aria-label', THEME === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+      btns[i].setAttribute('title', THEME === 'dark' ? 'Light mode' : 'Dark mode');
+    }
+  }
+
+  function applyTheme(next, persist) {
+    THEME = next === 'light' ? 'light' : 'dark';
+    if (persist) save('theme', THEME);
+    paintTheme();
+  }
+
+  /* ---------- wiring ---------- */
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest ? e.target.closest('button[data-lang]') : null;
+    if (t) { e.preventDefault(); applyLang(t.getAttribute('data-lang'), true); return; }
+    if (e.target.closest && e.target.closest('#themeBtn,#themeBtnM')) {
+      e.preventDefault(); applyTheme(THEME === 'dark' ? 'light' : 'dark', true);
+    }
+  });
+
+  /* keep runtime-generated content (counters, gauge, coverage result) in sync */
+  var mo = null;
+  function observe() {
+    if (!('MutationObserver' in window)) return;
+    if (mo) mo.disconnect();
+    mo = new MutationObserver(function (muts) {
+      if (LANG !== 'en') return;
+      mo.disconnect();
+      for (var i = 0; i < muts.length; i++) {
+        var m = muts[i];
+        if (m.type === 'characterData') trNode(m.target);
+        else if (m.addedNodes) for (var j = 0; j < m.addedNodes.length; j++) walk(m.addedNodes[j]);
+      }
+      mo.observe(BODY, { childList: true, subtree: true, characterData: true });
+    });
+    mo.observe(BODY, { childList: true, subtree: true, characterData: true });
+  }
+
+  /* public hook (used by the build's own tests) */
+  window.DeltaI18n = {
+    setLang: function (l) { applyLang(l, true); },
+    setTheme: function (t) { applyTheme(t, true); },
+    lang: function () { return LANG; },
+    theme: function () { return THEME; }
+  };
+
+  applyTheme(THEME, false);
+  applyLang(LANG, false);
+  observe();
+})();
+</script>
+<!-- /delta i18n+theme runtime -->
 </body>
 </html>

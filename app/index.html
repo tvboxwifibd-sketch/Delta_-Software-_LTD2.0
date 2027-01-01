@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<script>/* no-flash: apply saved language/theme before first paint */
+try{var d=document.documentElement;
+if(localStorage.getItem('dlt_theme')==='dark')d.setAttribute('data-theme','dark');
+if(localStorage.getItem('dlt_lang')==='en')d.setAttribute('data-dlt-lang','en');}catch(e){}
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Delta যুক্ত | কাস্টমার অ্যাপ</title>
+<meta name="theme-color" content="#07204C">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{
+  --card:#fff; --card-2:#fff;
+  --blue:#14489C; --blue-d:#0B2E68; --blue-x:#07204C; --blue-l:#2A6BD6; --blue-soft:#E8F0FD;
+  --red:#E31E24; --red-soft:#FDECEC;
+  --ink:#0B1B33; --muted:#5F7189; --line:#E5EBF5; --bg:#F4F7FC; --white:#fff;
+  --ok:#0E9F6E; --ok-soft:#E6F8F1; --warn:#E08A00; --warn-soft:#FFF4E0;
+  --ff:'Hind Siliguri','Noto Sans Bengali','SolaimanLipi',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.22,.68,0,1);
+  --sh:0 10px 30px rgba(11,27,51,.10);
+  --sh-l:0 30px 70px rgba(11,27,51,.28);
+  --nav:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:var(--ff);background:#0B1B33;color:var(--ink);font-size:15px;line-height:1.6;
+  display:grid;place-items:center;min-height:100vh;padding:22px 12px}
+button{font-family:inherit;font-size:inherit;color:inherit;border:0;background:none;cursor:pointer}
+input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+
+/* ---------- phone frame (desktop) ---------- */
+.phone{position:relative;width:min(420px,100%);height:min(860px,calc(100vh - 44px));background:var(--bg);
+  border-radius:44px;box-shadow:var(--sh-l),0 0 0 11px #0d1729,0 0 0 13px #253449;
+  overflow:hidden;display:flex;flex-direction:column;isolation:isolate}
+.notch{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:112px;height:26px;background:#0d1729;
+  border-radius:0 0 18px 18px;z-index:60}
+.statusbar{position:absolute;top:0;left:0;right:0;height:40px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 24px;font-size:12.5px;font-weight:800;color:#fff;z-index:55;letter-spacing:.02em}
+.statusbar.dark{color:var(--ink)}
+.sb-r{display:flex;gap:5px;align-items:center}
+
+/* ---------- app ---------- */
+.app{position:relative;flex:1;display:flex;flex-direction:column;min-height:0;background:var(--bg)}
+.screen{flex:1;overflow-y:auto;overflow-x:hidden;padding:52px 16px calc(var(--nav) + 22px);scroll-behavior:smooth;display:none}
+.screen.on{display:block;animation:fade .28s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.screen::-webkit-scrollbar{width:0}
+
+/* ---------- top hero ---------- */
+.hero{background:linear-gradient(160deg,var(--blue-x),var(--blue-d) 55%,var(--blue));color:#fff;margin:-52px -16px 0;
+  padding:58px 18px 20px;border-radius:0 0 26px 26px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;right:-80px;top:-90px;
+  background:radial-gradient(circle,rgba(42,107,214,.6),transparent 68%)}
+.hero::after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;left:-60px;bottom:-90px;
+  background:radial-gradient(circle,rgba(227,30,36,.42),transparent 70%)}
+.hero>*{position:relative;z-index:1}
+.hi{display:flex;align-items:center;gap:11px}
+.hi .hi-av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:17px;
+  background:linear-gradient(135deg,rgba(255,255,255,.28),rgba(255,255,255,.12));border:2px solid rgba(255,255,255,.32);flex:0 0 auto}
+.hi b{display:block;font-size:15px;line-height:1.25}
+.hi span{font-size:11.5px;color:#B9D0F2}
+.hero .badge{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.24);padding:5px 11px;border-radius:100px;font-size:11px;font-weight:800}
+.pulse{width:7px;height:7px;border-radius:50%;background:#3DE08F;box-shadow:0 0 0 0 rgba(61,224,143,.7);animation:pd 1.9s infinite}
+@keyframes pd{0%{box-shadow:0 0 0 0 rgba(61,224,143,.6)}70%{box-shadow:0 0 0 10px rgba(61,224,143,0)}100%{box-shadow:0 0 0 0 rgba(61,224,143,0)}}
+
+.plan-card{margin-top:16px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:14px 16px;backdrop-filter:blur(8px);display:flex;align-items:center;gap:14px}
+.ring{width:66px;height:66px;flex:0 0 auto;position:relative;display:grid;place-items:center}
+.ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.ring .t{fill:none;stroke:rgba(255,255,255,.18);stroke-width:6}
+.ring .p{fill:none;stroke:#6FE3B0;stroke-width:6;stroke-linecap:round;transition:stroke-dashoffset 1s var(--ease)}
+.ring b{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.plan-card .t1{font-size:12px;color:#B9D0F2;font-weight:700}
+.plan-card .t2{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.plan-card .t3{font-size:11.5px;color:#B9D0F2;margin-top:2px}
+
+/* ---------- sections / cards ---------- */
+.sec-t{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:22px 2px 10px}
+.sec-t h2{font-size:14.5px;font-weight:800;letter-spacing:-.01em}
+.sec-t button{font-size:12px;font-weight:800;color:var(--blue)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 1px 2px rgba(11,27,51,.04)}
+.pad{padding:16px}
+.row{display:flex;align-items:center;gap:12px}
+.row+.row{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.row .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto}
+.ic.b{background:var(--blue-soft);color:var(--blue)}
+.ic.g{background:var(--ok-soft);color:var(--ok)}
+.ic.r{background:var(--red-soft);color:var(--red)}
+.ic.y{background:var(--warn-soft);color:var(--warn)}
+.row .tx{flex:1;min-width:0}
+.row .tx b{display:block;font-size:13.8px;font-weight:700}
+.row .tx span{font-size:11.8px;color:var(--muted)}
+.row .rt{font-size:13px;font-weight:800;white-space:nowrap}
+
+/* quick actions */
+.qa{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:14px}
+.qa button{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 4px 10px;
+  display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;font-weight:800;color:var(--blue-d);
+  transition:transform .2s var(--ease),box-shadow .2s,border-color .2s}
+.qa button:active{transform:scale(.96)}
+.qa button:hover{border-color:#C3D8F7;box-shadow:var(--sh)}
+.qa .ic{width:34px;height:34px;border-radius:11px}
+
+/* bill */
+.bill-hero{background:linear-gradient(150deg,#0B2E68,#14489C);border-radius:20px;padding:20px;color:#fff;position:relative;overflow:hidden}
+.bill-hero::after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-70px;bottom:-100px;
+  background:radial-gradient(circle,rgba(227,30,36,.45),transparent 70%)}
+.bill-hero .lbl{font-size:12px;color:#B9D0F2;font-weight:700}
+.bill-hero .amt{font-size:38px;font-weight:800;letter-spacing:-.04em;line-height:1.1;margin:4px 0 2px}
+.bill-hero .due{font-size:12.5px;color:#FFCFD1;font-weight:700}
+.bill-hero .btn-row{display:flex;gap:9px;margin-top:16px;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 18px;border-radius:13px;
+  font-weight:800;font-size:14px;transition:transform .18s var(--ease),box-shadow .2s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn-red{background:linear-gradient(135deg,var(--red),#C4161C);color:#fff;box-shadow:0 8px 20px rgba(227,30,36,.34)}
+.btn-white{background:var(--card);color:var(--blue-d);box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.btn-line{background:var(--card);border:1.5px solid var(--line);color:var(--blue-d)}
+.btn-full{width:100%}
+.btn:disabled{opacity:.55;transform:none}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:100px;font-size:11px;font-weight:800}
+.chip.ok{background:var(--ok-soft);color:#0A7A54}
+.chip.bad{background:var(--red-soft);color:#B3141A}
+.chip.mid{background:var(--warn-soft);color:#9A6100}
+.chip.blue{background:var(--blue-soft);color:var(--blue)}
+.chip.g{background:#EEF2F8;color:var(--muted)}
+
+/* charts */
+.chart{width:100%;height:76px;display:block}
+.chart-legend{display:flex;gap:14px;margin-top:8px;font-size:11px;color:var(--muted);font-weight:700}
+.chart-legend i{width:8px;height:8px;border-radius:3px;display:inline-block;margin-right:5px}
+
+/* gauge */
+.gauge-wrap{display:flex;align-items:center;gap:18px}
+.gauge{width:118px;height:118px;position:relative;flex:0 0 auto;display:grid;place-items:center}
+.gauge svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.gauge .t{fill:none;stroke:#E9EFF8;stroke-width:9}
+.gauge .p{fill:none;stroke:url(#gg);stroke-width:9;stroke-linecap:round;transition:stroke-dashoffset 1.1s var(--ease)}
+.gauge .c{text-align:center}
+.gauge .c b{display:block;font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.gauge .c span{font-size:9.5px;color:var(--muted);font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.metrics{flex:1;display:grid;gap:8px}
+.metrics div{display:flex;justify-content:space-between;font-size:12.5px}
+.metrics b{font-weight:800}
+
+/* ping */
+.ping-out{background:#0B1B33;border-radius:14px;padding:13px 14px;font-family:ui-monospace,Menlo,Consolas,monospace;
+  font-size:11.5px;color:#8DE3B8;height:112px;overflow-y:auto;line-height:1.75}
+.ping-out .warn{color:#FFD48A}
+.ping-out .err{color:#FF9AA0}
+
+/* tickets */
+.tk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 14px;margin-bottom:9px}
+.tk b{font-size:13.5px;display:block;margin-bottom:3px;line-height:1.35}
+.tk .mt{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);margin-top:7px;flex-wrap:wrap}
+.tk textarea{width:100%;border:1.4px solid var(--line);border-radius:11px;padding:9px 11px;margin-top:9px;
+  font-size:13px;min-height:58px;resize:vertical;background:#FBFDFF}
+.tk textarea:focus{outline:none;border-color:var(--blue)}
+
+/* forms */
+.f{margin-bottom:13px}
+.f label{display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:6px;letter-spacing:.03em}
+.f input,.f select,.f textarea{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-size:14px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(20,72,156,.1)}
+.otp{display:flex;gap:9px;justify-content:center;margin:6px 0 14px}
+.otp input{width:52px;height:56px;text-align:center;font-size:22px;font-weight:800;border-radius:13px;
+  border:1.6px solid var(--line);background:var(--card);letter-spacing:0}
+.otp input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(20,72,156,.12)}
+.otp input.filled{border-color:var(--blue);background:var(--blue-soft)}
+
+/* profile rows */
+.plist{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.plist button,.plist div.pitem{width:100%;display:flex;align-items:center;gap:12px;padding:14px 15px;text-align:left;
+  border-bottom:1px solid #F1F5FB;font-size:13.8px;font-weight:600;transition:background .15s}
+.plist button:last-child,.plist div.pitem:last-child{border-bottom:0}
+.plist button:hover{background:#F7FAFF}
+.plist .ar{margin-left:auto;color:#A8B7CC}
+
+/* bottom nav */
+.nav{position:absolute;left:0;right:0;bottom:0;height:var(--nav);background:rgba(255,255,255,.96);backdrop-filter:blur(16px);
+  border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);z-index:50;padding-bottom:env(safe-area-inset-bottom)}
+.nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:9.8px;
+  font-weight:800;color:#94A3B8;transition:color .2s;position:relative}
+.nav button.on{color:var(--blue)}
+.nav button.on::before{content:"";position:absolute;top:0;width:26px;height:3px;border-radius:0 0 4px 4px;background:var(--red)}
+.nav svg{transition:transform .25s var(--ease)}
+.nav button.on svg{transform:translateY(-1px) scale(1.06)}
+
+/* sheet + toast */
+.sheet-scrim{position:absolute;inset:0;background:rgba(7,32,76,.45);z-index:80;opacity:0;pointer-events:none;transition:opacity .25s}
+.sheet-scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--card);border-radius:24px 24px 0 0;z-index:81;padding:8px 18px 22px;
+  transform:translateY(102%);transition:transform .32s var(--ease);max-height:86%;overflow-y:auto}
+.sheet.on{transform:none}
+.sheet .grab{width:40px;height:4px;border-radius:4px;background:#DCE4F0;margin:6px auto 14px}
+.sheet h3{font-size:16px;margin-bottom:4px}
+.sheet p.sub{font-size:12.5px;color:var(--muted);margin-bottom:16px}
+.toast{position:absolute;left:50%;bottom:calc(var(--nav) + 16px);transform:translate(-50%,14px);background:#0B2E68;color:#fff;
+  padding:11px 18px;border-radius:12px;font-size:12.5px;font-weight:700;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s var(--ease);max-width:90%;text-align:center;display:flex;gap:8px;align-items:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast svg{color:#6FE3B0;flex:0 0 auto}
+
+/* mobile: fullscreen */
+@media(max-width:520px){
+  body{padding:0;background:var(--bg)}
+  .phone{width:100%;height:100vh;height:100dvh;border-radius:0;box-shadow:none}
+  .notch{display:none}
+  .statusbar{display:none}
+  .screen{padding-top:16px}
+  .hero{margin-top:-16px;padding-top:22px;border-radius:0 0 24px 24px}
+  .nav{border-radius:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ==================== dark theme ==================== */
+html[data-theme="dark"]{
+  --bg:#070F1C; --card:#0F1B2E; --card-2:#0B1523; --white:#0F1B2E;
+  --ink:#E7EEFB; --muted:#8FA3BF; --line:#1D2D45;
+  --blue-soft:#13243D; --red-soft:#3A171B; --ok-soft:#0C2A22; --warn-soft:#302410;
+  --sh-s:0 1px 3px rgba(0,0,0,.5); --sh:0 10px 30px rgba(0,0,0,.55); --sh-l:0 24px 60px rgba(0,0,0,.65);
+}
+html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .chip.gray{background:#1A2740;color:#9FB2CC}
+html[data-theme="dark"] .chip.blue{background:#152A49;color:#8FB6F5}
+html[data-theme="dark"] .chip.ok{color:#37D39B}
+html[data-theme="dark"] .chip.bad{color:#FF7B80}
+html[data-theme="dark"] .chip.mid{color:#E8B154}
+html[data-theme="dark"] .btn-line{color:#BBD4FA}
+html[data-theme="dark"] .btn-line:hover{border-color:var(--blue-l);color:#8FB6F5}
+html[data-theme="dark"] .seg{background:#0A1424}
+html[data-theme="dark"] .seg button.on{background:#17263D;color:#DCE8FB}
+html[data-theme="dark"] th{background:#0C1727}
+html[data-theme="dark"] td,html[data-theme="dark"] .list-row,html[data-theme="dark"] .card-h{border-color:#182740}
+html[data-theme="dark"] tbody tr:hover{background:#12203A}
+html[data-theme="dark"] .donut::after{background:var(--card)}
+html[data-theme="dark"] .empty,html[data-theme="dark"] .muted{color:var(--muted)}
+/* language + theme switch */
+.langseg{display:inline-flex;align-items:center;background:#EFF4FB;border:1px solid var(--line);border-radius:100px;padding:3px;gap:2px}
+.langseg button{padding:4px 11px;border-radius:100px;font-size:12px;font-weight:800;color:var(--muted);transition:.18s}
+.langseg button.on{background:linear-gradient(135deg,var(--blue),var(--blue-l));color:#fff;box-shadow:0 4px 12px rgba(20,72,156,.3)}
+.themebtn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:var(--ink);transition:.2s}
+.themebtn:hover{border-color:var(--blue);color:var(--blue)}
+.themebtn .i-sun{display:none}
+html[data-theme="dark"] .themebtn{background:#0C1727;color:#F4C463}
+html[data-theme="dark"] .themebtn .i-sun{display:block}
+html[data-theme="dark"] .themebtn .i-moon{display:none}
+html[data-theme="dark"] .langseg{background:#0A1424}
+/* language + theme switch (floating, above the tab bar) */
+.toggles{position:absolute;right:12px;bottom:calc(var(--nav) + 12px);z-index:70;display:flex;align-items:center;gap:7px;
+  background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:100px;padding:4px 5px 4px 6px;
+  box-shadow:0 8px 22px rgba(11,27,51,.16);backdrop-filter:blur(8px)}
+.toggles .langseg{background:transparent;border:0;padding:0}
+.toggles .langseg button{padding:3px 9px;font-size:11.5px}
+.toggles .themebtn{width:28px;height:28px;border:0;background:transparent}
+html[data-theme="dark"] .toggles{background:rgba(15,27,46,.94);border-color:var(--line)}
+
+html[data-theme="dark"] .qa button{color:#DCE8FB}
+html[data-theme="dark"] .qa button:hover{border-color:var(--blue-l)}
+html[data-theme="dark"] .qa button .ic.b{background:var(--blue-soft);color:#7FA9EE}
+html[data-theme="dark"] .btn-line{background:var(--card);border-color:var(--line);color:#C9DCFB}
+html[data-theme="dark"] .sheet{background:var(--card)}
+html[data-theme="dark"] .sheet .sub,html[data-theme="dark"] .muted{color:var(--muted)}
+html[data-theme="dark"] .toast{background:#101D31}
+html[data-theme="dark"] .statusbar{color:#fff}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="notch"></div>
+  <div class="statusbar" id="sbar">
+    <span>৯:৪১</span>
+    <span class="sb-r">
+      <svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4" y="5" width="3" height="6" rx="1"/><rect x="8" y="2.5" width="3" height="8.5" rx="1"/><rect x="12" y="0" width="3" height="11" rx="1" opacity=".45"/></svg>
+      <svg width="15" height="11" viewBox="0 0 24 18" fill="currentColor"><path d="M12 3C7.5 3 3.4 4.8.4 7.8l1.4 1.4C4.4 6.6 8 5 12 5s7.6 1.6 10.2 4.2l1.4-1.4C20.6 4.8 16.5 3 12 3Zm0 5c-3 0-5.7 1.2-7.7 3.2l1.4 1.4A9 9 0 0 1 12 10a9 9 0 0 1 6.3 2.6l1.4-1.4A10.9 10.9 0 0 0 12 8Zm0 5c-1.6 0-3 .7-4 1.7L12 18l4-3.3c-1-1-2.4-1.7-4-1.7Z"/></svg>
+      <svg width="24" height="11" viewBox="0 0 26 12" fill="none" stroke="currentColor" stroke-width="1.4"><rect x=".7" y=".7" width="21" height="10.6" rx="3"/><rect x="2.5" y="2.5" width="15" height="7" rx="1.6" fill="currentColor"/><path d="M23.5 4v4a2 2 0 0 0 0-4Z" fill="currentColor"/></svg>
+    </span>
+  </div>
+
+  <div class="app">
+    <!-- ===== HOME ===== -->
+    <section class="screen on" id="s-home">
+      <div class="hero">
+        <div class="hi">
+          <div class="hi-av">আ</div>
+          <div><b>স্বাগতম, <span id="firstName">আফ্রিদি</span></b><span>Delta ফাইবার · মিঠাপুকুর, রংপুর</span></div>
+          <span class="badge"><span class="pulse"></span> লাইন সচল</span>
+        </div>
+
+        <div class="plan-card">
+          <div class="ring">
+            <svg viewBox="0 0 66 66">
+              <circle class="t" cx="33" cy="33" r="28"/>
+              <circle class="p" cx="33" cy="33" r="28" stroke-dasharray="175.9" stroke-dashoffset="175.9" id="ringP"/>
+            </svg>
+            <b id="ringDays">১৩</b>
+          </div>
+          <div style="flex:1;min-width:0">
+            <div class="t1">চলতি প্যাকেজ</div>
+            <div class="t2">৳৫২৫ · ২০ Mbps</div>
+            <div class="t3">মেয়াদ শেষ ০৩ জানু ২০২৭ · ১৩ দিন বাকি</div>
+          </div>
+        </div>
+
+        <div class="qa">
+          <button data-go="bill"><span class="ic b"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>বিল পে</button>
+          <button data-do="restart"><span class="ic g"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg></span>রিস্টার্ট</button>
+          <button data-go="signal"><span class="ic r"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 12h4l2-6 4 12 3-8 2 2h5"/></svg></span>সিগন্যাল</button>
+          <button data-go="support"><span class="ic y"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v10Z"/></svg></span>সাপোর্ট</button>
+        </div>
+      </div>
+
+      <div class="sec-t"><h2>আজকের ব্যবহার</h2><span class="chip blue">আনলিমিটেড</span></div>
+      <div class="card pad">
+        <div class="row" style="margin-top:0;padding-top:0;border:0">
+          <div class="ic b"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div>
+          <div class="tx"><b>ডাউনলোড</b><span>আজ এখন পর্যন্ত</span></div>
+          <div class="rt">৮.৪ GB</div>
+        </div>
+        <div class="row">
+          <div class="ic g"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 21V9M7 14l5-5 5 5M5 3h14"/></svg></div>
+          <div class="tx"><b>আপলোড</b><span>আজ এখন পর্যন্ত</span></div>
+          <div class="rt">১.২ GB</div>
+        </div>
+        <svg class="chart" id="usageChart" viewBox="0 0 300 76" preserveAspectRatio="none"></svg>
+        <div class="chart-legend"><span><i style="background:var(--blue)"></i>ডাউনলোড</span><span><i style="background:var(--ok)"></i>আপলোড</span></div>
+      </div>
+
+      <div class="sec-t"><h2>লাইনের অবস্থা</h2></div>
+      <div class="card pad">
+        <div class="row" style="margin-top:0;padding-top:0;border:0">
+          <div class="ic g"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg></div>
+          <div class="tx"><b>ONU সিগন্যাল ভালো</b><span>−১৯.২ dBm · PON 1 / পোর্ট ১২</span></div>
+          <span class="chip ok">স্বাভাবিক</span>
+        </div>
+        <div class="row">
+          <div class="ic b"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div class="tx"><b>চলতি সেশন</b><span>সংযুক্ত · ৩ ঘণ্টা ১২ মিনিট</span></div>
+          <div class="rt">PPPoE</div>
+        </div>
+        <div class="row">
+          <div class="ic y"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+          <div class="tx"><b>পরবর্তী বিল</b><span>০৩ জানু ২০২৭ · ৳৫২৫</span></div>
+          <button class="chip blue" data-go="bill">দেখুন</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BILL ===== -->
+    <section class="screen" id="s-bill">
+      <div class="bill-hero">
+        <div class="lbl">হালনাগাদ বিল</div>
+        <div class="amt">৳৫২৫</div>
+        <div class="due" id="billDue">ডিসেম্বর ২০২৬ সাইকেল · এখনো বাকি নেই</div>
+        <div class="btn-row">
+          <button class="btn btn-red" style="flex:1" data-do="pay">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            এখনই পে করুন
+          </button>
+          <button class="btn btn-white" data-do="receipt">রিসিট</button>
+        </div>
+      </div>
+
+      <div class="sec-t"><h2>পেমেন্ট করার নিয়ম</h2></div>
+      <div class="card pad" style="display:grid;gap:12px">
+        <div class="row" style="margin:0;padding:0;border:0"><div class="ic b"><b style="font-size:13px">১</b></div><div class="tx"><b>পে করুন</b><span>বিকাশ · নগদ · কার্ড — যেকোনো একটা</span></div></div>
+        <div class="row" style="margin:0;padding:0;border:0"><div class="ic b"><b style="font-size:13px">২</b></div><div class="tx"><b>রিসিট দেখুন</b><span>পেমেন্টের সাথে সাথেই অ্যাপে দেখাবে</span></div></div>
+        <div class="row" style="margin:0;padding:0;border:0"><div class="ic b"><b style="font-size:13px">৩</b></div><div class="tx"><b>লাইন চালু</b><span>বিল পরিশোধ হলে সাথে সাথে সক্রিয়</span></div></div>
+      </div>
+
+      <div class="sec-t"><h2>বিলিং হিস্ট্রি</h2></div>
+      <div class="card pad" style="padding:0">
+        <div class="row" style="margin:0;padding:14px 16px"><div class="ic g"><b style="font-size:12px">৳</b></div>
+          <div class="tx"><b>ডিসেম্বর ২০২৬</b><span>পরিশোধিত · ০৩ ডিসে</span></div><div class="rt" style="color:var(--ok)">৳৫২৫</div></div>
+        <div class="row" style="margin:0;padding:14px 16px"><div class="ic g"><b style="font-size:12px">৳</b></div>
+          <div class="tx"><b>নভেম্বর ২০২৬</b><span>পরিশোধিত · ০২ নভে</span></div><div class="rt" style="color:var(--ok)">৳৫২৫</div></div>
+        <div class="row" style="margin:0;padding:14px 16px"><div class="ic g"><b style="font-size:12px">৳</b></div>
+          <div class="tx"><b>অক্টোবর ২০২৬</b><span>পরিশোধিত · ০৪ অক্টো</span></div><div class="rt" style="color:var(--ok)">৳৫২৫</div></div>
+      </div>
+    </section>
+
+    <!-- ===== SIGNAL ===== -->
+    <section class="screen" id="s-signal">
+      <div class="sec-t" style="margin-top:6px"><h2>আপনার লাইনের মান</h2><span class="chip ok"><span class="pulse"></span>লাইভ</span></div>
+      <div class="card pad">
+        <div class="gauge-wrap">
+          <div class="gauge">
+            <svg viewBox="0 0 118 118">
+              <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2A6BD6"/><stop offset="100%" stop-color="#0E9F6E"/></linearGradient></defs>
+              <circle class="t" cx="59" cy="59" r="50"/>
+              <circle class="p" cx="59" cy="59" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16" id="gP"/>
+            </svg>
+            <div class="c"><b>−১৯.২</b><span>dBm</span></div>
+          </div>
+          <div class="metrics">
+            <div><span>স্ট্যাটাস</span><b style="color:var(--ok)">ভালো</b></div>
+            <div><span>ONU পোর্ট</span><b>PON 1 / ১২</b></div>
+            <div><span>আপটাইম</span><b>৩ দিন ৭ ঘণ্টা</b></div>
+            <div><span>প্যাকেট লস</span><b>০%</b></div>
+          </div>
+        </div>
+        <svg class="chart" id="rxChart" viewBox="0 0 300 76" preserveAspectRatio="none" style="margin-top:14px"></svg>
+        <div class="chart-legend"><span><i style="background:#0E9F6E"></i>গত ২৪ ঘণ্টার Rx (−dBm)</span></div>
+      </div>
+
+      <div class="sec-t"><h2>পিং টেস্ট</h2><button data-do="ping">চালান ▸</button></div>
+      <div class="ping-out" id="pingOut">> টেস্ট চালাতে উপরের “চালান” চাপুন
+> গন্তব্য: অ্যাপের সার্ভার · ৪টি প্যাকেট</div>
+
+      <div class="sec-t"><h2>সমস্যা হলে</h2></div>
+      <div class="card pad" style="display:grid;gap:10px">
+        <button class="btn btn-line btn-full" data-go="support">সাপোর্ট টিকেট খুলুন</button>
+        <a class="btn btn-line btn-full" href="tel:+8809638486065">হটলাইনে কল করুন</a>
+      </div>
+    </section>
+
+    <!-- ===== SUPPORT ===== -->
+    <section class="screen" id="s-support">
+      <div class="sec-t" style="margin-top:6px"><h2>আমার টিকেট</h2><span class="chip g" id="tkCount">২টি</span></div>
+      <div id="ticketList"></div>
+
+      <div class="sec-t"><h2>নতুন টিকেট</h2></div>
+      <div class="card pad">
+        <div class="f"><label>সমস্যা কী?</label>
+          <select id="tkCat">
+            <option>ইন্টারনেট ডাউন</option><option>স্পিড কম</option><option>বিল সংক্রান্ত</option>
+            <option>প্যাকেজ পরিবর্তন</option><option>কেবল / ONU সমস্যা</option><option>অন্যান্য</option>
+          </select></div>
+        <div class="f"><label>বিস্তারিত</label><textarea id="tkDesc" rows="3" placeholder="কখন থেকে সমস্যা, রাউটারের বাতি জ্বলে কি না..."></textarea></div>
+        <button class="btn btn-red btn-full" data-do="newticket">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          টিকেট পাঠান
+        </button>
+      </div>
+
+      <div class="sec-t"><h2>সরাসরি সাহায্য</h2></div>
+      <div class="card pad" style="display:grid;gap:10px">
+        <a class="btn btn-line btn-full" href="tel:+8809638486065">📞 ০৯৬৩৮-৪৮৬০৬৫</a>
+        <a class="btn btn-line btn-full" href="https://wa.me/8809638486065">হোয়াটসঅ্যাপে মেসেজ</a>
+      </div>
+    </section>
+
+    <!-- ===== PROFILE ===== -->
+    <section class="screen" id="s-more">
+      <div class="sec-t" style="margin-top:6px"><h2>আমার অ্যাকাউন্ট</h2></div>
+      <div class="card pad">
+        <div class="row" style="margin:0;padding:0;border:0">
+          <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--blue-l));
+            color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px" id="avatar">আ</div>
+          <div class="tx"><b>Afridi H.</b><span>CID #47221 · Afridi@103</span></div>
+          <span class="chip ok">সক্রিয়</span>
+        </div>
+      </div>
+
+      <div class="sec-t"><h2>লাইন</h2></div>
+      <div class="plist">
+        <div class="pitem"><div class="ic b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m21 16-9 5-9-5V8l9-5 9 5v8Z"/></svg></div>
+          <span>প্যাকেজ</span><b class="ar" style="color:var(--ink)">৳৫২৫ · ২০ Mbps</b></div>
+        <div class="pitem"><div class="ic b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <span>এলাকা</span><b class="ar" style="color:var(--ink)">মিঠাপুকুর, রংপুর</b></div>
+        <div class="pitem"><div class="ic b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+          <span>মোবাইল</span><b class="ar" style="color:var(--ink)">01608***32</b></div>
+        <button data-do="pwd">
+          <div class="ic y"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <span>WiFi পাসওয়ার্ড বদলান</span><svg class="ar" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+        <button data-do="restart">
+          <div class="ic g"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg></div>
+          <span>লাইন রিস্টার্ট</span><b class="ar" style="color:var(--muted);font-size:11.5px" id="restartState">দিনে ১ বার</b>
+        </button>
+      </div>
+
+      <div class="sec-t"><h2>সেবা</h2></div>
+      <div class="plist">
+        <a class="pitem" href="https://radius.yetfix.com/customer_login" style="display:flex;align-items:center;gap:12px;padding:14px 15px;border-bottom:1px solid #F1F5FB;font-weight:600;font-size:13.8px">
+          <div class="ic b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg></div>
+          <span>সেলফকেয়ার পোর্টাল</span><svg class="ar" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+        <a class="pitem" href="../hotspot/" style="display:flex;align-items:center;gap:12px;padding:14px 15px;border-bottom:1px solid #F1F5FB;font-weight:600;font-size:13.8px">
+          <div class="ic y"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.6 5.6 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/></svg></div>
+          <span>হটস্পট ভাউচার</span><svg class="ar" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+        <div class="pitem"><div class="ic b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+          <span>অ্যাপ ভার্সন</span><b class="ar" style="color:var(--muted);font-size:12px">১.০ ডেমো</b></div>
+      </div>
+
+      <p style="font-size:11px;color:var(--muted);text-align:center;margin-top:18px;line-height:1.7">
+        Delta যুক্ত · ডেমো ডেটা<br>Powered by Delta Software LTD · রংপুর শাখা</p>
+    </section>
+
+    <!-- bottom nav -->
+    <nav class="nav">
+      <button class="on" data-nav="home">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.6V21h14V9.6"/></svg>হোম</button>
+      <button data-nav="bill">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>বিল</button>
+      <button data-nav="signal">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12h4l2-6 4 12 3-8 2 2h5"/></svg>সিগন্যাল</button>
+      <button data-nav="support">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v10Z"/></svg>সাপোর্ট</button>
+      <button data-nav="more">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg>প্রোফাইল</button>
+    </nav>
+  </div>
+
+  <div class="toggles"><div class="langseg" role="group" aria-label="Language switch" data-i18n-skip><button data-lang="bn" type="button">বাংলা</button><button data-lang="en" type="button">EN</button></div><button class="themebtn" type="button" data-theme-toggle aria-label="Dark mode" title="Dark mode"><svg class="i-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg></button>  </div>
+  <div class="sheet-scrim" id="scrim"></div>
+  <div class="sheet" id="sheet"><div class="grab"></div><div id="sheetBody"></div></div>
+  <div class="toast" id="toast"></div>
+</div>
+<script>
+window.DLT_EN = {"(১৩ দিন)":"(13 days)","> টেস্ট চালাতে উপরের “চালান” চাপুন":"> Press “Run” above to test","> গন্তব্য: অ্যাপের সার্ভার · ৪টি প্যাকেট":"> Target: app server · 4 packets","> ৬৪ bytes · ৪ প্যাকেট পাঠানো হচ্ছে…":"> 64 bytes · sending 4 packets…","> ৬৪ bytes from 103.120.195.1: icmp_seq=1 time=৭ms":"> 64 bytes from 103.120.195.1: icmp_seq=1 time=7ms","CID অনুযায়ী":"By CID","CSV এক্সপোর্ট":"CSV export","Delta ফাইবার · মিঠাপুকুর, রংপুর":"Delta Fiber · Mithapukur, Rangpur","Delta যুক্ত · ডেমো ডেটা":"Delta Jukt · demo data","Mithapukur, রংপুর":"Mithapukur, Rangpur","ONU পোর্ট":"ONU port","ONU সিগন্যাল ভালো":"ONU signal good","ONU ৩০–৬০ সেকেন্ড বন্ধ থাকবে। দিনে একবারই করা যাবে।":"The ONU will stay off for 30–60 seconds. Allowed once a day.","ONU-তে লাল বাতি জ্বলছে":"Red light on the ONU","PPPoE ইউজার":"PPPoE user","PPPoE পাসওয়ার্ড রিসেট হয়েছে — ক্লায়েন্টের ফোনে এসএমএস গেছে":"PPPoE password reset — SMS sent to the client's phone","Powered by Delta Software LTD · রংপুর শাখা":"Powered by Delta Software LTD · Rangpur branch","SMS পাঠান":"Send SMS","SMS পাঠানো হয়েছে — বিলের লিংক সহ":"SMS sent — with the bill link","TK-1038 · গতকাল ২০:৩০":"TK-1038 · yesterday 20:30","TK-1041 · আজ ১০:১২":"TK-1041 · today 10:12","WiFi পাসওয়ার্ড বদলান":"Change WiFi password","অক্টো":"Oct","অক্টোবর ২০২৬":"October 2026","অনুরোধ জমা দিন":"Submit request","অনুরোধ জমা হয়েছে — অনুমোদনের অপেক্ষায়":"Request submitted — awaiting approval","অন্তত ৫ অক্ষর লিখুন":"Type at least 5 characters","অন্যান্য":"Others","অফলাইন":"Offline","অফিসের ঠিকানা SMS-এ পাঠানো হয়েছে":"Office address sent by SMS","অবস্থা":"Status","অ্যাকাউন্টস":"Accounts","অ্যাপ নিজে টাকা নেয় না — পেমেন্ট হয় ডেল্টা সেলফকেয়ার পোর্টালের নিরাপদ গেটওয়েতে।":"The app never takes money — payment happens on the secure Delta selfcare gateway.","অ্যাপ ভার্সন":"App version","অ্যাসাইন হয়নি":"Unassigned","অ্যাসাইন:":"Assign:","অ্যাসাইন: অ্যাকাউন্টস":"Assign: Accounts","অ্যাসাইন: নেটওয়ার্ক":"Assign: Network","অ্যাসাইন: ফিল্ড টিম":"Assign: Field team","আ":"A","আগস্ট":"August","আজ এখন পর্যন্ত":"So far today","আজ হয়ে গেছে":"Already used today","আজ রিস্টার্ট করা হয়েছে — কাল আবার পারবেন":"Restarted today — you can do it again tomorrow","আজকের কাজের অগ্রগতি — বাংলা ফিমেল ভয়েসে।":"Today's work progress — in a Bengali female voice.","আজকের ব্যবহার":"Today's usage","আনলিমিটেড":"Unlimited","আপটাইম":"Uptime","আপনার লাইনের মান":"Your line quality","আপলোড":"Upload","আফ্রিদি":"Afridi","আমার অ্যাকাউন্ট":"My account","আমার টিকেট":"My tickets","ইউজার":"User","ইনভয়েস":"Invoice","ইনভয়েস তালিকা (CSV)":"Invoice list (CSV)","ইনভয়েস তৈরি হয়েছে: INV-2626-":"Invoice created: INV-2626-","ইন্টারনেট খুব ধীর, রাতে বেশি":"Internet very slow, worse at night","ইন্টারনেট ডাউন":"Internet down","উচ্চ":"High","এই সেশনে":"In this session","এক্সপোর্ট":"Export","এখন":"Now","এখনই পে করুন":"Pay now","এখনো কোনো পেমেন্ট নেওয়া হয়নি — উপরের তালিকা থেকে \"পেমেন্ট নিন\" চাপুন":"No payment taken yet — press “Take payment” from the list above","এপ্রিল":"April","এলাকা":"Area","এলাকা ভিত্তিক লাইন":"Lines by area","কখন থেকে সমস্যা, রাউটারের বাতি জ্বলে কি না...":"Since when, is the router light on…","কল করুন":"Call","কলিং:":"Calling:","কলিং: 01608***32 (ফোন থেকে ডায়াল হবে)":"Calling: 01608***32 (dialed from your phone)","কানেক্টেড":"Connected","কালেকশন ধারা":"Collection trend","কাস্টমার কেয়ার":"Customer care","কিছু লিখুন":"Type something","কেবল / ONU সমস্যা":"Cable / ONU problem","ক্যাটাগরি":"Category","ক্যাশে দিতে চাই — অফিসে যাব":"I'll pay cash — I'll visit the office","ক্লায়েন্ট":"Client","ক্লায়েন্ট খুঁজুন (নাম / ইউজার / CID)":"Search name, user or CID","ক্লায়েন্ট তালিকা (CSV)":"Client list (CSV)","ক্লায়েন্ট ম্যানেজমেন্ট":"Client management","ক্লায়েন্টকে যা জানাতে চান...":"What do you want to tell the client…","খালি":"Empty","খুলুন":"Open","খোলা":"Open","গড় Rx":"Avg Rx","গড় বিল":"Avg bill","গড় সমাধান সময়":"Avg resolution time","গত পোল থেকে":"Since the last poll","গত ২৪ ঘণ্টার Rx (−dBm)":"Rx over the last 24 hours (−dBm)","গতকাল ১৭:২০":"Yesterday 17:20","গতকাল ২০:৩০":"Yesterday 20:30","গন্তব্য: অ্যাপের সার্ভার · ৪টি প্যাকেট":"Target: app server · 4 packets","গ্রহণ করা হয়েছে ·":"accepted ·","চলতি প্যাকেজ":"Current package","চলতি সাইকেল":"Current cycle","চলতি সাইকেলের ইনভয়েস":"Invoice for the current cycle","চলতি সেশন":"Current session","চলমান":"In progress","চলমান টিকেট":"Open tickets","চালান ▸":"Run ▸","জরুরি":"Urgent","জানু":"Jan","জুন":"Jun","জুলাই":"July","টিকেট":"Tickets","টিকেট চলমান হিসেবে চিহ্নিত":"Ticket marked as in progress","টিকেট তালিকা":"Ticket list","টিকেট তালিকা (CSV)":"Ticket list (CSV)","টিকেট তৈরি হয়েছে:":"Ticket created:","টিকেট পাঠান":"Send ticket","টিকেট সমাধান হয়েছে ✓":"Ticket resolved ✓","টিম কাজ করছে":"Team is working on it","ডাউনলোড":"Download","ডাউনলোড হচ্ছে":"Downloading","ডিসে":"Dec","ডিসেম্বর ২০২৬":"December 2026","ডিসেম্বর ২০২৬ সাইকেল":"December 2026 cycle","ডিসেম্বর ২০২৬ সাইকেল · এখনো বাকি নেই":"December 2026 cycle · nothing due yet","ডিসেম্বর ২০২৬ সাইকেল · পেমেন্ট হলে সাথে সাথে রিসিট পাবেন":"December 2026 cycle · you get the receipt as soon as you pay","ড্যাশবোর্ড":"Dashboard","তালিকা দেখুন":"View list","দিনে ১ বার":"Once a day","দুইবার একই পাসওয়ার্ড দিন":"Enter the same password twice","দুর্বল সিগন্যাল / কাটা":"Weak signal / cable cut","দেখুন":"View","দ্রুত কাজ":"Quick actions","নজর দিন":"Watch","নতুন টিকেট":"New ticket","নতুন সমস্যা":"New problem","নভে":"Nov","নভেম্বর ২০২৬":"November 2026","নাম":"Name","নাম, ইউজারনেম, CID বা ফোন":"Name, user, CID or phone","নিবন্ধিত ONU":"Registered ONUs","নিরাপত্তার জন্য আপনার মোবাইলে একটি OTP পাঠানো হবে।":"For security an OTP will be sent to your mobile.","নিষ্ক্রিয়":"Inactive","নেটওয়ার্ক":"Network","নেটওয়ার্ক ও ONU":"Network & ONU","পরবর্তী বিল":"Next bill","পরিমাণ":"Amount","পরিশোধিত":"Paid","পরিশোধিত · ০২ নভে":"Paid · 02 Nov","পরিশোধিত · ০৩ ডিসে":"Paid · 03 Dec","পরিশোধিত · ০৪ অক্টো":"Paid · 04 Oct","পরে করব":"Not now","পরের →":"Next →","পাঠান":"Send","পাসওয়ার্ড":"Password","পাসওয়ার্ড কমপক্ষে ৮ অক্ষর":"Password must be at least 8 characters","পাসওয়ার্ড বদলানো হয়েছে — ৫ মিনিটে কার্যকর হবে ✓":"Password changed — active in 5 minutes ✓","পিং টেস্ট":"Ping test","পিং টেস্ট সম্পন্ন · গড়":"Ping test done · avg","পৃষ্ঠা ২ / ৪":"Page 2 / 4","পে করুন":"Pay","পেমেন্ট করার নিয়ম":"How to pay","পেমেন্ট নিন":"Take payment","পেমেন্টের সাথে সাথেই অ্যাপে দেখাবে":"Shows in the app the instant you pay","পোর্ট":"Port","পোর্ট ভিত্তিক অবস্থা":"Status by port","প্যাকেজ":"Package","প্যাকেজ আপগ্রেড করতে চাই (৫২৫ → ৮৪০)":"I want to upgrade my package (525 → 840)","প্যাকেজ পরিবর্তন":"Package change","প্যাকেজ সংখ্যা":"Packages","প্যাকেট লস":"Packet loss","প্রতি মাসের ৩ তারিখ":"3rd of every month","প্রতি লাইনে":"per line","প্রতিরোধকের গতি ≤ ৮০০ms · এখন শুধু ওয়ার্ক আপডেট, পরে বিল/সাপোর্ট সংক্রান্ত প্রশ্নের উত্তরও দেবে।":"Response latency ≤ 800ms · work updates only for now; billing/support Q&A comes next.","প্রধান":"Main","প্রায়োরিটি":"Priority","প্রোফাইল":"Profile","ফাইবার · PPPoE":"Fiber · PPPoE","ফাইবার কেবল ঝুলে আছে, মাটিতে লাগছে":"Fiber cable is hanging, touching the ground","ফিজিক্যাল":"Physical","ফিল্ড টিম":"Field team","ফেব":"Feb","ফোন":"Phone","বকেয়া":"Due","বকেয়া ইনভয়েস":"Unpaid invoices","বন্ধ":"Off","বাকি":"Unpaid","বাকি আছে":"Outstanding","বাতিল":"Cancelled","বিকাশ / নগদ / কার্ড দিয়ে পে করুন":"Pay with bKash / Nagad / card","বিকাশ · নগদ · কার্ড — যেকোনো একটা":"bKash · Nagad · card — any one","বিল":"Bill","বিল নিন":"Take payment","বিল পরিশোধ করেছি, লাইন চালু হয়নি":"I paid the bill, the line is not active","বিল পরিশোধ হলে সাথে সাথে সক্রিয়":"Active as soon as the bill is paid","বিল পরিশোধিত":"Bill paid","বিল পে":"Pay bill","বিল সংক্রান্ত":"Billing","বিলিং":"Billing","বিলিং ও ইনভয়েস":"Billing & invoices","বিলিং তারিখ":"Billing date","বিলিং হিস্ট্রি":"Billing history","বিশ্লেষণ":"Analytics","বিষয়":"Subject","বিস্তারিত":"Details","বেশি বাকি আগে":"Highest due first","ব্রাঞ্চ ম্যানেজার · রংপুর":"Branch Manager · Rangpur","ভয়েস আপডেট":"Voice update","ভয়েস আপডেট এজেন্ট":"Voice update agent","ভালো":"Good","মার্চ":"March","মাসিক":"Monthly","মাসিক MRR":"Monthly MRR","মাহমুদুল হাসান":"Mahamudul Hasan","মিঠাপুকুর":"Mithapukur","মিঠাপুকুর পপ · রংপুর":"Mithapukur POP · Rangpur","মিঠাপুকুর, রংপুর":"Mithapukur, Rangpur","মূল্য তালিকা":"Price list","মে":"May","মেনু":"Menu","মেয়াদ":"Expiry","মেয়াদ শেষ":"Expires","মেয়াদ শেষ ০৩ জানু ২০২৭ · ১৩ দিন বাকি":"Expires 03 Jan 2027 · 13 days left","মেয়াদোত্তীর্ণ":"Expired","মোট":"Total","মোট মাসিক মূল্য":"Total monthly value","মোট লাইন":"Total lines","মোবাইল":"Mobile","মোবাইল নম্বর":"Mobile number","ম্যানেজার":"Manager","যেমন: ইন্টারনেট ডাউন":"e.g. internet down","রাউটার রিস্টার্ট করলেও কানেক্ট হয় না":"Restarted the router but it does not connect","রাতে ইন্টারনেট খুব ধীর লাগছে":"Internet feels very slow at night","রিনিউয়াল কল দিলে চার্ন আটকানো যাবে":"Churn can be stopped with a renewal call","রিপোর্ট":"Reports","রিপ্লাই পাঠানো হয়েছে — টিম দেখবে":"Reply sent — the team will see it","রিপ্লাই লিখুন...":"Write a reply…","রিয়েল IP চাই":"I want a real IP","রিসিট":"Receipt","রিসিট দেখুন":"View receipt","রিস্টার্ট":"Restart","রিস্টার্ট কমান্ড পাঠানো হচ্ছে…":"Sending restart command…","রিস্টার্ট কমান্ড পাঠানো হয়েছে — ONU ৩০ সেকেন্ডে ফিরবে":"Restart command sent — the ONU comes back in 30 seconds","রেফারেন্স / TrxID":"Reference / TrxID","রেফারেন্স / TrxID লিখুন":"Enter reference / TrxID","লক্ষ্য ৪ ঘণ্টা":"Target 4 hours","লাইন":"Line","লাইন চালু":"Line up","লাইন ডাউন":"Line down","লাইন বন্ধ":"Suspend line","লাইন বন্ধ করবেন?":"Suspend this line?","লাইন বন্ধের অনুরোধ ধরে রাখা হয়েছে — পলিসি অনুমোদনের পর কার্যকর হবে":"Suspend request held — it takes effect after the policy is approved","লাইন রিস্টার্ট":"Restart line","লাইন রিস্টার্ট করবেন?":"Restart the line?","লাইন রিস্টার্ট হয়েছে ✓ ৩০ সেকেন্ড পর অন করুন":"Line restarted ✓ turn it on after 30 seconds","লাইন সচল":"Line online","লাইন স্ট্যাটাস":"Line status","লাইনের অবস্থা":"Line health","লাইভ":"Live","লাইভ রিডিং শেষ পোল থেকে · রিফ্রেশ ৫ মিনিট পরপর":"Live reading from the last poll · refreshes every 5 minutes","লাইভ স্ট্যাটাস":"Live status","শীঘ্রই মেয়াদ শেষ":"Expiring soon","শীঘ্রই শেষ হবে":"Ending soon","শেষ ৩ দিনে":"Last 3 days","শেষ ৬ মাস":"Last 6 months","সংযুক্ত · ৩ ঘণ্টা ১২ মিনিট":"Connected · 3 h 12 min","সংযোগ":"Connection","সক্রিয়":"Active","সক্রিয় লাইনের সমষ্টি":"Sum of active lines","সব":"All","সব এক্সপোর্ট UTF-8 CSV — এক্সেলে বাংলা ঠিকভাবে খুলবে।":"All exports are UTF-8 CSV — Bangla opens correctly in Excel.","সব ক্লায়েন্ট":"All clients","সব টিকেট":"All tickets","সব প্যাকেজ":"All packages","সব বিল পরিশোধিত 🎉":"All bills paid 🎉","সব লাইন":"All lines","সমস্যা কী?":"What is the problem?","সমস্যা হলে":"If there is a problem","সমাধান":"Resolved","সম্পন্ন":"Done","সরাসরি সাহায্য":"Direct help","সর্বনিম্ন −৩০.৫ dBm":"Lowest −30.5 dBm","সাইকেল ১ মাস আগে":"Cycle 1 month ago","সাইকেল ২ মাস আগে":"Cycle 2 months ago","সাইকেল ৩ মাস আগে":"Cycle 3 months ago","সাড়া দেওয়া হয়নি":"No response yet","সাধারণ":"Normal","সাপোর্ট":"Support","সাপোর্ট টিকেট":"Support tickets","সাপোর্ট টিকেট খুলুন":"Open a support ticket","সাম্প্রতিক পেমেন্ট":"Recent payments","সারসংক্ষেপ":"Overview","সিগন্যাল":"Signal","সিস্টেম":"System","সেপ্ট":"Sep","সেবা":"Services","সেলফকেয়ার পোর্টাল":"Selfcare portal","স্ট্যাটাস":"Status","স্পিড":"Speed","স্পিড কম":"Speed low","স্পিড টেস্টে অর্ধেক আসছে":"Speed test shows half","স্বাগতম,":"Welcome,","স্বাভাবিক":"Normal","হটলাইনে কল করুন":"Call the hotline","হটস্পট ভাউচার":"Hotspot voucher","হালনাগাদ বিল":"Updated bill","হোম":"Home","হোয়াটসঅ্যাপে মেসেজ":"Message on WhatsApp","হ্যাঁ, রিস্টার্ট করুন":"Yes, restart","অনলাইন":"Online","৪ সংখ্যার কোড দিন":"Enter the 4-digit code","নতুন পাসওয়ার্ড দিন":"Set a new password","OTP যাচাই":"Verify OTP","OTP পাঠান":"Send OTP","পেমেন্ট রিসিট":"Payment receipt","৳৫২৫ পেমেন্ট":"৳525 payment","কমপক্ষে ৮ অক্ষর, একটা সংখ্যা সহ":"At least 8 characters, include a number","০১৬০৮***৩২ নম্বরে ৪ সংখ্যার কোড পাঠানো হয়েছে":"A 4-digit code was sent to 01608***32","নিরাপত্তার জন্য আপনার মোবাইলে একটি OTP পাঠানো হয়েছে":"An OTP was sent to your mobile for security","সর্বনিম্ন ৭ms · গড় ৮.৮ms · সর্বোচ্চ ১১ms":"Min 7ms · avg 8.8ms · max 11ms","> সংযোগ ভালো (গড় ৮.৮ms)":"> Connection is good (avg 8.8ms)","> ডেমো — আসল টেস্ট আপনার ONU থেকে হবে":"> Demo — the real test runs from your ONU","ক্যাশ (অফিস)":"Cash (office)","চলমান করুন":"Mark in progress","নগদ":"Nagad","নোট (ঐচ্ছিক)":"Note (optional)","পরিমাণ (৳)":"Amount (৳)","পেমেন্ট নিশ্চিত করুন":"Confirm payment","বিকাশ":"bKash","ব্যাংক":"Bank","মাধ্যম":"Method","রিপ্লাই লিখুন":"Write a reply","সময়":"Time","সমাধান চিহ্নিত করুন":"Mark resolved","← আগের":"← Previous","OLT সংযোগ — PWMN ONU পোলিং":"OLT link — PWMN ONU polling","অ্যাসাইন":"Assign","টিকেট খুলুন":"Open ticket","আদায় হয়েছে":"Collected","পৃষ্ঠা":"Page","মেয়াদ শেষ হচ্ছে":"expires","PDF রিসিট ডাউনলোড":"Download PDF receipt","১.০ ডেমো":"1.0 demo","বন্ধ করুন":"Close","যাচাই করুন":"Verify","ডেমোতে যেকোনো ৪ সংখ্যা দিন":"In this demo type any 4 digits","> টেস্ট চালাতে উপরের “চালান” চাপুন > গন্তব্য: অ্যাপের সার্ভার · ৪টি প্যাকেট":"> Press “Run” above to test > Target: app server · 4 packets","৮৪০ টাকার প্যাকেজে আপগ্রেড করতে চাই":"I want to upgrade to the ৳840 package","প্যাকেজ আপগ্রেড করতে চাই":"I want to upgrade my package","টেস্ট চালাতে উপরের “চালান” চাপুন":"Press “Run” above to test"};
+window.DLT_EN_WORDS = {"জানুয়ারি":"January","ফেব্রুয়ারি":"February","মার্চ":"March","এপ্রিল":"April","জুন":"June","জুলাই":"July","আগস্ট":"August","সেপ্টেম্বর":"September","অক্টোবর":"October","নভেম্বর":"November","ডিসেম্বর":"December","জানু":"Jan","ফেব":"Feb","এপ্রি":"Apr","জুলা":"Jul","সেপ্ট":"Sep","অক্টো":"Oct","নভে":"Nov","ডিসে":"Dec","মে":"May","ঘণ্টা":"hours","মিনিট":"min","সেকেন্ড":"sec","দিন":"days","তারিখ":"date","লাইন":"lines","সক্রিয়":"active","নিষ্ক্রিয়":"inactive","মেয়াদোত্তীর্ণ":"expired","প্যাকেজ":"package","টিকেট":"tickets","ক্লায়েন্ট":"clients","বাকি":"due","বকেয়া":"due","পরিশোধিত":"paid","আদায়":"collected","মোট":"total","গড়":"avg","টাকা":"BDT","মাস":"month","বার":"times","টি":"","টা":"","টির":"","মধ্যে":"of","দেখানো হচ্ছে":"shown","জন":"people","এলাকা":"areas","পোর্টে":"ports","পোর্ট":"port","বিভক্ত":"split","রংপুর":"Rangpur","আজ":"today","গতকাল":"yesterday","অফিস":"office","নম্বর":"number","বিল নিন":"Take payment","আপগ্রেড":"upgrade","সংখ্যা":"digits"};
+</script>
+<script>
+/* ============================================================
+   Delta Software LTD — shared runtime: Bangla/English switch + dark mode
+   Plain ES5-ish, no dependencies, works from file:// .
+   Dictionaries are injected before this file:
+     window.DLT_EN       = { "বাংলা বাক্য" : "English sentence", ... }
+     window.DLT_EN_WORDS = { "শব্দ" : "word", ... }   (substring fallback)
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var LS_LANG = 'dlt_lang', LS_THEME = 'dlt_theme';
+  var DICT = window.DLT_EN || {};
+  var WORDS = window.DLT_EN_WORDS || {};
+  var BN_RE = /[\u0980-\u09F2\u09F4-\u09FF]/;
+  var BN_DIGITS = '\u09E6\u09E7\u09E8\u09E9\u09EA\u09EB\u09EC\u09ED\u09EE\u09EF';
+
+  var norm = function (s) { return String(s).replace(/\s+/g, ' ').trim(); };
+  var hasBN = function (s) { return BN_RE.test(String(s)); };
+  var toLatinDigits = function (s) {
+    return String(s).replace(/[\u09E6-\u09EF]/g, function (c) { return String(BN_DIGITS.indexOf(c)); });
+  };
+
+  /* longest-first alternation of the word table */
+  var wordRe = null;
+  (function () {
+    var keys = Object.keys(WORDS).sort(function (a, b) { return b.length - a.length; });
+    if (!keys.length) return;
+    wordRe = new RegExp(keys.map(function (k) {
+      return k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }).join('|'), 'g');
+  })();
+
+  /* bangla counters attached to a number:  ১৭৫টি -> 175 */
+  var COUNTER_RE = /([0-9\u09E6-\u09EF][0-9\u09E6-\u09EF,]*)\s*(?:টি|টা|টির|জন|ঘর)(?![\u0981-\u09CD])/g;
+
+  function translate(raw) {
+    var n = norm(raw);
+    if (!n) return raw;
+    if (Object.prototype.hasOwnProperty.call(DICT, n)) return DICT[n];
+    var out = n;
+    if (wordRe) out = out.replace(wordRe, function (m) { return WORDS[m]; });
+    if (COUNTER_RE) out = out.replace(COUNTER_RE, '$1');
+    out = toLatinDigits(out);
+    /* restore the currency glyph spacing the design uses */
+    return out.replace(/\s+([,.:;!?])/g, '$1').replace(/\s{2,}/g, ' ');
+  }
+
+  /* ---------- state ---------- */
+  var state = {
+    lang: 'bn',
+    theme: 'light',
+    origText: new Map(),   // text node -> original bangla
+    origAttr: new Map()    // "el|attr" -> original bangla
+  };
+
+  function readLS(k, d) { try { return localStorage.getItem(k) || d; } catch (e) { return d; } }
+  function writeLS(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+  /* ---------- apply ---------- */
+  var skipTag = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 0 };
+  var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
+
+  function shouldSkip(node) {
+    var p = node.parentElement;
+    while (p) {
+      if (skipTag[p.tagName] === 1) return true;
+      if (p.hasAttribute && p.hasAttribute('data-i18n-skip')) return true;
+      p = p.parentElement;
+    }
+    return false;
+  }
+
+  function keepWS(before, after, value) {
+    var lead = before.match(/^\s*/)[0];
+    var trail = before.match(/\s*$/)[0];
+    return lead + value + trail;
+  }
+
+  function applyTextNode(node) {
+    var v = node.nodeValue;
+    if (!v) return;
+    if (state.lang === 'en') {
+      if (!hasBN(v)) return;
+      if (!state.origText.has(node) || hasBN(state.origText.get(node)) === false) state.origText.set(node, v);
+      else if (hasBN(v)) state.origText.set(node, v);
+      var t = translate(v);
+      if (t !== v) node.nodeValue = keepWS(v, null, t);
+    } else if (state.origText.has(node)) {
+      var o = state.origText.get(node);
+      if (o !== v) node.nodeValue = o;
+    }
+  }
+
+  function applyAttrs(el) {
+    for (var i = 0; i < ATTRS.length; i++) {
+      var a = ATTRS[i], v = el.getAttribute && el.getAttribute(a);
+      if (!v) continue;
+      var k = a;
+      var store = el.__dltAttr || (el.__dltAttr = {});
+      if (state.lang === 'en') {
+        if (!hasBN(v)) continue;
+        store[k] = v;
+        var t = translate(v);
+        if (t !== v) el.setAttribute(a, t);
+      } else if (store[k]) {
+        el.setAttribute(a, store[k]);
+      }
+    }
+  }
+
+  function walk(root) {
+    if (!root) return;
+    var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        return shouldSkip(n) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var n, batch = [];
+    while ((n = tw.nextNode())) batch.push(n);
+    for (var i = 0; i < batch.length; i++) applyTextNode(batch[i]);
+    if (root.querySelectorAll) {
+      var els = root.querySelectorAll('[placeholder],[title],[aria-label],[alt]');
+      for (var j = 0; j < els.length; j++) applyAttrs(els[j]);
+    }
+  }
+
+  var busy = false, queued = false;
+  function apply() {
+    if (busy) { queued = true; return; }
+    busy = true;
+    walk(document.body);
+    if (document.title) {
+      if (state.lang === 'en' && hasBN(document.title)) {
+        if (!state.origTitle) state.origTitle = document.title;
+        document.title = translate(document.title);
+      } else if (state.lang !== 'en' && state.origTitle) {
+        document.title = state.origTitle;
+      }
+    }
+    busy = false;
+    if (queued) { queued = false; setTimeout(apply, 0); }
+  }
+
+  /* re-translate anything the app renders later */
+  function observe() {
+    if (!window.MutationObserver || !document.body) return;
+    var mo = new MutationObserver(function (muts) {
+      if (state.lang !== 'en') return;
+      for (var i = 0; i < muts.length; i++) {
+        var m = muts[i];
+        if (m.type === 'characterData') { applyTextNode(m.target); continue; }
+        for (var j = 0; j < m.addedNodes.length; j++) {
+          var nd = m.addedNodes[j];
+          if (nd.nodeType === 3) applyTextNode(nd);
+          else if (nd.nodeType === 1) walk(nd);
+        }
+      }
+    });
+    mo.observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+
+  /* ---------- public API ---------- */
+  function paintToggles() {
+    var btns = document.querySelectorAll('[data-lang]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-lang') === state.lang);
+    }
+    var tb = document.querySelectorAll('[data-theme-toggle]');
+    for (var k = 0; k < tb.length; k++) tb[k].setAttribute('aria-pressed', state.theme === 'dark' ? 'true' : 'false');
+    document.documentElement.setAttribute('lang', state.lang);
+  }
+
+  var langHooks = [];
+  function fireLangHooks() {
+    for (var i = 0; i < langHooks.length; i++) { try { langHooks[i](state.lang); } catch (e) {} }
+  }
+
+  function setLang(l) {
+    state.lang = (l === 'en') ? 'en' : 'bn';
+    writeLS(LS_LANG, state.lang);
+    document.documentElement.setAttribute('data-dlt-lang', state.lang);
+    apply();
+    fireLangHooks();
+    apply();
+    paintToggles();
+  }
+
+  function setTheme(t) {
+    state.theme = (t === 'dark') ? 'dark' : 'light';
+    writeLS(LS_THEME, state.theme);
+    document.documentElement.setAttribute('data-theme', state.theme);
+    paintToggles();
+  }
+
+  var DLT = {
+    get lang() { return state.lang; },
+    get theme() { return state.theme; },
+    setLang: setLang,
+    setTheme: setTheme,
+    toggleTheme: function () { setTheme(state.theme === 'dark' ? 'light' : 'dark'); },
+    apply: apply,
+    onLangChange: function (fn) { if (typeof fn === 'function') langHooks.push(fn); },
+    t: function (bn, en) { return state.lang === 'en' ? en : bn; },
+    num: function (n) { return state.lang === 'en' ? String(n) : String(n); }
+  };
+  window.L = function (bn, en) { return state.lang === 'en' ? en : bn; };
+  window.DLT = DLT;
+
+  /* ---------- boot ---------- */
+  function boot() {
+    state.lang = readLS(LS_LANG, 'bn') === 'en' ? 'en' : 'bn';
+    state.theme = readLS(LS_THEME, 'light') === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-dlt-lang', state.lang);
+    document.documentElement.setAttribute('data-theme', state.theme);
+    if (state.lang === 'en') apply();
+    paintToggles();
+    observe();
+    document.addEventListener('click', function (e) {
+      var l = e.target.closest && e.target.closest('[data-lang]');
+      if (l) { setLang(l.getAttribute('data-lang')); return; }
+      var t = e.target.closest && e.target.closest('[data-theme-toggle]');
+      if (t) { DLT.toggleTheme(); }
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+
+</script>
+<script>
+/* ============================================================
+   Delta যুক্ত — customer app prototype
+   Demo line: Afridi H. / Afridi@103 / ৳525 / expires 03-Jan-2027
+   Everything is client-side; wire to the real API later.
+   ============================================================ */
+const BN = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+const toBn = s => String(s).replace(/[0-9]/g, d => BN[+d]);
+
+const $  = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+/* ---------- navigation ---------- */
+function go(name) {
+  $$('.screen').forEach(s => s.classList.toggle('on', s.id === 's-' + name));
+  $$('.nav button').forEach(b => b.classList.toggle('on', b.dataset.nav === name));
+  const scr = $('#s-' + name);
+  if (scr) scr.scrollTop = 0;
+  const dark = name === 'home';
+  $('#sbar').classList.toggle('dark', false);
+}
+$$('.nav button').forEach(b => b.onclick = () => go(b.dataset.nav));
+document.addEventListener('click', e => {
+  const g = e.target.closest('[data-go]');
+  if (g) { go(g.dataset.go); return; }
+  const d = e.target.closest('[data-do]');
+  if (d) ACT[d.dataset.do] && ACT[d.dataset.do]();
+});
+
+/* ---------- toast ---------- */
+let tT;
+function toast(msg) {
+  const t = $('#toast');
+  t.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg>' + msg;
+  t.classList.add('on');
+  clearTimeout(tT); tT = setTimeout(() => t.classList.remove('on'), 3000);
+}
+
+/* ---------- sheet ---------- */
+function openSheet(html) {
+  $('#sheetBody').innerHTML = html;
+  $('#sheet').classList.add('on');
+  $('#scrim').classList.add('on');
+}
+function closeSheet() {
+  $('#sheet').classList.remove('on');
+  $('#scrim').classList.remove('on');
+}
+$('#scrim').onclick = closeSheet;
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-close]')) closeSheet();
+});
+
+/* ---------- charts ---------- */
+function spark(el, series, color, fill) {
+  const W = 300, H = 76, n = series.length;
+  const max = Math.max(...series) * 1.15, min = Math.min(...series) * .85;
+  const pts = series.map((v,i) => {
+    const x = i / (n - 1) * W;
+    const y = H - ((v - min) / (max - min || 1)) * (H - 8) - 4;
+    return [x, y];
+  });
+  const line = pts.map((p,i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
+  const area = line + ` L${W} ${H} L0 ${H} Z`;
+  el.innerHTML = `
+    <defs><linearGradient id="g-${color.replace('#','')}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="${color}" stop-opacity=".26"/>
+      <stop offset="100%" stop-color="${color}" stop-opacity="0"/>
+    </linearGradient></defs>
+    ${fill ? `<path d="${area}" fill="url(#g-${color.replace('#','')})"/>` : ''}
+    <path d="${line}" fill="none" stroke="${color}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="${pts[pts.length-1][0]}" cy="${pts[pts.length-1][1]}" r="3.4" fill="${color}" stroke="#fff" stroke-width="2"/>`;
+}
+
+const usageDown = [2.1, 3.4, 2.8, 5.2, 4.1, 6.3, 5.4, 7.1, 6.2, 7.8, 8.1, 8.4];
+const usageUp   = [0.3, 0.5, 0.4, 0.7, 0.6, 0.9, 0.8, 1.0, 0.9, 1.1, 1.15, 1.2];
+const rx24      = [-18.4,-18.9,-19.1,-18.7,-19.4,-19.2,-19.6,-19.3,-18.8,-19.2,-19.0,-19.2];
+
+function drawCharts() {
+  const uc = $('#usageChart');
+  if (uc) {
+    const W = 300, H = 76, n = usageDown.length;
+    const p = a => a.map((v,i) => [i/(n-1)*W, H - (v/Math.max(...usageDown, ...usageUp)*1.1)*(H-8) - 4]);
+    const dl = p(usageDown), ul = p(usageUp);
+    const path = pts => pts.map((q,i) => (i?'L':'M') + q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join(' ');
+    uc.innerHTML = `
+      <defs><linearGradient id="gu" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#14489C" stop-opacity=".22"/><stop offset="100%" stop-color="#14489C" stop-opacity="0"/></linearGradient></defs>
+      <path d="${path(dl)} L${W} ${H} L0 ${H} Z" fill="url(#gu)"/>
+      <path d="${path(dl)}" fill="none" stroke="#14489C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="${path(ul)}" fill="none" stroke="#0E9F6E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3"/>
+      <circle cx="${dl[n-1][0]}" cy="${dl[n-1][1]}" r="3.4" fill="#14489C" stroke="#fff" stroke-width="2"/>`;
+  }
+  const rc = $('#rxChart');
+  if (rc) {
+    const r = rx24.map(v => Math.abs(v));
+    spark(rc, r, '#0E9F6E', true);
+  }
+}
+
+/* ---------- expiry ring ---------- */
+function drawRing() {
+  const days = 13, total = 30;
+  const c = 2 * Math.PI * 28;
+  const el = $('#ringP');
+  if (el) {
+    el.style.strokeDasharray = c;
+    el.style.strokeDashoffset = c * (1 - days / total);
+  }
+  const d = $('#ringDays'); if (d) d.textContent = toBn(days);
+}
+
+/* ---------- signal gauge ---------- */
+function drawGauge() {
+  const el = $('#gP');
+  if (!el) return;
+  const c = 2 * Math.PI * 50;
+  // −30 dBm worst, −10 dBm best
+  const pct = Math.min(1, Math.max(0, (Math.abs(-19.2) - 10) / 20));
+  el.style.strokeDasharray = c;
+  el.style.strokeDashoffset = c * (1 - pct);
+}
+
+/* ---------- ping test (demo, clearly labelled) ---------- */
+const ACT = {};
+
+ACT.ping = function () {
+  const out = $('#pingOut');
+  if (!out) return;
+  out.innerHTML = '';
+  const lines = [
+    {t:'> ping delta-server.local', cls:''},
+    {t:'> ৬৪ bytes · ৪ প্যাকেট পাঠানো হচ্ছে…', cls:''},
+  ];
+  let i = 0;
+  const add = (txt, cls) => {
+    const d = document.createElement('div');
+    d.className = cls || '';
+    d.textContent = txt;
+    out.appendChild(d);
+    out.scrollTop = out.scrollHeight;
+  };
+  lines.forEach(l => add(l.t, l.cls));
+
+  const times = [7, 9, 8, 11];
+  times.forEach((ms, k) => {
+    setTimeout(() => {
+      add(`৬৪ bytes from 103.120.195.1: icmp_seq=${k+1} time=${toBn(ms)}ms`);
+      if (k === times.length - 1) {
+        const avg = (times.reduce((a,b)=>a+b,0)/times.length).toFixed(1);
+        setTimeout(() => {
+          add(`--- ৪ প্যাকেট, ০% লস ---`);
+          add(`সর্বনিম্ন ${toBn(Math.min(...times))}ms · গড় ${toBn(avg)}ms · সর্বোচ্চ ${toBn(Math.max(...times))}ms`, 'warn');
+          add(`> সংযোগ ভালো (গড় ${toBn(avg)}ms)`, '');
+          toast(L('পিং টেস্ট সম্পন্ন · গড় ', 'Ping test done · avg ') + toBn(avg) + 'ms');
+        }, 320);
+      }
+    }, 420 + k * 380);
+  });
+  // demo note
+  setTimeout(() => add('> ডেমো — আসল টেস্ট আপনার ONU থেকে হবে', 'err'), 2200);
+};
+
+/* ---------- restart (once a day) ---------- */
+const todayKey = () => new Date().toISOString().slice(0, 10);
+
+ACT.restart = function () {
+  const last = localStorage.getItem('dlt_restart');
+  if (last === todayKey()) {
+    toast('আজ রিস্টার্ট করা হয়েছে — কাল আবার পারবেন');
+    return;
+  }
+  openSheet(`
+    <h3>লাইন রিস্টার্ট করবেন?</h3>
+    <p class="sub">ONU ৩০–৬০ সেকেন্ড বন্ধ থাকবে। দিনে একবারই করা যাবে।</p>
+    <div style="display:grid;gap:10px">
+      <button class="btn btn-red btn-full" data-do="restart-yes">হ্যাঁ, রিস্টার্ট করুন</button>
+      <button class="btn btn-line btn-full" data-close>বাতিল</button>
+    </div>`);
+};
+
+ACT['restart-yes'] = function () {
+  closeSheet();
+  toast('রিস্টার্ট কমান্ড পাঠানো হচ্ছে…');
+  setTimeout(() => {
+    localStorage.setItem('dlt_restart', todayKey());
+    paintRestart();
+    toast('লাইন রিস্টার্ট হয়েছে ✓ ৩০ সেকেন্ড পর অন করুন');
+  }, 1200);
+};
+
+function paintRestart() {
+  const el = $('#restartState');
+  if (!el) return;
+  const done = localStorage.getItem('dlt_restart') === todayKey();
+  el.textContent = done ? 'আজ হয়ে গেছে' : 'দিনে ১ বার';
+  el.style.color = done ? 'var(--red)' : 'var(--muted)';
+}
+
+/* ---------- password change with OTP ---------- */
+ACT.pwd = function () {
+  openSheet(`
+    <h3>WiFi পাসওয়ার্ড বদলান</h3>
+    <p class="sub">নিরাপত্তার জন্য আপনার মোবাইলে একটি OTP পাঠানো হবে।</p>
+    <div class="f"><label>মোবাইল নম্বর</label><input value="01608***32" disabled></div>
+    <div style="display:grid;gap:10px">
+      <button class="btn btn-red btn-full" data-do="pwd-otp">OTP পাঠান</button>
+      <button class="btn btn-line btn-full" data-close>বাতিল</button>
+    </div>`);
+};
+
+ACT['pwd-otp'] = function () {
+  openSheet(`
+    <h3>OTP যাচাই</h3>
+    <p class="sub">০১৬০৮***৩২ নম্বরে ৪ সংখ্যার কোড পাঠানো হয়েছে</p>
+    <div class="otp" id="otpBox">
+      <input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1">
+      <input inputmode="numeric" maxlength="1"><input inputmode="numeric" maxlength="1">
+    </div>
+    <p style="font-size:11.5px;color:var(--muted);text-align:center;margin-bottom:14px">ডেমোতে যেকোনো ৪ সংখ্যা দিন</p>
+    <button class="btn btn-red btn-full" data-do="pwd-verify">যাচাই করুন</button>`);
+  const ins = $$('#otpBox input');
+  ins[0].focus();
+  ins.forEach((inp, i) => {
+    inp.oninput = () => {
+      inp.value = inp.value.replace(/\D/g, '').slice(0, 1);
+      inp.classList.toggle('filled', !!inp.value);
+      if (inp.value && i < ins.length - 1) ins[i + 1].focus();
+    };
+    inp.onkeydown = e => {
+      if (e.key === 'Backspace' && !inp.value && i > 0) ins[i - 1].focus();
+    };
+  });
+};
+
+ACT['pwd-verify'] = function () {
+  const code = $$('#otpBox input').map(i => i.value).join('');
+  if (code.length < 4) { toast('৪ সংখ্যার কোড দিন'); return; }
+  openSheet(`
+    <h3>নতুন পাসওয়ার্ড দিন</h3>
+    <p class="sub">কমপক্ষে ৮ অক্ষর, একটা সংখ্যা সহ</p>
+    <div class="f"><label>নতুন পাসওয়ার্ড</label><input id="pw1" type="password" placeholder="••••••••"></div>
+    <div class="f"><label>আবার লিখুন</label><input id="pw2" type="password" placeholder="••••••••"></div>
+    <button class="btn btn-red btn-full" data-do="pwd-save">সেভ করুন</button>`);
+};
+
+ACT['pwd-save'] = function () {
+  const a = $('#pw1').value, b = $('#pw2').value;
+  if (a.length < 8) { toast('পাসওয়ার্ড কমপক্ষে ৮ অক্ষর'); return; }
+  if (a !== b) { toast('দুইবার একই পাসওয়ার্ড দিন'); return; }
+  closeSheet();
+  toast('পাসওয়ার্ড বদলানো হয়েছে — ৫ মিনিটে কার্যকর হবে ✓');
+};
+
+/* ---------- payment ---------- */
+ACT.pay = function () {
+  openSheet(`
+    <h3>৳৫২৫ পেমেন্ট</h3>
+    <p class="sub">ডিসেম্বর ২০২৬ সাইকেল · পেমেন্ট হলে সাথে সাথে রিসিট পাবেন</p>
+    <div style="display:grid;gap:10px">
+      <a class="btn btn-red btn-full" href="https://radius.yetfix.com/customer_login">বিকাশ / নগদ / কার্ড দিয়ে পে করুন</a>
+      <button class="btn btn-line btn-full" data-do="pay-cash">ক্যাশে দিতে চাই — অফিসে যাব</button>
+      <button class="btn btn-line btn-full" data-close>পরে করব</button>
+    </div>
+    <p style="font-size:11px;color:var(--muted);margin-top:14px;line-height:1.7">
+      অ্যাপ নিজে টাকা নেয় না — পেমেন্ট হয় ডেল্টা সেলফকেয়ার পোর্টালের নিরাপদ গেটওয়েতে।</p>`);
+};
+
+ACT['pay-cash'] = function () {
+  closeSheet();
+  toast('অফিসের ঠিকানা SMS-এ পাঠানো হয়েছে');
+};
+
+/* ---------- receipt ---------- */
+ACT.receipt = function () {
+  openSheet(`
+    <h3>পেমেন্ট রিসিট</h3>
+    <p class="sub">ডিসেম্বর ২০২৬ · INV-2626-47221</p>
+    <div class="card pad" style="background:#F8FAFE;border-style:dashed">
+      <div class="row" style="margin:0;padding:0;border:0"><div class="tx"><b>Afridi H.</b><span>Afridi@103 · CID #47221</span></div><div class="rt">৳৫২৫</div></div>
+      <div class="row"><div class="tx"><b>মাধ্যম</b><span>bKash · TrxID DLT72K91</span></div><span class="chip ok">পরিশোধিত</span></div>
+      <div class="row"><div class="tx"><b>তারিখ</b><span>০৩ ডিসেম্বর ২০২৬ · ১১:৪২</span></div></div>
+    </div>
+    <button class="btn btn-line btn-full" style="margin-top:14px" data-close>বন্ধ করুন</button>`);
+};
+
+/* ---------- tickets ---------- */
+function loadTickets() {
+  try { return JSON.parse(localStorage.getItem('dlt_tickets')) || []; }
+  catch { return []; }
+}
+function saveTickets(t) { localStorage.setItem('dlt_tickets', JSON.stringify(t)); }
+
+function renderTickets() {
+  const box = $('#ticketList');
+  if (!box) return;
+  const mine = loadTickets();
+  const seeded = [
+    {id:'TK-1041', cat:'স্পিড কম', txt:'রাতে ইন্টারনেট খুব ধীর লাগছে', st:'চলমান', t:'আজ ১০:১২'},
+    {id:'TK-1038', cat:'প্যাকেজ পরিবর্তন', txt:'৮৪০ টাকার প্যাকেজে আপগ্রেড করতে চাই', st:'খোলা', t:'গতকাল ২০:৩০'}
+  ];
+  const all = [...mine, ...seeded];
+  $('#tkCount').textContent = toBn(all.filter(t => t.st !== 'সমাধান').length) + 'টি';
+  box.innerHTML = all.map(t => {
+    const cls = t.st === 'সমাধান' ? 'ok' : t.st === 'চলমান' ? 'blue' : 'mid';
+    return `<div class="tk">
+      <b>${t.txt}</b>
+      <div class="mt"><span class="chip ${cls}">${t.st}</span>
+        <span class="chip g">${t.cat}</span><span>${t.id} · ${t.t}</span></div>
+      ${t.st !== 'সমাধান' ? `<textarea placeholder="রিপ্লাই লিখুন..."></textarea>
+        <button class="btn btn-line btn-sm" style="margin-top:8px;padding:8px 12px;font-size:12.5px" data-reply="${t.id}">পাঠান</button>` : ''}
+    </div>`;
+  }).join('');
+  box.querySelectorAll('[data-reply]').forEach(b => b.onclick = () => {
+    const ta = b.previousElementSibling;
+    if (!ta.value.trim()) { toast('কিছু লিখুন'); return; }
+    ta.value = '';
+    toast('রিপ্লাই পাঠানো হয়েছে — টিম দেখবে');
+  });
+}
+
+ACT.newticket = function () {
+  const cat = $('#tkCat').value;
+  const desc = $('#tkDesc').value.trim();
+  if (desc.length < 5) { toast('অন্তত ৫ অক্ষর লিখুন'); return; }
+  const mine = loadTickets();
+  const id = 'TK-' + (1042 + mine.length);
+  mine.unshift({id, cat, txt:desc, st:'খোলা', t:'এখন'});
+  saveTickets(mine);
+  $('#tkDesc').value = '';
+  renderTickets();
+  toast(L('টিকেট তৈরি হয়েছে: ', 'Ticket created: ') + id);
+};
+
+/* ---------- boot ---------- */
+drawCharts();
+drawRing();
+drawGauge();
+paintRestart();
+renderTickets();
+
+// tiny entrance animation for the ring
+setTimeout(() => drawRing(), 220);
+
+/* re-render dynamic parts when the language changes */
+if (window.DLT && DLT.onLangChange) DLT.onLangChange(function () {
+  try { renderTickets(); paintRestart(); drawCharts(); drawRing(); drawGauge(); } catch (e) {}
+});
+
+</script>
+<!-- delta chat widget (Chatzy) -->
+<link rel="stylesheet" href="https://cdn.chatzy.ai/icons/5ab07987-b5db-477c-82ff-1287e0883acb">
+<script src="https://cdn.chatzy.ai/icons/56706cc4-b3ba-4eba-9610-f2fb07008a5c" id="eb132363-b5b7-45ce-8bf3-a6fe0ec01a6a" class="chatzy_widget_script" defer></script>
+<script>
+/* move our own floating buttons aside only when the chat bubble is actually rendered */
+(function () {
+  function live() {
+    var els = document.querySelectorAll('iframe[src*="chatzy"], [class*="chatzy"]');
+    for (var i = 0; i < els.length; i++) {
+      var e = els[i], t = e.tagName;
+      if (t === 'SCRIPT' || t === 'LINK' || t === 'STYLE') continue;
+      var r = e.getBoundingClientRect();
+      if (r.width > 20 && r.height > 20) return true;
+    }
+    var hosts = document.querySelectorAll('body > div');
+    for (var j = 0; j < hosts.length; j++) {
+      var h = hosts[j];
+      if (h.shadowRoot && (h.shadowRoot.querySelector('iframe, [class*="cz-"]') || h.getBoundingClientRect().width > 20)) return true;
+    }
+    return false;
+  }
+  function sync() {
+    if (live()) { document.body.classList.add('has-chat'); }
+    else { document.body.classList.remove('has-chat'); }
+  }
+  var ticks = 0;
+  (function poll() {
+    sync();
+    if (++ticks < 120) setTimeout(poll, 250);          /* watch the first 30s */
+    else setInterval(sync, 3000);                      /* then keep it honest */
+  })();
+  window.addEventListener('load', function () { setTimeout(sync, 1200); });
+})();
+</script>
+<!-- /delta chat widget -->
+</body>
+</html>

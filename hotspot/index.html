@@ -141,7 +141,7 @@ input[type=text]:focus{outline:none;border-color:#fff;background:rgba(255,255,25
 
 <div class="toplinks">
   <a href="../index.html">হোম ইন্টারনেট</a>
-  <a href="tel:01719394430">সাপোর্ট</a>
+  <a href="tel:+8809638486065">সাপোর্ট</a>
 </div>
 
 <main class="card">
@@ -165,7 +165,7 @@ input[type=text]:focus{outline:none;border-color:#fff;background:rgba(255,255,25
 
   <div class="plan">
     <span><b>৭ দিন · ৮ Mbps · ১০ GB</b> — ৳১৫০</span>
-    <a href="tel:01719394430">ভাউচার কিনুন</a>
+    <a href="tel:+8809638486065">ভাউচার কিনুন</a>
   </div>
 
   <div class="foot">
@@ -176,7 +176,7 @@ input[type=text]:focus{outline:none;border-color:#fff;background:rgba(255,255,25
       <span>Branch Manager · Delta Software LTD</span>
     </div>
   </div>
-  <p class="brandline">সমস্যা হলে কল করুন <a href="tel:01719394430">০১৭১৯৩৯৪৪৩০</a> · <a href="https://isp.surokkhait.com/hotspot/login">আসল পোর্টাল</a></p>
+  <p class="brandline">সমস্যা হলে কল করুন <a href="tel:+8809638486065">০৯৬৩৮-৪৮৬০৬৫</a> · <a href="https://isp.surokkhait.com/hotspot/login">আসল পোর্টাল</a></p>
 </main>
 
 <script>
@@ -219,5 +219,40 @@ input[type=text]:focus{outline:none;border-color:#fff;background:rgba(255,255,25
   });
 })();
 </script>
+<!-- delta chat widget (Chatzy) -->
+<link rel="stylesheet" href="https://cdn.chatzy.ai/icons/5ab07987-b5db-477c-82ff-1287e0883acb">
+<script src="https://cdn.chatzy.ai/icons/56706cc4-b3ba-4eba-9610-f2fb07008a5c" id="eb132363-b5b7-45ce-8bf3-a6fe0ec01a6a" class="chatzy_widget_script" defer></script>
+<script>
+/* move our own floating buttons aside only when the chat bubble is actually rendered */
+(function () {
+  function live() {
+    var els = document.querySelectorAll('iframe[src*="chatzy"], [class*="chatzy"]');
+    for (var i = 0; i < els.length; i++) {
+      var e = els[i], t = e.tagName;
+      if (t === 'SCRIPT' || t === 'LINK' || t === 'STYLE') continue;
+      var r = e.getBoundingClientRect();
+      if (r.width > 20 && r.height > 20) return true;
+    }
+    var hosts = document.querySelectorAll('body > div');
+    for (var j = 0; j < hosts.length; j++) {
+      var h = hosts[j];
+      if (h.shadowRoot && (h.shadowRoot.querySelector('iframe, [class*="cz-"]') || h.getBoundingClientRect().width > 20)) return true;
+    }
+    return false;
+  }
+  function sync() {
+    if (live()) { document.body.classList.add('has-chat'); }
+    else { document.body.classList.remove('has-chat'); }
+  }
+  var ticks = 0;
+  (function poll() {
+    sync();
+    if (++ticks < 120) setTimeout(poll, 250);          /* watch the first 30s */
+    else setInterval(sync, 3000);                      /* then keep it honest */
+  })();
+  window.addEventListener('load', function () { setTimeout(sync, 1200); });
+})();
+</script>
+<!-- /delta chat widget -->
 </body>
 </html>

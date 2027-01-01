@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<script>/* no-flash: apply saved language/theme before first paint */
+try{var d=document.documentElement;
+if(localStorage.getItem('dlt_theme')==='dark')d.setAttribute('data-theme','dark');
+if(localStorage.getItem('dlt_lang')==='en')d.setAttribute('data-dlt-lang','en');}catch(e){}
+</script>
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ড্যাশবোর্ড | Delta ISP Software</title>
+<meta name="theme-color" content="#07204C">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{
+  --card:#fff; --card-2:#fff;
+  --blue:#14489C; --blue-d:#0B2E68; --blue-x:#07204C; --blue-l:#2A6BD6;
+  --red:#E31E24; --red-soft:#FDECEC;
+  --ink:#0B1B33; --muted:#5A6B84; --line:#E2E9F4; --bg:#F4F7FC; --white:#fff;
+  --ok:#0E9F6E; --ok-soft:#E6F8F1; --warn:#E08A00; --warn-soft:#FFF4E0;
+  --r:14px; --r-s:10px; --r-l:20px;
+  --sh-s:0 1px 3px rgba(11,27,51,.06);
+  --sh:0 10px 30px rgba(11,27,51,.09);
+  --sh-l:0 24px 60px rgba(11,27,51,.18);
+  --ff:'Hind Siliguri','Noto Sans Bengali','SolaimanLipi',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.22,.68,0,1);
+  --side:250px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--ff);background:var(--bg);color:var(--ink);font-size:14.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+::-webkit-scrollbar{width:9px;height:9px}
+::-webkit-scrollbar-thumb{background:#C9D6E9;border-radius:9px}
+::-webkit-scrollbar-track{background:transparent}
+
+/* ---------- shell ---------- */
+.app{display:grid;grid-template-columns:var(--side) 1fr;min-height:100vh}
+.side{background:linear-gradient(180deg,#07204C,#0A2A63 60%,#0B2E68);color:#C7DAFB;position:sticky;top:0;height:100vh;
+  display:flex;flex-direction:column;z-index:40;border-right:1px solid rgba(255,255,255,.06)}
+.side-brand{display:flex;align-items:center;gap:10px;padding:18px 18px 16px;border-bottom:1px solid rgba(255,255,255,.09)}
+.side-brand img{width:40px;height:40px;border-radius:50%;border:2px solid rgba(255,255,255,.18)}
+.side-brand b{display:block;font-size:14.5px;color:#fff;line-height:1.2}
+.side-brand span{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#6E93C6;font-weight:700}
+.side-nav{padding:14px 10px;display:grid;gap:3px;overflow-y:auto;flex:1}
+.side-lbl{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#5D7FB0;font-weight:800;padding:12px 10px 6px}
+.nav-item{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:600;
+  color:#B7CDEE;transition:background .2s,color .2s,transform .15s;position:relative;width:100%;text-align:left}
+.nav-item:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav-item.on{background:linear-gradient(135deg,rgba(42,107,214,.55),rgba(20,72,156,.5));color:#fff;
+  box-shadow:0 6px 16px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.14)}
+.nav-item.on::before{content:"";position:absolute;left:0;top:22%;bottom:22%;width:3px;border-radius:0 3px 3px 0;background:var(--red)}
+.nav-item .badge{margin-left:auto;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:1px 7px;border-radius:20px}
+.nav-item svg{opacity:.9}
+.side-foot{padding:14px;border-top:1px solid rgba(255,255,255,.09);display:flex;align-items:center;gap:10px}
+.side-foot img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.25)}
+.side-foot b{display:block;font-size:12.5px;color:#fff;line-height:1.25}
+.side-foot span{font-size:10.5px;color:#6E93C6}
+
+main{min-width:0;display:flex;flex-direction:column}
+.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);padding:12px 24px;display:flex;align-items:center;gap:16px}
+.top h1{font-size:18px;font-weight:700;letter-spacing:-.01em}
+.top .crumb{font-size:12px;color:var(--muted);font-weight:600}
+.top-search{margin-left:auto;position:relative;flex:0 0 auto}
+.top-search input{width:250px;padding:9px 12px 9px 36px;border-radius:10px;border:1.4px solid var(--line);
+  background:#F8FAFE;font-size:13.5px;transition:border-color .2s,box-shadow .2s,width .25s}
+.top-search input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(20,72,156,.1);width:290px}
+.top-search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:#93A5BE}
+.top-date{font-size:12.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+.top-user{display:flex;align-items:center;gap:8px;padding:5px 10px 5px 6px;border-radius:100px;background:#F2F6FC;border:1px solid var(--line)}
+.top-user img{width:26px;height:26px;border-radius:50%;object-fit:cover}
+.top-user span{font-size:12.5px;font-weight:700;color:var(--blue-d)}
+.view{padding:22px 24px 60px;flex:1}
+
+/* ---------- generic ---------- */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);box-shadow:var(--sh-s)}
+.card-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.card-h h2{font-size:15.5px;font-weight:700}
+.card-h .sub{font-size:12px;color:var(--muted);font-weight:600}
+.grid{display:grid;gap:16px}
+.kpis{grid-template-columns:repeat(4,1fr)}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r-l);padding:16px 18px;box-shadow:var(--sh-s);
+  position:relative;overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s}
+.kpi:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+.kpi .lbl{font-size:12.5px;color:var(--muted);font-weight:700;display:flex;align-items:center;gap:7px}
+.kpi .val{font-size:27px;font-weight:800;letter-spacing:-.03em;margin-top:6px;line-height:1.1}
+.kpi .meta{font-size:11.5px;color:var(--muted);font-weight:600;margin-top:4px}
+.kpi .ico{position:absolute;right:14px;top:14px;width:36px;height:36px;border-radius:11px;display:grid;place-items:center}
+.kpi.b .ico{background:#E8F0FD;color:var(--blue)}
+.kpi.g .ico{background:var(--ok-soft);color:var(--ok)}
+.kpi.r .ico{background:var(--red-soft);color:var(--red)}
+.kpi.y .ico{background:var(--warn-soft);color:var(--warn)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:9px 16px;border-radius:10px;
+  font-weight:700;font-size:13.5px;transition:transform .18s var(--ease),box-shadow .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:linear-gradient(135deg,var(--red),#C4161C);color:#fff;box-shadow:0 6px 16px rgba(227,30,36,.28)}
+.btn-blue{background:linear-gradient(135deg,var(--blue),var(--blue-l));color:#fff;box-shadow:0 6px 16px rgba(20,72,156,.24)}
+.btn-line{background:var(--card);border:1.4px solid var(--line);color:var(--blue-d)}
+.btn-line:hover{border-color:var(--blue);color:var(--blue)}
+.btn-sm{padding:6px 11px;font-size:12.5px;border-radius:8px}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+.chip{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:100px;font-size:11.5px;font-weight:800;letter-spacing:.01em}
+.chip.ok{background:var(--ok-soft);color:#0A7A54}
+.chip.bad{background:var(--red-soft);color:#B3141A}
+.chip.mid{background:var(--warn-soft);color:#9A6100}
+.chip.gray{background:#EEF2F8;color:#5A6B84}
+.chip.blue{background:#E8F0FD;color:var(--blue)}
+.dotc{width:6px;height:6px;border-radius:50%;background:currentColor}
+
+/* ---------- tables ---------- */
+.tbl-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+  font-weight:800;padding:11px 14px;background:#F8FAFE;border-bottom:1px solid var(--line);white-space:nowrap;position:sticky;top:0}
+td{padding:11px 14px;border-bottom:1px solid #F0F4FA;vertical-align:middle}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:#F7FAFF}
+tbody tr.clickable{cursor:pointer}
+.mono{font-variant-numeric:tabular-nums;font-family:'SF Mono',ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+.name-cell{display:flex;align-items:center;gap:9px}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:12px;
+  background:linear-gradient(135deg,var(--blue),var(--blue-l));color:#fff;flex:0 0 auto}
+.av.r{background:linear-gradient(135deg,var(--red),#C4161C)}
+.av.g{background:linear-gradient(135deg,#0E9F6E,#0A7A54)}
+.muted{color:var(--muted)}
+.right{text-align:right}
+.nowrap{white-space:nowrap}
+
+/* ---------- toolbar ---------- */
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 18px;border-bottom:1px solid var(--line)}
+.toolbar .grow{flex:1;min-width:180px}
+.fld{position:relative}
+.fld input,.fld select{width:100%;padding:9px 12px;border-radius:10px;border:1.4px solid var(--line);background:var(--card);font-size:13.5px}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(20,72,156,.1)}
+.fld.srch input{padding-left:34px}
+.fld.srch svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:#93A5BE}
+.seg{display:flex;background:#EFF4FB;border-radius:10px;padding:3px;gap:2px}
+.seg button{padding:6px 12px;border-radius:8px;font-size:12.5px;font-weight:700;color:var(--muted);transition:.2s}
+.seg button.on{background:var(--card);color:var(--blue-d);box-shadow:var(--sh-s)}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.pager button{padding:6px 12px;border-radius:8px;border:1.4px solid var(--line);background:var(--card);font-weight:700;font-size:12.5px}
+.pager button:disabled{opacity:.45;cursor:not-allowed}
+
+/* ---------- dashboard bits ---------- */
+.dash-2{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.donut-wrap{display:flex;align-items:center;gap:22px;padding:18px}
+.donut{width:150px;height:150px;border-radius:50%;position:relative;flex:0 0 auto;
+  background:conic-gradient(var(--ok) 0 var(--a1), var(--red) var(--a1) var(--a2), #9AA9BF var(--a2) var(--a3), #CBD5E5 var(--a3) 100%);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.03)}
+.donut::after{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--card);box-shadow:0 2px 10px rgba(11,27,51,.06)}
+.donut-c{position:absolute;inset:0;display:grid;place-items:center;z-index:2;text-align:center}
+.donut-c b{font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.donut-c span{font-size:10.5px;color:var(--muted);font-weight:700}
+.legend{display:grid;gap:9px;flex:1}
+.legend div{display:flex;align-items:center;gap:8px;font-size:13px}
+.legend i{width:9px;height:9px;border-radius:3px;flex:0 0 auto}
+.legend b{margin-left:auto;font-variant-numeric:tabular-nums}
+.bars{display:flex;align-items:flex-end;gap:10px;height:140px;padding:18px 18px 0}
+.bars .bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.bars .bar i{width:100%;border-radius:7px 7px 3px 3px;background:linear-gradient(180deg,var(--blue-l),var(--blue));
+  transition:height .8s var(--ease);min-height:4px;position:relative}
+.bars .bar:hover i{background:linear-gradient(180deg,#3E86F0,var(--blue-l))}
+.bars .bar span{font-size:10.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+.bars-x{display:flex;gap:10px;padding:6px 18px 16px}
+.bars-x span{flex:1;text-align:center;font-size:10.5px;color:var(--muted);font-weight:700}
+.list-row{display:flex;align-items:center;gap:11px;padding:11px 18px;border-bottom:1px solid #F1F5FB;font-size:13px}
+.list-row:last-child{border-bottom:0}
+.list-row b{font-weight:700}
+.list-row .r{margin-left:auto;text-align:right;white-space:nowrap}
+.empty{padding:40px 18px;text-align:center;color:var(--muted);font-size:13.5px}
+
+/* ---------- drawer ---------- */
+.scrim{position:fixed;inset:0;background:rgba(7,32,76,.42);backdrop-filter:blur(2px);z-index:60;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--card);z-index:70;display:flex;flex-direction:column;
+  box-shadow:var(--sh-l);transform:translateX(102%);transition:transform .34s var(--ease)}
+.drawer.on{transform:none}
+.drawer-h{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;gap:12px}
+.drawer-h .av{width:42px;height:42px;font-size:15px}
+.drawer-h b{font-size:15.5px;display:block;line-height:1.3}
+.drawer-h small{color:var(--muted);font-size:12px}
+.drawer-h button{margin-left:auto;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;color:var(--muted);background:#F3F6FB}
+.drawer-h button:hover{background:#E9EFF8;color:var(--ink)}
+.drawer-b{padding:16px 18px;overflow-y:auto;flex:1}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:9px 14px;font-size:13.2px;margin-bottom:18px}
+.dl dt{color:var(--muted);font-weight:600}
+.dl dd{font-weight:700;text-align:right;word-break:break-word}
+.sec-t{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800;margin:18px 0 10px}
+.act-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.act{display:flex;align-items:center;gap:8px;padding:11px 12px;border:1.4px solid var(--line);border-radius:11px;
+  font-size:12.8px;font-weight:700;background:var(--card);transition:.2s;color:var(--blue-d)}
+.act:hover{border-color:var(--blue);background:#F7FAFF;transform:translateY(-1px)}
+.act svg{color:var(--blue);flex:0 0 auto}
+.act.danger{color:#B3141A}.act.danger svg{color:var(--red)}
+.act.danger:hover{border-color:var(--red);background:#FFF8F8}
+.drawer-f{padding:14px 18px;border-top:1px solid var(--line);display:flex;gap:9px}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .22s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal .box{background:var(--card);border-radius:var(--r-l);width:min(460px,100%);box-shadow:var(--sh-l);transform:translateY(14px) scale(.98);transition:transform .25s var(--ease);max-height:90vh;display:flex;flex-direction:column}
+.modal.on .box{transform:none}
+.modal h3{font-size:16.5px;padding:18px 20px 0}
+.modal .mb{padding:16px 20px;overflow-y:auto}
+.modal .mf{padding:14px 20px;border-top:1px solid var(--line);display:flex;gap:9px;justify-content:flex-end}
+.form-row{margin-bottom:13px}
+.form-row label{display:block;font-size:12px;font-weight:800;color:var(--muted);margin-bottom:6px;letter-spacing:.03em}
+.form-row input,.form-row select,.form-row textarea{width:100%;padding:10px 12px;border-radius:10px;border:1.4px solid var(--line);background:#FBFDFF}
+.form-row textarea{min-height:78px;resize:vertical}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(20,72,156,.1)}
+
+/* ---------- toast ---------- */
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#0B2E68;color:#fff;padding:12px 20px;
+  border-radius:12px;font-size:13.5px;font-weight:700;box-shadow:var(--sh-l);z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s var(--ease);display:flex;align-items:center;gap:9px;max-width:92vw}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.toast svg{color:#6FE3B0}
+
+/* ---------- voice agent ---------- */
+.va{position:fixed;right:22px;bottom:22px;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.va-btn{display:flex;align-items:center;gap:9px;padding:12px 18px;border-radius:100px;color:#fff;font-weight:800;font-size:13.5px;
+  background:linear-gradient(135deg,var(--red),#C4161C);box-shadow:0 12px 30px rgba(227,30,36,.4);transition:transform .22s var(--ease)}
+.va-btn:hover{transform:translateY(-2px) scale(1.02)}
+.va-btn .pulse{width:9px;height:9px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:vp 1.9s infinite}
+@keyframes vp{0%{box-shadow:0 0 0 0 rgba(255,255,255,.6)}70%{box-shadow:0 0 0 11px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.va-panel{width:min(330px,88vw);background:var(--card);border-radius:18px;box-shadow:var(--sh-l);border:1px solid var(--line);
+  padding:16px;opacity:0;transform:translateY(10px) scale(.98);pointer-events:none;transition:.25s var(--ease)}
+.va-panel.on{opacity:1;transform:none;pointer-events:auto}
+.va-panel h4{font-size:14px;margin-bottom:3px}
+.va-panel p{font-size:11.8px;color:var(--muted);margin-bottom:12px}
+.va-wave{display:flex;align-items:flex-end;gap:3px;height:26px;margin-bottom:12px}
+.va-wave i{flex:1;background:linear-gradient(180deg,var(--blue-l),var(--blue));border-radius:3px;height:20%;animation:wv 1.1s ease-in-out infinite}
+.va-wave i:nth-child(2n){animation-delay:.15s}.va-wave i:nth-child(3n){animation-delay:.3s}
+.va-wave i:nth-child(4n){animation-delay:.45s}.va-wave i:nth-child(5n){animation-delay:.6s}
+@keyframes wv{0%,100%{height:18%}50%{height:100%}}
+.va-panel audio{width:100%;margin-bottom:10px}
+.va-panel .hint{font-size:11px;color:var(--muted);line-height:1.6}
+
+@media(max-width:1080px){
+  .app{grid-template-columns:1fr}
+  .side{position:fixed;left:0;top:0;bottom:0;width:250px;transform:translateX(-102%);transition:transform .3s var(--ease)}
+  body.nav .side{transform:none}
+  .kpis{grid-template-columns:1fr 1fr}
+  .dash-2{grid-template-columns:1fr}
+  .top-search input{width:150px}
+  .top-search input:focus{width:180px}
+  .top-date{display:none}
+  .burger{display:grid!important}
+}
+.burger{display:none;width:36px;height:36px;border-radius:9px;border:1.4px solid var(--line);place-items:center;background:var(--card)}
+@media(max-width:1080px){
+  html,body{overflow-x:clip}                      /* the closed side/drawer panels must not add a scrollbar */
+}
+@media(max-width:640px){
+  .view{padding:16px 14px 70px}
+  .top{padding:10px 14px;gap:10px}
+  .kpis{grid-template-columns:1fr}
+  .top-search{display:none}
+  .act-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .top-user{padding:3px}
+  .top-user span{display:none}                    /* avatar only — the name was getting clipped */
+  .top-user img{width:28px;height:28px}
+  .top h1{font-size:16px}
+  .top .crumb{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ==================== dark theme ==================== */
+html[data-theme="dark"]{
+  --bg:#070F1C; --card:#0F1B2E; --card-2:#0B1523; --white:#0F1B2E;
+  --ink:#E7EEFB; --muted:#8FA3BF; --line:#1D2D45;
+  --blue-soft:#13243D; --red-soft:#3A171B; --ok-soft:#0C2A22; --warn-soft:#302410;
+  --sh-s:0 1px 3px rgba(0,0,0,.5); --sh:0 10px 30px rgba(0,0,0,.55); --sh-l:0 24px 60px rgba(0,0,0,.65);
+}
+html[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="dark"] .chip.gray{background:#1A2740;color:#9FB2CC}
+html[data-theme="dark"] .chip.blue{background:#152A49;color:#8FB6F5}
+html[data-theme="dark"] .chip.ok{color:#37D39B}
+html[data-theme="dark"] .chip.bad{color:#FF7B80}
+html[data-theme="dark"] .chip.mid{color:#E8B154}
+html[data-theme="dark"] .btn-line{color:#BBD4FA}
+html[data-theme="dark"] .btn-line:hover{border-color:var(--blue-l);color:#8FB6F5}
+html[data-theme="dark"] .seg{background:#0A1424}
+html[data-theme="dark"] .seg button.on{background:#17263D;color:#DCE8FB}
+html[data-theme="dark"] th{background:#0C1727}
+html[data-theme="dark"] td,html[data-theme="dark"] .list-row,html[data-theme="dark"] .card-h{border-color:#182740}
+html[data-theme="dark"] tbody tr:hover{background:#12203A}
+html[data-theme="dark"] .donut::after{background:var(--card)}
+html[data-theme="dark"] .empty,html[data-theme="dark"] .muted{color:var(--muted)}
+/* language + theme switch */
+.langseg{display:inline-flex;align-items:center;background:#EFF4FB;border:1px solid var(--line);border-radius:100px;padding:3px;gap:2px}
+.langseg button{padding:4px 11px;border-radius:100px;font-size:12px;font-weight:800;color:var(--muted);transition:.18s}
+.langseg button.on{background:linear-gradient(135deg,var(--blue),var(--blue-l));color:#fff;box-shadow:0 4px 12px rgba(20,72,156,.3)}
+.themebtn{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:var(--ink);transition:.2s}
+.themebtn:hover{border-color:var(--blue);color:var(--blue)}
+.themebtn .i-sun{display:none}
+html[data-theme="dark"] .themebtn{background:#0C1727;color:#F4C463}
+html[data-theme="dark"] .themebtn .i-sun{display:block}
+html[data-theme="dark"] .themebtn .i-moon{display:none}
+html[data-theme="dark"] .langseg{background:#0A1424}
+
+html[data-theme="dark"] .top{background:rgba(10,18,32,.94);border-color:var(--line)}
+html[data-theme="dark"] .top h1{color:#EAF1FE}
+html[data-theme="dark"] .top .crumb{color:var(--muted)}
+html[data-theme="dark"] .top-search input{background:#0C1727;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .top-search input::placeholder{color:#6F86A6}
+html[data-theme="dark"] .top-user{background:#0C1727;border-color:var(--line)}
+html[data-theme="dark"] .top-user span{color:#BBD4FA}
+html[data-theme="dark"] .burger{background:#0C1727;border-color:var(--line);color:#DCE8FB}
+html[data-theme="dark"] .va-panel{background:#101D31}
+html[data-theme="dark"] .scrim{background:rgba(0,0,0,.6)}
+html[data-theme="dark"] .drawer,html[data-theme="dark"] .modal .box{background:#0F1B2E}
+html[data-theme="dark"] .act{background:#0C1727;border-color:var(--line);color:#DCE8FB}
+html[data-theme="dark"] .act:hover{border-color:var(--blue-l);color:#8FB6F5}
+html[data-theme="dark"] .act.danger:hover{background:#2A1418}
+html[data-theme="dark"] textarea,html[data-theme="dark"] input{background:#0C1727;color:var(--ink)}
+html[data-theme="dark"] ::-webkit-scrollbar-thumb{background:#22364F}
+.donut-c span{display:block}
+.src-badge{font-size:10.5px;font-weight:800;letter-spacing:.08em;padding:5px 10px;border-radius:100px;
+  background:#EEF2F8;color:#5A6B84;border:1px solid var(--line);white-space:nowrap}
+.src-badge.live{background:var(--ok-soft);color:#0A7A54;border-color:#BFEAD8}
+html[data-theme="dark"] .src-badge{background:#1A2740;color:#9FB2CC;border-color:var(--line)}
+html[data-theme="dark"] .src-badge.live{background:#0C2A22;color:#37D39B;border-color:#17543F}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="side-brand">
+      <img src="data:image/png;base64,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" alt="Delta">
+      <div><b>Delta Software</b><span>ISP Billing Suite</span></div>
+    </div>
+    <nav class="side-nav" id="nav">
+      <div class="side-lbl">প্রধান</div>
+      <button class="nav-item on" data-v="dash">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        ড্যাশবোর্ড
+      </button>
+      <button class="nav-item" data-v="clients">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13A4 4 0 0 1 16 11"/></svg>
+        ক্লায়েন্ট ম্যানেজমেন্ট
+        <span class="badge" id="navClients">175</span>
+      </button>
+      <button class="nav-item" data-v="billing">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+        বিলিং ও ইনভয়েস
+      </button>
+      <button class="nav-item" data-v="support">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v10Z"/></svg>
+        সাপোর্ট টিকেট
+        <span class="badge" id="navTickets">4</span>
+      </button>
+      <button class="nav-item" data-v="packages">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m21 16-9 5-9-5V8l9-5 9 5v8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
+        প্যাকেজ
+      </button>
+      <div class="side-lbl">সিস্টেম</div>
+      <button class="nav-item" data-v="network">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.6 5.6 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/><path d="M2 9a15 15 0 0 1 20 0"/></svg>
+        নেটওয়ার্ক ও ONU
+      </button>
+      <button class="nav-item" data-v="reports">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 4-6"/></svg>
+        রিপোর্ট
+      </button>
+    </nav>
+    <div class="side-foot">
+      <img src="data:image/webp;base64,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" alt="">
+      <div><b>মাহমুদুল হাসান</b><span>ব্রাঞ্চ ম্যানেজার · রংপুর</span></div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="top">
+      <button class="burger" id="burger" aria-label="মেনু">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div>
+        <div class="crumb" id="crumb">ড্যাশবোর্ড</div>
+        <h1 id="pageTitle">সারসংক্ষেপ</h1>
+      </div>
+      <div class="top-search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="globalSearch" placeholder="ক্লায়েন্ট খুঁজুন (নাম / ইউজার / CID)" autocomplete="off">
+      </div>
+      <span class="src-badge" id="srcBadge" title="ডেটার উৎস">DEMO</span>
+      <div class="switches" style="display:flex;align-items:center;gap:8px;margin-left:6px"><div class="langseg" role="group" aria-label="Language switch" data-i18n-skip><button data-lang="bn" type="button">বাংলা</button><button data-lang="en" type="button">EN</button></div><button class="themebtn" type="button" data-theme-toggle aria-label="Dark mode" title="Dark mode"><svg class="i-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg></button>      </div>
+      <div class="top-date" id="today">২১ ডিসেম্বর ২০২৬</div>
+      <div class="top-user"><img src="data:image/webp;base64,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" alt=""><span>ম্যানেজার</span></div>
+    </header>
+    <div class="view" id="view"></div>
+  </main>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-h" id="drawerHead"></div>
+  <div class="drawer-b" id="drawerBody"></div>
+  <div class="drawer-f" id="drawerFoot"></div>
+</div>
+<div class="modal" id="modal"><div class="box" id="modalBox"></div></div>
+<div class="toast" id="toast"></div>
+
+<!-- always-on female voice update -->
+<div class="va">
+  <div class="va-panel" id="vaPanel">
+    <h4>ভয়েস আপডেট এজেন্ট</h4>
+    <p>আজকের কাজের অগ্রগতি — বাংলা ফিমেল ভয়েসে।</p>
+    <div class="va-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <audio id="vaAudio" controls preload="none" src="audio/update_bn_v4.mp3"></audio>
+    <div class="hint">প্রতিরোধকের গতি ≤ ৮০০ms · এখন শুধু ওয়ার্ক আপডেট, পরে বিল/সাপোর্ট সংক্রান্ত প্রশ্নের উত্তরও দেবে।</div>
+  </div>
+  <button class="va-btn" id="vaBtn"><span class="pulse"></span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V5a3 3 0 0 1 3-3Z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4"/></svg>
+    ভয়েস আপডেট
+  </button>
+</div>
+
+<script>
+window.DLT_EN = {"(১৩ দিন)":"(13 days)","> টেস্ট চালাতে উপরের “চালান” চাপুন":"> Press “Run” above to test","> গন্তব্য: অ্যাপের সার্ভার · ৪টি প্যাকেট":"> Target: app server · 4 packets","> ৬৪ bytes · ৪ প্যাকেট পাঠানো হচ্ছে…":"> 64 bytes · sending 4 packets…","> ৬৪ bytes from 103.120.195.1: icmp_seq=1 time=৭ms":"> 64 bytes from 103.120.195.1: icmp_seq=1 time=7ms","CID অনুযায়ী":"By CID","CSV এক্সপোর্ট":"CSV export","Delta ফাইবার · মিঠাপুকুর, রংপুর":"Delta Fiber · Mithapukur, Rangpur","Delta যুক্ত · ডেমো ডেটা":"Delta Jukt · demo data","Mithapukur, রংপুর":"Mithapukur, Rangpur","ONU পোর্ট":"ONU port","ONU সিগন্যাল ভালো":"ONU signal good","ONU ৩০–৬০ সেকেন্ড বন্ধ থাকবে। দিনে একবারই করা যাবে।":"The ONU will stay off for 30–60 seconds. Allowed once a day.","ONU-তে লাল বাতি জ্বলছে":"Red light on the ONU","PPPoE ইউজার":"PPPoE user","PPPoE পাসওয়ার্ড রিসেট হয়েছে — ক্লায়েন্টের ফোনে এসএমএস গেছে":"PPPoE password reset — SMS sent to the client's phone","Powered by Delta Software LTD · রংপুর শাখা":"Powered by Delta Software LTD · Rangpur branch","SMS পাঠান":"Send SMS","SMS পাঠানো হয়েছে — বিলের লিংক সহ":"SMS sent — with the bill link","TK-1038 · গতকাল ২০:৩০":"TK-1038 · yesterday 20:30","TK-1041 · আজ ১০:১২":"TK-1041 · today 10:12","WiFi পাসওয়ার্ড বদলান":"Change WiFi password","অক্টো":"Oct","অক্টোবর ২০২৬":"October 2026","অনুরোধ জমা দিন":"Submit request","অনুরোধ জমা হয়েছে — অনুমোদনের অপেক্ষায়":"Request submitted — awaiting approval","অন্তত ৫ অক্ষর লিখুন":"Type at least 5 characters","অন্যান্য":"Others","অফলাইন":"Offline","অফিসের ঠিকানা SMS-এ পাঠানো হয়েছে":"Office address sent by SMS","অবস্থা":"Status","অ্যাকাউন্টস":"Accounts","অ্যাপ নিজে টাকা নেয় না — পেমেন্ট হয় ডেল্টা সেলফকেয়ার পোর্টালের নিরাপদ গেটওয়েতে।":"The app never takes money — payment happens on the secure Delta selfcare gateway.","অ্যাপ ভার্সন":"App version","অ্যাসাইন হয়নি":"Unassigned","অ্যাসাইন:":"Assign:","অ্যাসাইন: অ্যাকাউন্টস":"Assign: Accounts","অ্যাসাইন: নেটওয়ার্ক":"Assign: Network","অ্যাসাইন: ফিল্ড টিম":"Assign: Field team","আ":"A","আগস্ট":"August","আজ এখন পর্যন্ত":"So far today","আজ হয়ে গেছে":"Already used today","আজ রিস্টার্ট করা হয়েছে — কাল আবার পারবেন":"Restarted today — you can do it again tomorrow","আজকের কাজের অগ্রগতি — বাংলা ফিমেল ভয়েসে।":"Today's work progress — in a Bengali female voice.","আজকের ব্যবহার":"Today's usage","আনলিমিটেড":"Unlimited","আপটাইম":"Uptime","আপনার লাইনের মান":"Your line quality","আপলোড":"Upload","আফ্রিদি":"Afridi","আমার অ্যাকাউন্ট":"My account","আমার টিকেট":"My tickets","ইউজার":"User","ইনভয়েস":"Invoice","ইনভয়েস তালিকা (CSV)":"Invoice list (CSV)","ইনভয়েস তৈরি হয়েছে: INV-2626-":"Invoice created: INV-2626-","ইন্টারনেট খুব ধীর, রাতে বেশি":"Internet very slow, worse at night","ইন্টারনেট ডাউন":"Internet down","উচ্চ":"High","এই সেশনে":"In this session","এক্সপোর্ট":"Export","এখন":"Now","এখনই পে করুন":"Pay now","এখনো কোনো পেমেন্ট নেওয়া হয়নি — উপরের তালিকা থেকে \"পেমেন্ট নিন\" চাপুন":"No payment taken yet — press “Take payment” from the list above","এপ্রিল":"April","এলাকা":"Area","এলাকা ভিত্তিক লাইন":"Lines by area","কখন থেকে সমস্যা, রাউটারের বাতি জ্বলে কি না...":"Since when, is the router light on…","কল করুন":"Call","কলিং:":"Calling:","কলিং: 01608***32 (ফোন থেকে ডায়াল হবে)":"Calling: 01608***32 (dialed from your phone)","কানেক্টেড":"Connected","কালেকশন ধারা":"Collection trend","কাস্টমার কেয়ার":"Customer care","কিছু লিখুন":"Type something","কেবল / ONU সমস্যা":"Cable / ONU problem","ক্যাটাগরি":"Category","ক্যাশে দিতে চাই — অফিসে যাব":"I'll pay cash — I'll visit the office","ক্লায়েন্ট":"Client","ক্লায়েন্ট খুঁজুন (নাম / ইউজার / CID)":"Search name, user or CID","ক্লায়েন্ট তালিকা (CSV)":"Client list (CSV)","ক্লায়েন্ট ম্যানেজমেন্ট":"Client management","ক্লায়েন্টকে যা জানাতে চান...":"What do you want to tell the client…","খালি":"Empty","খুলুন":"Open","খোলা":"Open","গড় Rx":"Avg Rx","গড় বিল":"Avg bill","গড় সমাধান সময়":"Avg resolution time","গত পোল থেকে":"Since the last poll","গত ২৪ ঘণ্টার Rx (−dBm)":"Rx over the last 24 hours (−dBm)","গতকাল ১৭:২০":"Yesterday 17:20","গতকাল ২০:৩০":"Yesterday 20:30","গন্তব্য: অ্যাপের সার্ভার · ৪টি প্যাকেট":"Target: app server · 4 packets","গ্রহণ করা হয়েছে ·":"accepted ·","চলতি প্যাকেজ":"Current package","চলতি সাইকেল":"Current cycle","চলতি সাইকেলের ইনভয়েস":"Invoice for the current cycle","চলতি সেশন":"Current session","চলমান":"In progress","চলমান টিকেট":"Open tickets","চালান ▸":"Run ▸","জরুরি":"Urgent","জানু":"Jan","জুন":"Jun","জুলাই":"July","টিকেট":"Tickets","টিকেট চলমান হিসেবে চিহ্নিত":"Ticket marked as in progress","টিকেট তালিকা":"Ticket list","টিকেট তালিকা (CSV)":"Ticket list (CSV)","টিকেট তৈরি হয়েছে:":"Ticket created:","টিকেট পাঠান":"Send ticket","টিকেট সমাধান হয়েছে ✓":"Ticket resolved ✓","টিম কাজ করছে":"Team is working on it","ডাউনলোড":"Download","ডাউনলোড হচ্ছে":"Downloading","ডিসে":"Dec","ডিসেম্বর ২০২৬":"December 2026","ডিসেম্বর ২০২৬ সাইকেল":"December 2026 cycle","ডিসেম্বর ২০২৬ সাইকেল · এখনো বাকি নেই":"December 2026 cycle · nothing due yet","ডিসেম্বর ২০২৬ সাইকেল · পেমেন্ট হলে সাথে সাথে রিসিট পাবেন":"December 2026 cycle · you get the receipt as soon as you pay","ড্যাশবোর্ড":"Dashboard","তালিকা দেখুন":"View list","দিনে ১ বার":"Once a day","দুইবার একই পাসওয়ার্ড দিন":"Enter the same password twice","দুর্বল সিগন্যাল / কাটা":"Weak signal / cable cut","দেখুন":"View","দ্রুত কাজ":"Quick actions","নজর দিন":"Watch","নতুন টিকেট":"New ticket","নতুন সমস্যা":"New problem","নভে":"Nov","নভেম্বর ২০২৬":"November 2026","নাম":"Name","নাম, ইউজারনেম, CID বা ফোন":"Name, user, CID or phone","নিবন্ধিত ONU":"Registered ONUs","নিরাপত্তার জন্য আপনার মোবাইলে একটি OTP পাঠানো হবে।":"For security an OTP will be sent to your mobile.","নিষ্ক্রিয়":"Inactive","নেটওয়ার্ক":"Network","নেটওয়ার্ক ও ONU":"Network & ONU","পরবর্তী বিল":"Next bill","পরিমাণ":"Amount","পরিশোধিত":"Paid","পরিশোধিত · ০২ নভে":"Paid · 02 Nov","পরিশোধিত · ০৩ ডিসে":"Paid · 03 Dec","পরিশোধিত · ০৪ অক্টো":"Paid · 04 Oct","পরে করব":"Not now","পরের →":"Next →","পাঠান":"Send","পাসওয়ার্ড":"Password","পাসওয়ার্ড কমপক্ষে ৮ অক্ষর":"Password must be at least 8 characters","পাসওয়ার্ড বদলানো হয়েছে — ৫ মিনিটে কার্যকর হবে ✓":"Password changed — active in 5 minutes ✓","পিং টেস্ট":"Ping test","পিং টেস্ট সম্পন্ন · গড়":"Ping test done · avg","পৃষ্ঠা ২ / ৪":"Page 2 / 4","পে করুন":"Pay","পেমেন্ট করার নিয়ম":"How to pay","পেমেন্ট নিন":"Take payment","পেমেন্টের সাথে সাথেই অ্যাপে দেখাবে":"Shows in the app the instant you pay","পোর্ট":"Port","পোর্ট ভিত্তিক অবস্থা":"Status by port","প্যাকেজ":"Package","প্যাকেজ আপগ্রেড করতে চাই (৫২৫ → ৮৪০)":"I want to upgrade my package (525 → 840)","প্যাকেজ পরিবর্তন":"Package change","প্যাকেজ সংখ্যা":"Packages","প্যাকেট লস":"Packet loss","প্রতি মাসের ৩ তারিখ":"3rd of every month","প্রতি লাইনে":"per line","প্রতিরোধকের গতি ≤ ৮০০ms · এখন শুধু ওয়ার্ক আপডেট, পরে বিল/সাপোর্ট সংক্রান্ত প্রশ্নের উত্তরও দেবে।":"Response latency ≤ 800ms · work updates only for now; billing/support Q&A comes next.","প্রধান":"Main","প্রায়োরিটি":"Priority","প্রোফাইল":"Profile","ফাইবার · PPPoE":"Fiber · PPPoE","ফাইবার কেবল ঝুলে আছে, মাটিতে লাগছে":"Fiber cable is hanging, touching the ground","ফিজিক্যাল":"Physical","ফিল্ড টিম":"Field team","ফেব":"Feb","ফোন":"Phone","বকেয়া":"Due","বকেয়া ইনভয়েস":"Unpaid invoices","বন্ধ":"Off","বাকি":"Unpaid","বাকি আছে":"Outstanding","বাতিল":"Cancelled","বিকাশ / নগদ / কার্ড দিয়ে পে করুন":"Pay with bKash / Nagad / card","বিকাশ · নগদ · কার্ড — যেকোনো একটা":"bKash · Nagad · card — any one","বিল":"Bill","বিল নিন":"Take payment","বিল পরিশোধ করেছি, লাইন চালু হয়নি":"I paid the bill, the line is not active","বিল পরিশোধ হলে সাথে সাথে সক্রিয়":"Active as soon as the bill is paid","বিল পরিশোধিত":"Bill paid","বিল পে":"Pay bill","বিল সংক্রান্ত":"Billing","বিলিং":"Billing","বিলিং ও ইনভয়েস":"Billing & invoices","বিলিং তারিখ":"Billing date","বিলিং হিস্ট্রি":"Billing history","বিশ্লেষণ":"Analytics","বিষয়":"Subject","বিস্তারিত":"Details","বেশি বাকি আগে":"Highest due first","ব্রাঞ্চ ম্যানেজার · রংপুর":"Branch Manager · Rangpur","ভয়েস আপডেট":"Voice update","ভয়েস আপডেট এজেন্ট":"Voice update agent","ভালো":"Good","মার্চ":"March","মাসিক":"Monthly","মাসিক MRR":"Monthly MRR","মাহমুদুল হাসান":"Mahamudul Hasan","মিঠাপুকুর":"Mithapukur","মিঠাপুকুর পপ · রংপুর":"Mithapukur POP · Rangpur","মিঠাপুকুর, রংপুর":"Mithapukur, Rangpur","মূল্য তালিকা":"Price list","মে":"May","মেনু":"Menu","মেয়াদ":"Expiry","মেয়াদ শেষ":"Expires","মেয়াদ শেষ ০৩ জানু ২০২৭ · ১৩ দিন বাকি":"Expires 03 Jan 2027 · 13 days left","মেয়াদোত্তীর্ণ":"Expired","মোট":"Total","মোট মাসিক মূল্য":"Total monthly value","মোট লাইন":"Total lines","মোবাইল":"Mobile","মোবাইল নম্বর":"Mobile number","ম্যানেজার":"Manager","যেমন: ইন্টারনেট ডাউন":"e.g. internet down","রাউটার রিস্টার্ট করলেও কানেক্ট হয় না":"Restarted the router but it does not connect","রাতে ইন্টারনেট খুব ধীর লাগছে":"Internet feels very slow at night","রিনিউয়াল কল দিলে চার্ন আটকানো যাবে":"Churn can be stopped with a renewal call","রিপোর্ট":"Reports","রিপ্লাই পাঠানো হয়েছে — টিম দেখবে":"Reply sent — the team will see it","রিপ্লাই লিখুন...":"Write a reply…","রিয়েল IP চাই":"I want a real IP","রিসিট":"Receipt","রিসিট দেখুন":"View receipt","রিস্টার্ট":"Restart","রিস্টার্ট কমান্ড পাঠানো হচ্ছে…":"Sending restart command…","রিস্টার্ট কমান্ড পাঠানো হয়েছে — ONU ৩০ সেকেন্ডে ফিরবে":"Restart command sent — the ONU comes back in 30 seconds","রেফারেন্স / TrxID":"Reference / TrxID","রেফারেন্স / TrxID লিখুন":"Enter reference / TrxID","লক্ষ্য ৪ ঘণ্টা":"Target 4 hours","লাইন":"Line","লাইন চালু":"Line up","লাইন ডাউন":"Line down","লাইন বন্ধ":"Suspend line","লাইন বন্ধ করবেন?":"Suspend this line?","লাইন বন্ধের অনুরোধ ধরে রাখা হয়েছে — পলিসি অনুমোদনের পর কার্যকর হবে":"Suspend request held — it takes effect after the policy is approved","লাইন রিস্টার্ট":"Restart line","লাইন রিস্টার্ট করবেন?":"Restart the line?","লাইন রিস্টার্ট হয়েছে ✓ ৩০ সেকেন্ড পর অন করুন":"Line restarted ✓ turn it on after 30 seconds","লাইন সচল":"Line online","লাইন স্ট্যাটাস":"Line status","লাইনের অবস্থা":"Line health","লাইভ":"Live","লাইভ রিডিং শেষ পোল থেকে · রিফ্রেশ ৫ মিনিট পরপর":"Live reading from the last poll · refreshes every 5 minutes","লাইভ স্ট্যাটাস":"Live status","শীঘ্রই মেয়াদ শেষ":"Expiring soon","শীঘ্রই শেষ হবে":"Ending soon","শেষ ৩ দিনে":"Last 3 days","শেষ ৬ মাস":"Last 6 months","সংযুক্ত · ৩ ঘণ্টা ১২ মিনিট":"Connected · 3 h 12 min","সংযোগ":"Connection","সক্রিয়":"Active","সক্রিয় লাইনের সমষ্টি":"Sum of active lines","সব":"All","সব এক্সপোর্ট UTF-8 CSV — এক্সেলে বাংলা ঠিকভাবে খুলবে।":"All exports are UTF-8 CSV — Bangla opens correctly in Excel.","সব ক্লায়েন্ট":"All clients","সব টিকেট":"All tickets","সব প্যাকেজ":"All packages","সব বিল পরিশোধিত 🎉":"All bills paid 🎉","সব লাইন":"All lines","সমস্যা কী?":"What is the problem?","সমস্যা হলে":"If there is a problem","সমাধান":"Resolved","সম্পন্ন":"Done","সরাসরি সাহায্য":"Direct help","সর্বনিম্ন −৩০.৫ dBm":"Lowest −30.5 dBm","সাইকেল ১ মাস আগে":"Cycle 1 month ago","সাইকেল ২ মাস আগে":"Cycle 2 months ago","সাইকেল ৩ মাস আগে":"Cycle 3 months ago","সাড়া দেওয়া হয়নি":"No response yet","সাধারণ":"Normal","সাপোর্ট":"Support","সাপোর্ট টিকেট":"Support tickets","সাপোর্ট টিকেট খুলুন":"Open a support ticket","সাম্প্রতিক পেমেন্ট":"Recent payments","সারসংক্ষেপ":"Overview","সিগন্যাল":"Signal","সিস্টেম":"System","সেপ্ট":"Sep","সেবা":"Services","সেলফকেয়ার পোর্টাল":"Selfcare portal","স্ট্যাটাস":"Status","স্পিড":"Speed","স্পিড কম":"Speed low","স্পিড টেস্টে অর্ধেক আসছে":"Speed test shows half","স্বাগতম,":"Welcome,","স্বাভাবিক":"Normal","হটলাইনে কল করুন":"Call the hotline","হটস্পট ভাউচার":"Hotspot voucher","হালনাগাদ বিল":"Updated bill","হোম":"Home","হোয়াটসঅ্যাপে মেসেজ":"Message on WhatsApp","হ্যাঁ, রিস্টার্ট করুন":"Yes, restart","অনলাইন":"Online","৪ সংখ্যার কোড দিন":"Enter the 4-digit code","নতুন পাসওয়ার্ড দিন":"Set a new password","OTP যাচাই":"Verify OTP","OTP পাঠান":"Send OTP","পেমেন্ট রিসিট":"Payment receipt","৳৫২৫ পেমেন্ট":"৳525 payment","কমপক্ষে ৮ অক্ষর, একটা সংখ্যা সহ":"At least 8 characters, include a number","০১৬০৮***৩২ নম্বরে ৪ সংখ্যার কোড পাঠানো হয়েছে":"A 4-digit code was sent to 01608***32","নিরাপত্তার জন্য আপনার মোবাইলে একটি OTP পাঠানো হয়েছে":"An OTP was sent to your mobile for security","সর্বনিম্ন ৭ms · গড় ৮.৮ms · সর্বোচ্চ ১১ms":"Min 7ms · avg 8.8ms · max 11ms","> সংযোগ ভালো (গড় ৮.৮ms)":"> Connection is good (avg 8.8ms)","> ডেমো — আসল টেস্ট আপনার ONU থেকে হবে":"> Demo — the real test runs from your ONU","ক্যাশ (অফিস)":"Cash (office)","চলমান করুন":"Mark in progress","নগদ":"Nagad","নোট (ঐচ্ছিক)":"Note (optional)","পরিমাণ (৳)":"Amount (৳)","পেমেন্ট নিশ্চিত করুন":"Confirm payment","বিকাশ":"bKash","ব্যাংক":"Bank","মাধ্যম":"Method","রিপ্লাই লিখুন":"Write a reply","সময়":"Time","সমাধান চিহ্নিত করুন":"Mark resolved","← আগের":"← Previous","OLT সংযোগ — PWMN ONU পোলিং":"OLT link — PWMN ONU polling","অ্যাসাইন":"Assign","টিকেট খুলুন":"Open ticket","আদায় হয়েছে":"Collected","পৃষ্ঠা":"Page","মেয়াদ শেষ হচ্ছে":"expires","PDF রিসিট ডাউনলোড":"Download PDF receipt","১.০ ডেমো":"1.0 demo","বন্ধ করুন":"Close","যাচাই করুন":"Verify","ডেমোতে যেকোনো ৪ সংখ্যা দিন":"In this demo type any 4 digits","> টেস্ট চালাতে উপরের “চালান” চাপুন > গন্তব্য: অ্যাপের সার্ভার · ৪টি প্যাকেট":"> Press “Run” above to test > Target: app server · 4 packets","৮৪০ টাকার প্যাকেজে আপগ্রেড করতে চাই":"I want to upgrade to the ৳840 package","প্যাকেজ আপগ্রেড করতে চাই":"I want to upgrade my package","টেস্ট চালাতে উপরের “চালান” চাপুন":"Press “Run” above to test"};
+window.DLT_EN_WORDS = {"জানুয়ারি":"January","ফেব্রুয়ারি":"February","মার্চ":"March","এপ্রিল":"April","জুন":"June","জুলাই":"July","আগস্ট":"August","সেপ্টেম্বর":"September","অক্টোবর":"October","নভেম্বর":"November","ডিসেম্বর":"December","জানু":"Jan","ফেব":"Feb","এপ্রি":"Apr","জুলা":"Jul","সেপ্ট":"Sep","অক্টো":"Oct","নভে":"Nov","ডিসে":"Dec","মে":"May","ঘণ্টা":"hours","মিনিট":"min","সেকেন্ড":"sec","দিন":"days","তারিখ":"date","লাইন":"lines","সক্রিয়":"active","নিষ্ক্রিয়":"inactive","মেয়াদোত্তীর্ণ":"expired","প্যাকেজ":"package","টিকেট":"tickets","ক্লায়েন্ট":"clients","বাকি":"due","বকেয়া":"due","পরিশোধিত":"paid","আদায়":"collected","মোট":"total","গড়":"avg","টাকা":"BDT","মাস":"month","বার":"times","টি":"","টা":"","টির":"","মধ্যে":"of","দেখানো হচ্ছে":"shown","জন":"people","এলাকা":"areas","পোর্টে":"ports","পোর্ট":"port","বিভক্ত":"split","রংপুর":"Rangpur","আজ":"today","গতকাল":"yesterday","অফিস":"office","নম্বর":"number","বিল নিন":"Take payment","আপগ্রেড":"upgrade","সংখ্যা":"digits"};
+</script>
+<script>
+/* ============================================================
+   Delta Software LTD — shared runtime: Bangla/English switch + dark mode
+   Plain ES5-ish, no dependencies, works from file:// .
+   Dictionaries are injected before this file:
+     window.DLT_EN       = { "বাংলা বাক্য" : "English sentence", ... }
+     window.DLT_EN_WORDS = { "শব্দ" : "word", ... }   (substring fallback)
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var LS_LANG = 'dlt_lang', LS_THEME = 'dlt_theme';
+  var DICT = window.DLT_EN || {};
+  var WORDS = window.DLT_EN_WORDS || {};
+  var BN_RE = /[\u0980-\u09F2\u09F4-\u09FF]/;
+  var BN_DIGITS = '\u09E6\u09E7\u09E8\u09E9\u09EA\u09EB\u09EC\u09ED\u09EE\u09EF';
+
+  var norm = function (s) { return String(s).replace(/\s+/g, ' ').trim(); };
+  var hasBN = function (s) { return BN_RE.test(String(s)); };
+  var toLatinDigits = function (s) {
+    return String(s).replace(/[\u09E6-\u09EF]/g, function (c) { return String(BN_DIGITS.indexOf(c)); });
+  };
+
+  /* longest-first alternation of the word table */
+  var wordRe = null;
+  (function () {
+    var keys = Object.keys(WORDS).sort(function (a, b) { return b.length - a.length; });
+    if (!keys.length) return;
+    wordRe = new RegExp(keys.map(function (k) {
+      return k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }).join('|'), 'g');
+  })();
+
+  /* bangla counters attached to a number:  ১৭৫টি -> 175 */
+  var COUNTER_RE = /([0-9\u09E6-\u09EF][0-9\u09E6-\u09EF,]*)\s*(?:টি|টা|টির|জন|ঘর)(?![\u0981-\u09CD])/g;
+
+  function translate(raw) {
+    var n = norm(raw);
+    if (!n) return raw;
+    if (Object.prototype.hasOwnProperty.call(DICT, n)) return DICT[n];
+    var out = n;
+    if (wordRe) out = out.replace(wordRe, function (m) { return WORDS[m]; });
+    if (COUNTER_RE) out = out.replace(COUNTER_RE, '$1');
+    out = toLatinDigits(out);
+    /* restore the currency glyph spacing the design uses */
+    return out.replace(/\s+([,.:;!?])/g, '$1').replace(/\s{2,}/g, ' ');
+  }
+
+  /* ---------- state ---------- */
+  var state = {
+    lang: 'bn',
+    theme: 'light',
+    origText: new Map(),   // text node -> original bangla
+    origAttr: new Map()    // "el|attr" -> original bangla
+  };
+
+  function readLS(k, d) { try { return localStorage.getItem(k) || d; } catch (e) { return d; } }
+  function writeLS(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+
+  /* ---------- apply ---------- */
+  var skipTag = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 0 };
+  var ATTRS = ['placeholder', 'title', 'aria-label', 'alt'];
+
+  function shouldSkip(node) {
+    var p = node.parentElement;
+    while (p) {
+      if (skipTag[p.tagName] === 1) return true;
+      if (p.hasAttribute && p.hasAttribute('data-i18n-skip')) return true;
+      p = p.parentElement;
+    }
+    return false;
+  }
+
+  function keepWS(before, after, value) {
+    var lead = before.match(/^\s*/)[0];
+    var trail = before.match(/\s*$/)[0];
+    return lead + value + trail;
+  }
+
+  function applyTextNode(node) {
+    var v = node.nodeValue;
+    if (!v) return;
+    if (state.lang === 'en') {
+      if (!hasBN(v)) return;
+      if (!state.origText.has(node) || hasBN(state.origText.get(node)) === false) state.origText.set(node, v);
+      else if (hasBN(v)) state.origText.set(node, v);
+      var t = translate(v);
+      if (t !== v) node.nodeValue = keepWS(v, null, t);
+    } else if (state.origText.has(node)) {
+      var o = state.origText.get(node);
+      if (o !== v) node.nodeValue = o;
+    }
+  }
+
+  function applyAttrs(el) {
+    for (var i = 0; i < ATTRS.length; i++) {
+      var a = ATTRS[i], v = el.getAttribute && el.getAttribute(a);
+      if (!v) continue;
+      var k = a;
+      var store = el.__dltAttr || (el.__dltAttr = {});
+      if (state.lang === 'en') {
+        if (!hasBN(v)) continue;
+        store[k] = v;
+        var t = translate(v);
+        if (t !== v) el.setAttribute(a, t);
+      } else if (store[k]) {
+        el.setAttribute(a, store[k]);
+      }
+    }
+  }
+
+  function walk(root) {
+    if (!root) return;
+    var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        return shouldSkip(n) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var n, batch = [];
+    while ((n = tw.nextNode())) batch.push(n);
+    for (var i = 0; i < batch.length; i++) applyTextNode(batch[i]);
+    if (root.querySelectorAll) {
+      var els = root.querySelectorAll('[placeholder],[title],[aria-label],[alt]');
+      for (var j = 0; j < els.length; j++) applyAttrs(els[j]);
+    }
+  }
+
+  var busy = false, queued = false;
+  function apply() {
+    if (busy) { queued = true; return; }
+    busy = true;
+    walk(document.body);
+    if (document.title) {
+      if (state.lang === 'en' && hasBN(document.title)) {
+        if (!state.origTitle) state.origTitle = document.title;
+        document.title = translate(document.title);
+      } else if (state.lang !== 'en' && state.origTitle) {
+        document.title = state.origTitle;
+      }
+    }
+    busy = false;
+    if (queued) { queued = false; setTimeout(apply, 0); }
+  }
+
+  /* re-translate anything the app renders later */
+  function observe() {
+    if (!window.MutationObserver || !document.body) return;
+    var mo = new MutationObserver(function (muts) {
+      if (state.lang !== 'en') return;
+      for (var i = 0; i < muts.length; i++) {
+        var m = muts[i];
+        if (m.type === 'characterData') { applyTextNode(m.target); continue; }
+        for (var j = 0; j < m.addedNodes.length; j++) {
+          var nd = m.addedNodes[j];
+          if (nd.nodeType === 3) applyTextNode(nd);
+          else if (nd.nodeType === 1) walk(nd);
+        }
+      }
+    });
+    mo.observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+
+  /* ---------- public API ---------- */
+  function paintToggles() {
+    var btns = document.querySelectorAll('[data-lang]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-lang') === state.lang);
+    }
+    var tb = document.querySelectorAll('[data-theme-toggle]');
+    for (var k = 0; k < tb.length; k++) tb[k].setAttribute('aria-pressed', state.theme === 'dark' ? 'true' : 'false');
+    document.documentElement.setAttribute('lang', state.lang);
+  }
+
+  var langHooks = [];
+  function fireLangHooks() {
+    for (var i = 0; i < langHooks.length; i++) { try { langHooks[i](state.lang); } catch (e) {} }
+  }
+
+  function setLang(l) {
+    state.lang = (l === 'en') ? 'en' : 'bn';
+    writeLS(LS_LANG, state.lang);
+    document.documentElement.setAttribute('data-dlt-lang', state.lang);
+    apply();
+    fireLangHooks();
+    apply();
+    paintToggles();
+  }
+
+  function setTheme(t) {
+    state.theme = (t === 'dark') ? 'dark' : 'light';
+    writeLS(LS_THEME, state.theme);
+    document.documentElement.setAttribute('data-theme', state.theme);
+    paintToggles();
+  }
+
+  var DLT = {
+    get lang() { return state.lang; },
+    get theme() { return state.theme; },
+    setLang: setLang,
+    setTheme: setTheme,
+    toggleTheme: function () { setTheme(state.theme === 'dark' ? 'light' : 'dark'); },
+    apply: apply,
+    onLangChange: function (fn) { if (typeof fn === 'function') langHooks.push(fn); },
+    t: function (bn, en) { return state.lang === 'en' ? en : bn; },
+    num: function (n) { return state.lang === 'en' ? String(n) : String(n); }
+  };
+  window.L = function (bn, en) { return state.lang === 'en' ? en : bn; };
+  window.DLT = DLT;
+
+  /* ---------- boot ---------- */
+  function boot() {
+    state.lang = readLS(LS_LANG, 'bn') === 'en' ? 'en' : 'bn';
+    state.theme = readLS(LS_THEME, 'light') === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-dlt-lang', state.lang);
+    document.documentElement.setAttribute('data-theme', state.theme);
+    if (state.lang === 'en') apply();
+    paintToggles();
+    observe();
+    document.addEventListener('click', function (e) {
+      var l = e.target.closest && e.target.closest('[data-lang]');
+      if (l) { setLang(l.getAttribute('data-lang')); return; }
+      var t = e.target.closest && e.target.closest('[data-theme-toggle]');
+      if (t) { DLT.toggleTheme(); }
+    });
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+
+</script>
+<script>
+/* ============================================================
+   Delta ISP — billing / client / support console
+   Demo data: the 175 real lines pulled from the old panel
+   (names + phones masked, amounts and dates exact).
+   ============================================================ */
+const CLIENTS = [{"cid":47221,"user":"Afridi@103","name":"Afridi H.","phone":"01608***32","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Mithapukur"},{"cid":47229,"user":"Delowar2","name":"Del***","phone":"01713***78","status":"Active","pkg":525,"due":0.0,"bill":6,"exp":"2027-01-06","days":16,"area":"মিঠাপুকুর"},{"cid":47230,"user":"Robbani","name":"Golam R.","phone":"01740***00","status":"Expired","pkg":840,"due":0.0,"bill":29,"exp":"2026-09-29","days":-83,"area":"Mithapukur"},{"cid":47231,"user":"Jamal@SM","name":"Jamal H.","phone":"01713***11","status":"Expired","pkg":525,"due":0.0,"bill":2,"exp":"2026-12-02","days":-19,"area":"Mithapukur"},{"cid":47232,"user":"Jamal@Home","name":"Jamal H.","phone":"01713***00","status":"Expired","pkg":525,"due":0.0,"bill":8,"exp":"2026-11-08","days":-43,"area":"Mithapukur"},{"cid":47233,"user":"Mamun@2","name":"Mamun M.","phone":"01719***30","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Mithapukur"},{"cid":47239,"user":"Simanto","name":"Simanto K.","phone":"01773***31","status":"Expired","pkg":630,"due":0.0,"bill":24,"exp":"2026-11-24","days":-27,"area":"Mithapukur"},{"cid":47241,"user":"Tanin","name":"Tanin K.","phone":"01737***97","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Mithapukur"},{"cid":47244,"user":"Siratul@Home","name":"Siratul I.","phone":"01704***28","status":"Expired","pkg":525,"due":0.0,"bill":18,"exp":"2026-12-18","days":-3,"area":"Mithapukur"},{"cid":47248,"user":"Helal@SM","name":"Helal H.","phone":"01998***72","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Mithapukur"},{"cid":47249,"user":"Jakariya@SM","name":"Jakariya H.","phone":"01738***77","status":"Expired","pkg":525,"due":0.0,"bill":19,"exp":"2026-10-19","days":-63,"area":"Mithapukur"},{"cid":47254,"user":"Nahid@103","name":"Aronno N.","phone":"01580***90","status":"Expired","pkg":525,"due":0.0,"bill":23,"exp":"2026-11-23","days":-28,"area":"Mithapukur"},{"cid":47262,"user":"Sazzad@104","name":"Samiul A.","phone":"01711***79","status":"Active","pkg":525,"due":0.0,"bill":17,"exp":"2027-01-17","days":27,"area":"Mithapukur"},{"cid":47265,"user":"Roknuzzman@104","name":"Rok***","phone":"01517***92","status":"Active","pkg":525,"due":0.0,"bill":20,"exp":"2026-12-20","days":-1,"area":"Mithapukur"},{"cid":47270,"user":"Rojani@104","name":"Mrs. R.","phone":"01747***76","status":"Expired","pkg":525,"due":0.0,"bill":21,"exp":"2026-11-21","days":-30,"area":"Mithapukur"},{"cid":47274,"user":"Rashed@103","name":"Rashed M.","phone":"01750***71","status":"Expired","pkg":525,"due":0.0,"bill":28,"exp":"2026-11-28","days":-23,"area":"Mithapukur"},{"cid":47277,"user":"Habibur@SM","name":"Habibur R.","phone":"01517***04","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Mithapukur"},{"cid":47288,"user":"Arjun@SM","name":"Arjun K.","phone":"01737***56","status":"Active","pkg":525,"due":0.0,"bill":27,"exp":"2026-12-27","days":6,"area":"Mithapukur"},{"cid":47291,"user":"Akash@SM","name":"Akash K.","phone":"01740***97","status":"Active","pkg":525,"due":0.0,"bill":8,"exp":"2027-01-08","days":18,"area":"Mithapukur"},{"cid":47303,"user":"Mehedi@SM","name":"Mehedi H.","phone":"01740***63","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Mithapukur"},{"cid":47304,"user":"Al-Amin@SM","name":"Al-***","phone":"01738***75","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Mithapukur"},{"cid":47311,"user":"Raju@SM","name":"Raju M.","phone":"01987***59","status":"Expired","pkg":525,"due":0.0,"bill":20,"exp":"2026-10-20","days":-62,"area":"Mithapukur"},{"cid":47315,"user":"Kamrull@SM","name":"Kamrll B.","phone":"01723***59","status":"Active","pkg":525,"due":0.0,"bill":27,"exp":"2026-12-27","days":6,"area":"Mithapukur"},{"cid":47326,"user":"Fahim@SM","name":"Mostofa C.","phone":"01717***99","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Mithapukur"},{"cid":47335,"user":"Anas@SM","name":"Anas K.","phone":"01580***49","status":"Active","pkg":525,"due":0.0,"bill":2,"exp":"2027-01-02","days":12,"area":"Mithapukur"},{"cid":47338,"user":"Babu@SM","name":"Rashedul I.","phone":"01788***27","status":"Expired","pkg":525,"due":0.0,"bill":24,"exp":"2026-11-24","days":-27,"area":"Mithapukur"},{"cid":47446,"user":"Belal@SM","name":"Md.***","phone":"01719***30","status":"Expired","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"মিঠাপুকুর"},{"cid":47454,"user":"Rakub@SM","name":"Krishi B.","phone":"01717***50","status":"Active","pkg":735,"due":0.0,"bill":17,"exp":"2027-01-17","days":27,"area":"Mithapukur"},{"cid":54877,"user":"Ranu@SM","name":"Ranu M.","phone":"01568***00","status":"Expired","pkg":525,"due":0.0,"bill":23,"exp":"2026-11-23","days":-28,"area":"Mithapukur"},{"cid":58553,"user":"Prova@SM","name":"Mis P.","phone":"01735***47","status":"Expired","pkg":525,"due":0.0,"bill":23,"exp":"2026-11-23","days":-28,"area":"Mithapukur"},{"cid":70820,"user":"Polok@SM","name":"Polok R.","phone":"01645***73","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Mithapukur"},{"cid":73275,"user":"Mohon@SM","name":"Mohon T.","phone":"01737***97","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Mithapukur"},{"cid":73758,"user":"Shakil@SM","name":"Shakil H.","phone":"01737***97","status":"Active","pkg":525,"due":0.0,"bill":2,"exp":"2027-01-02","days":12,"area":"Mithapukur"},{"cid":105088,"user":"Anwar_Ovi@SM","name":"Anowar H.","phone":"01737***97","status":"Expired","pkg":525,"due":0.0,"bill":16,"exp":"2026-11-16","days":-35,"area":"Mithapukur"},{"cid":118711,"user":"Sajedul@105","name":"Sajedul I.","phone":"01996***25","status":"Active","pkg":525,"due":0.0,"bill":14,"exp":"2027-01-14","days":24,"area":"Pirgonj"},{"cid":118712,"user":"Masud@105","name":"Masud M.","phone":"+8801***70","status":"Active","pkg":525,"due":0.0,"bill":27,"exp":"2026-12-27","days":6,"area":"Pirgonj"},{"cid":118714,"user":"Saipur@105","name":"Saipur M.","phone":"01796***64","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"মিঠাপুকুর"},{"cid":118715,"user":"Shamin@105","name":"Shamin M.","phone":"01730***14","status":"Active","pkg":525,"due":0.0,"bill":23,"exp":"2026-12-23","days":2,"area":"Pirgonj"},{"cid":118721,"user":"Shimul@1055","name":"Shimul M.","phone":"01953***38","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":118728,"user":"Badol@105","name":"Badol M.","phone":"01943***59","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Pirgonj"},{"cid":118730,"user":"Mithun@105","name":"Mithun K.","phone":"01719***36","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Pirgonj"},{"cid":118731,"user":"Oasim@105","name":"Oasim M.","phone":"01568***96","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"মিঠাপুকুর"},{"cid":118732,"user":"Mahedi@105","name":"Mahedi M.","phone":"01581***67","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Pirgonj"},{"cid":118733,"user":"Ruhul@105","name":"Ruhul A.","phone":"01904***52","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Pirgonj"},{"cid":118734,"user":"Moshem@105","name":"Moshem M.","phone":"01726***48","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Pirgonj"},{"cid":118735,"user":"Ariful@105","name":"Rasal j.","phone":"01788***07","status":"Active","pkg":525,"due":0.0,"bill":23,"exp":"2026-12-23","days":2,"area":"Pirgonj"},{"cid":118736,"user":"Aynul@105","name":"Aynul M.","phone":"01717***21","status":"Active","pkg":525,"due":0.0,"bill":2,"exp":"2027-01-02","days":12,"area":"Pirgonj"},{"cid":118739,"user":"Shofikul@105","name":"Shofikul M.","phone":"01755***69","status":"Active","pkg":525,"due":0.0,"bill":30,"exp":"2026-12-30","days":9,"area":"Pirgonj"},{"cid":118748,"user":"Rimon@105","name":"Rimon M.","phone":"01762***82","status":"Active","pkg":525,"due":0.0,"bill":26,"exp":"2026-12-26","days":5,"area":"Pirgonj"},{"cid":118752,"user":"Ramim@105","name":"Ramim M.","phone":"01331***96","status":"Active","pkg":525,"due":0.0,"bill":17,"exp":"2027-01-17","days":27,"area":"Pirgonj"},{"cid":118755,"user":"Babu@105","name":"Babu H.","phone":"01751***92","status":"Active","pkg":525,"due":0.0,"bill":30,"exp":"2026-12-30","days":9,"area":"Pirgonj"},{"cid":118756,"user":"Limon@105","name":"Limon M.","phone":"01719***35","status":"Active","pkg":630,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Pirgonj"},{"cid":120762,"user":"Soyal@105","name":"Soyal m.","phone":"01913***02","status":"Active","pkg":525,"due":0.0,"bill":26,"exp":"2026-12-26","days":5,"area":"Pirgonj"},{"cid":124594,"user":"Sihab@SM","name":"Sihab (.","phone":"01719***30","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Mithapukur"},{"cid":124596,"user":"Enamul@SM","name":"Enamul (.","phone":"01342***09","status":"Expired","pkg":525,"due":0.0,"bill":16,"exp":"2026-10-16","days":-66,"area":"Mithapukur"},{"cid":125091,"user":"Roton@SM","name":"Habib K.","phone":"01817***35","status":"Active","pkg":525,"due":0.0,"bill":8,"exp":"2027-01-08","days":18,"area":"Mithapukur"},{"cid":128108,"user":"Mehadi@1055","name":"Md.Mehadi H.","phone":"01705***51","status":"Expired","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":130562,"user":"Polash@105","name":"Polash T.","phone":"01796***49","status":"Active","pkg":525,"due":0.0,"bill":12,"exp":"2027-01-12","days":22,"area":"Pirgonj"},{"cid":140381,"user":"Rafiul","name":"Raf***","phone":"01864***43","status":"Active","pkg":525,"due":0.0,"bill":4,"exp":"2027-01-04","days":14,"area":"Pirgonj"},{"cid":143505,"user":"Anamul@105","name":"Ana***","phone":"01863***70","status":"Active","pkg":525,"due":0.0,"bill":26,"exp":"2026-12-26","days":5,"area":"Pirgonj"},{"cid":149445,"user":"Suzon@SM","name":"Suzon M.","phone":"01737***56","status":"Expired","pkg":525,"due":0.0,"bill":16,"exp":"2026-11-16","days":-35,"area":"Mithapukur"},{"cid":155434,"user":"Jalal@105","name":"Jalal (.","phone":"01910***36","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":158983,"user":"Shakil999@SM","name":"Shakil (.","phone":"01730***26","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Mithapukur"},{"cid":159209,"user":"Rajoyan@105","name":"Raj***","phone":"01794***41","status":"Active","pkg":525,"due":0.0,"bill":30,"exp":"2026-12-30","days":9,"area":"Pirgonj"},{"cid":160803,"user":"Shamim@SM","name":"Shamim S.","phone":"01830***15","status":"Expired","pkg":525,"due":0.0,"bill":9,"exp":"2026-12-09","days":-12,"area":"Mithapukur"},{"cid":168389,"user":"Ruhul2@105","name":"Ruhul A.","phone":"01910***48","status":"Active","pkg":525,"due":0.0,"bill":2,"exp":"2027-01-02","days":12,"area":"Mithapukur"},{"cid":191234,"user":"Azom@SM","name":"Azom (.","phone":"01613***42","status":"Active","pkg":525,"due":0.0,"bill":13,"exp":"2027-01-13","days":23,"area":"Mithapukur"},{"cid":195454,"user":"Shopon@105","name":"Sho***","phone":"01827***56","status":"Active","pkg":525,"due":0.0,"bill":5,"exp":"2027-01-05","days":15,"area":"Pirgonj"},{"cid":199173,"user":"Mominur@105","name":"Mom***","phone":"01763***16","status":"Active","pkg":525,"due":0.0,"bill":30,"exp":"2026-12-30","days":9,"area":"Pirgonj"},{"cid":206140,"user":"Parvas@1055","name":"Par***","phone":"01773***45","status":"Active","pkg":525,"due":0.0,"bill":4,"exp":"2027-01-04","days":14,"area":"Pirgonj"},{"cid":211631,"user":"Rana2@SM","name":"Rana K.","phone":"01737***56","status":"Active","pkg":525,"due":0.0,"bill":20,"exp":"2026-12-20","days":-1,"area":"Mithapukur"},{"cid":212811,"user":"Shahin3@SM","name":"Shahin M.","phone":"01747***16","status":"Expired","pkg":525,"due":0.0,"bill":6,"exp":"2026-10-06","days":-76,"area":"Mithapukur"},{"cid":213625,"user":"Joynob@105","name":"Joy***","phone":"01774***03","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Pirgonj"},{"cid":214992,"user":"Mizanur_ovi@SM","name":"Al-Amin 3.","phone":"01919***47","status":"Expired","pkg":630,"due":0.0,"bill":2,"exp":"2026-12-02","days":-19,"area":"Mithapukur"},{"cid":232230,"user":"Forhad@105","name":"For***","phone":"01964***49","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Pirgonj"},{"cid":235726,"user":"Rubel@105","name":"Rub***","phone":"01789***55","status":"Active","pkg":525,"due":0.0,"bill":20,"exp":"2026-12-20","days":-1,"area":"Pirgonj"},{"cid":238600,"user":"Razina@SM","name":"Rezina B.","phone":"01577***93","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Mithapukur"},{"cid":238726,"user":"Azizul@105","name":"Azi***","phone":"01609***82","status":"Active","pkg":525,"due":0.0,"bill":12,"exp":"2027-01-12","days":22,"area":"Pirgonj"},{"cid":238981,"user":"Sr.Maria@SM","name":"Sr. M.","phone":"01711***22","status":"Expired","pkg":525,"due":0.0,"bill":1,"exp":"2026-10-01","days":-81,"area":"Mithapukur"},{"cid":239178,"user":"Nayon_taz@SM","name":"Noyon (.","phone":"01571***27","status":"Active","pkg":525,"due":0.0,"bill":16,"exp":"2027-01-16","days":26,"area":"Mithapukur"},{"cid":242072,"user":"Sharif@105","name":"Sha***","phone":"01745***72","status":"Active","pkg":525,"due":0.0,"bill":17,"exp":"2027-01-17","days":27,"area":"Pirgonj"},{"cid":242859,"user":"Aminur@105","name":"Aminur j.","phone":"01723***16","status":"Active","pkg":525,"due":0.0,"bill":21,"exp":"2026-12-21","days":0,"area":"Pirgonj"},{"cid":254159,"user":"Shihad@105","name":"Shihad K.","phone":"01628***47","status":"Active","pkg":525,"due":0.0,"bill":10,"exp":"2027-01-10","days":20,"area":"Pirgonj"},{"cid":254640,"user":"Tarajul@105","name":"Tarajul r.","phone":"01783***39","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Pirgonj"},{"cid":257244,"user":"Sayed@105","name":"Sayed a.","phone":"01856***61","status":"Active","pkg":525,"due":0.0,"bill":17,"exp":"2027-01-17","days":27,"area":"Pirgonj"},{"cid":257251,"user":"Nurul@105","name":"Nurul a.","phone":"01645***82","status":"Active","pkg":525,"due":0.0,"bill":13,"exp":"2027-01-13","days":23,"area":"Pirgonj"},{"cid":257283,"user":"Mahfuzar@105","name":"Mahfuzar d.","phone":"01723***58","status":"Disabled","pkg":630,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":259475,"user":"Shariful@105","name":"Shariful I.","phone":"01401***65","status":"Active","pkg":525,"due":0.0,"bill":16,"exp":"2027-01-16","days":26,"area":"Pirgonj"},{"cid":261136,"user":"Hiru@105","name":"Hiru M.","phone":"01756***47","status":"Expired","pkg":525,"due":0.0,"bill":30,"exp":"2026-11-30","days":-21,"area":"Pirgonj"},{"cid":261174,"user":"Bipul@105","name":"Bipul m.","phone":"01947***65","status":"Active","pkg":525,"due":0.0,"bill":25,"exp":"2026-12-25","days":4,"area":"Pirgonj"},{"cid":262135,"user":"Motaleb@105","name":"Motaleb M.","phone":"01819***78","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":265859,"user":"Nahid@105","name":"Nahid m.","phone":"01303***85","status":"Active","pkg":525,"due":0.0,"bill":14,"exp":"2027-01-14","days":24,"area":"Pirgonj"},{"cid":275910,"user":"Jaherul@105","name":"Jaherul b.","phone":"01764***17","status":"Active","pkg":525,"due":0.0,"bill":5,"exp":"2027-01-05","days":15,"area":"Pirgonj"},{"cid":280807,"user":"Jakob2@SM","name":"Jakob M.","phone":"01737***97","status":"Expired","pkg":525,"due":0.0,"bill":12,"exp":"2026-12-12","days":-9,"area":"Mithapukur"},{"cid":281363,"user":"Rafiq","name":"Rafiq M.","phone":"01788***36","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":284032,"user":"Md.Masud@105","name":"Masud n.","phone":"01740***10","status":"Expired","pkg":525,"due":0.0,"bill":10,"exp":"2026-12-10","days":-11,"area":"Pirgonj"},{"cid":284035,"user":"Alex@SM","name":"Prodip R.","phone":"01713***15","status":"Active","pkg":1050,"due":0.0,"bill":18,"exp":"2027-01-18","days":28,"area":"Mithapukur"},{"cid":285721,"user":"Diponkar@105","name":"Diponkar S.","phone":"01936***75","status":"Active","pkg":525,"due":0.0,"bill":2,"exp":"2027-01-02","days":12,"area":"Mithapukur"},{"cid":285793,"user":"Rubel@1055","name":"Rubel j.","phone":"01744***71","status":"Active","pkg":525,"due":0.0,"bill":8,"exp":"2027-01-08","days":18,"area":"Pirgonj"},{"cid":286721,"user":"Mukul@105","name":"Mukul m.","phone":"01338***71","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Pirgonj"},{"cid":286777,"user":"Sreefol@105","name":"Sreefol s.","phone":"01839***81","status":"Expired","pkg":525,"due":0.0,"bill":18,"exp":"2026-12-18","days":-3,"area":"Pirgonj"},{"cid":288252,"user":"Shomrajul@105","name":"Shomrajul v.","phone":"01707***31","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Pirgonj"},{"cid":288817,"user":"Sakil@105","name":"Shakil p.","phone":"01728***00","status":"Active","pkg":525,"due":0.0,"bill":27,"exp":"2026-12-27","days":6,"area":"Pirgonj"},{"cid":292093,"user":"Rajaul@105","name":"Rajaul H.","phone":"01760***95","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":292159,"user":"Mafia@105","name":"Mst M.","phone":"01749***33","status":"Active","pkg":525,"due":0.0,"bill":21,"exp":"2026-12-21","days":0,"area":"Pirgonj"},{"cid":292165,"user":"Mahamud@105","name":"Apel M.","phone":"01321***83","status":"Expired","pkg":525,"due":0.0,"bill":14,"exp":"2026-12-14","days":-7,"area":"Pirgonj"},{"cid":292208,"user":"Rustam@105","name":"Rustam a.","phone":"01341***47","status":"Expired","pkg":525,"due":0.0,"bill":19,"exp":"2026-12-19","days":-2,"area":"Pirgonj"},{"cid":293790,"user":"Nuruzzaman@105","name":"Nuruzzaman M.","phone":"01792***83","status":"Expired","pkg":525,"due":0.0,"bill":15,"exp":"2026-12-15","days":-6,"area":"Pirgonj"},{"cid":300316,"user":"Masuda@105","name":"Masuda b.","phone":"01717***56","status":"Expired","pkg":525,"due":525.0,"bill":23,"exp":"2026-11-23","days":-28,"area":"Pirgonj"},{"cid":300405,"user":"Harun@105","name":"Harun d.","phone":"01704***19","status":"Active","pkg":525,"due":0.0,"bill":2,"exp":"2027-01-02","days":12,"area":"Pirgonj"},{"cid":307709,"user":"Monir@SM","name":"Monir I.","phone":"01773***03","status":"Active","pkg":525,"due":0.0,"bill":19,"exp":"2027-01-19","days":29,"area":"Mithapukur"},{"cid":312717,"user":"Nayeem3@SM","name":"Nayeem H.","phone":"01737***56","status":"Expired","pkg":525,"due":0.0,"bill":25,"exp":"2026-11-25","days":-26,"area":"Mithapukur"},{"cid":316980,"user":"Sujon@105","name":"Sujon m.","phone":"01891***29","status":"Active","pkg":525,"due":0.0,"bill":14,"exp":"2027-01-14","days":24,"area":"Pirgonj"},{"cid":323264,"user":"Shariful2@105","name":"Shariful I.","phone":"01818***41","status":"Active","pkg":525,"due":0.0,"bill":17,"exp":"2027-01-17","days":27,"area":"Pirgonj"},{"cid":323267,"user":"Shafikul3@105","name":"Md.Shafikul I.","phone":"01913***24","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Pirgonj"},{"cid":323597,"user":"Rakibul@105","name":"Md R.","phone":"01717***78","status":"Active","pkg":525,"due":0.0,"bill":2,"exp":"2027-01-02","days":12,"area":"Pirgonj"},{"cid":323874,"user":"Fazlerabbi@105","name":"Md F.","phone":"01522***50","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Pirgonj"},{"cid":323990,"user":"Mojahidul@105","name":"Mojahidul I.","phone":"01713***28","status":"Active","pkg":525,"due":0.0,"bill":25,"exp":"2026-12-25","days":4,"area":"Pirgonj"},{"cid":334013,"user":"Masud2@105","name":"MD.Masud M.","phone":"01764***61","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":334234,"user":"Amirul@105","name":"Md.Amirul I.","phone":"01755***55","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":337405,"user":"Khokon@105","name":"Khokon B.","phone":"01740***36","status":"Active","pkg":525,"due":0.0,"bill":18,"exp":"2027-01-18","days":28,"area":"Pirgonj"},{"cid":353737,"user":"Shahadat@105","name":"Md.Shahadat p.","phone":"01710***43","status":"Active","pkg":525,"due":0.0,"bill":26,"exp":"2026-12-26","days":5,"area":"Pirgonj"},{"cid":354034,"user":"Selim@105","name":"Selim P.","phone":"01781***77","status":"Active","pkg":525,"due":0.0,"bill":25,"exp":"2026-12-25","days":4,"area":"Pirgonj"},{"cid":354900,"user":"Bablu@105","name":"Md.bablu M.","phone":"01314***10","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":405569,"user":"Liton@105","name":"Md. L.","phone":"01714***41","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":405957,"user":"Anarul@105","name":"Md. A.","phone":"01751***28","status":"Active","pkg":525,"due":0.0,"bill":9,"exp":"2027-01-09","days":19,"area":"Pirgonj"},{"cid":421430,"user":"Murad@SM","name":"Murad H.","phone":"01704***39","status":"Expired","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Mithapukur"},{"cid":421679,"user":"Akmal@106","name":"Md A.","phone":"01762***28","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":421681,"user":"Reba@106","name":"Mst R.","phone":"01405***91","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":422257,"user":"Alam@SM","name":"Alam (.","phone":"01350***14","status":"Active","pkg":630,"due":0.0,"bill":15,"exp":"2027-01-15","days":25,"area":"Pirgacha"},{"cid":424522,"user":"Omor@SM","name":"Omor I.","phone":"01717***07","status":"Active","pkg":525,"due":0.0,"bill":18,"exp":"2027-01-18","days":28,"area":"Mithapukur"},{"cid":424598,"user":"Shohan@SM","name":"Shohan H.","phone":"01750***26","status":"Active","pkg":630,"due":0.0,"bill":27,"exp":"2026-12-27","days":6,"area":"Mithapukur"},{"cid":434528,"user":"Rakib2@105","name":"Rakib (.","phone":"01752***89","status":"Active","pkg":525,"due":0.0,"bill":4,"exp":"2027-01-04","days":14,"area":"Pirgonj"},{"cid":438372,"user":"Akirul@105","name":"Akirul I.","phone":"01810***92","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Pirgonj"},{"cid":467193,"user":"Ruhul3@107","name":"Ruhul (.","phone":"01723***54","status":"Active","pkg":525,"due":0.0,"bill":6,"exp":"2027-01-06","days":16,"area":"Pirgonj"},{"cid":470511,"user":"Noralom@105","name":"Noralom m.","phone":"01742***25","status":"Active","pkg":525,"due":0.0,"bill":9,"exp":"2027-01-09","days":19,"area":"Pirgonj"},{"cid":476968,"user":"Mostofa@105","name":"Mostofa m.","phone":"01959***09","status":"Active","pkg":525,"due":0.0,"bill":5,"exp":"2027-01-05","days":15,"area":"Pirgonj"},{"cid":476974,"user":"Asaduzzaman@105","name":"Asaduzzaman d.","phone":"01744***31","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":481155,"user":"Harun-rashid@105","name":"Har***","phone":"01890***47","status":"Active","pkg":525,"due":0.0,"bill":15,"exp":"2027-01-15","days":25,"area":"Pirgonj"},{"cid":490000,"user":"KhandokerApple@106","name":"Khandoker A.","phone":"01721***19","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":492239,"user":"Atikur@106","name":"Md.Atikur R.","phone":"01738***26","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":492336,"user":"Moazammel@105","name":"Md.Mozammel H.","phone":"01762***00","status":"Active","pkg":525,"due":0.0,"bill":18,"exp":"2027-01-18","days":28,"area":"Pirgonj"},{"cid":503355,"user":"Akmol@105","name":"Md.Akmol H.","phone":"01751***76","status":"Active","pkg":525,"due":0.0,"bill":28,"exp":"2026-12-28","days":7,"area":"Pirgonj"},{"cid":510420,"user":"Sreenapal@105","name":"Sree N.","phone":"01618***95","status":"Active","pkg":525,"due":0.0,"bill":12,"exp":"2027-01-12","days":22,"area":"Pirgonj"},{"cid":510898,"user":"Fokrul@SM","name":"Fokrul A.","phone":"01322***79","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Mithapukur"},{"cid":513824,"user":"Tazul@107","name":"Md. T.","phone":"01329***45","status":"Active","pkg":525,"due":0.0,"bill":7,"exp":"2027-01-07","days":17,"area":"Pirgonj"},{"cid":541739,"user":"Rezaul@106","name":"MD.REZAUL K.","phone":"01723***84","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":543753,"user":"Kamrul@106","name":"Md.Kamrul m.","phone":"01909***33","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":556254,"user":"Farida@106","name":"Mst. F.","phone":"01773***60","status":"Active","pkg":630,"due":0.0,"bill":7,"exp":"2027-01-07","days":17,"area":"Pirgonj"},{"cid":556865,"user":"Rapel@105","name":"Md.Rapel M.","phone":"01799***03","status":"Active","pkg":525,"due":0.0,"bill":12,"exp":"2027-01-12","days":22,"area":"Pirgonj"},{"cid":556901,"user":"Ponkoz@106","name":"PONKOZ C.","phone":"01717***20","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":564680,"user":"Ismail@106","name":"MD. I.","phone":"01909***05","status":"Disabled","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Pirgonj"},{"cid":564891,"user":"Arif@105","name":"MD.Arif S.","phone":"01755***47","status":"Active","pkg":525,"due":0.0,"bill":10,"exp":"2027-01-10","days":20,"area":"Pirgonj"},{"cid":565246,"user":"Naim@105","name":"Md.Naim I.","phone":"01780***30","status":"Active","pkg":525,"due":0.0,"bill":10,"exp":"2027-01-10","days":20,"area":"Pirgonj"},{"cid":571083,"user":"Saddam@105","name":"Md. S.","phone":"01314***10","status":"Expired","pkg":525,"due":0.0,"bill":18,"exp":"2026-12-18","days":-3,"area":"Pirgonj"},{"cid":577971,"user":"Mamun@105","name":"Md. M.","phone":"+8801***00","status":"Active","pkg":525,"due":0.0,"bill":17,"exp":"2027-01-17","days":27,"area":"Pirgonj"},{"cid":581929,"user":"Jahid@SM","name":"Jahid (.","phone":"01737***97","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Mithapukur"},{"cid":587013,"user":"Badsha2@105","name":"MD. B.","phone":"01774***61","status":"Expired","pkg":525,"due":525.0,"bill":20,"exp":"2026-11-20","days":-31,"area":"Pirgonj"},{"cid":609060,"user":"Arshed@SM","name":"Arshed (.","phone":"01737***97","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Mithapukur"},{"cid":611577,"user":"Hasan@SM","name":"Hasan (.","phone":"01773***07","status":"Active","pkg":525,"due":0.0,"bill":24,"exp":"2026-12-24","days":3,"area":"Mithapukur"},{"cid":615172,"user":"Porimol@105","name":"Sree P.","phone":"01607***42","status":"Expired","pkg":525,"due":0.0,"bill":15,"exp":"2026-12-15","days":-6,"area":"Pirgonj"},{"cid":629063,"user":"Masud@SM","name":"Mashud V.","phone":"01737***91","status":"Active","pkg":525,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Mithapukur"},{"cid":630798,"user":"Aual@105","name":"Md. A.","phone":"01740***75","status":"Active","pkg":525,"due":0.0,"bill":8,"exp":"2027-01-08","days":18,"area":"Pirgonj"},{"cid":650691,"user":"Al-Amin2@SM","name":"Al-Amin C.","phone":"01738***79","status":"Deactive","pkg":525,"due":0.0,"bill":15,"exp":"2026-10-15","days":-67,"area":"Mithapukur"},{"cid":672303,"user":"Samshul@SSM","name":"Sam***","phone":"01721***44","status":"Active","pkg":525,"due":0.0,"bill":31,"exp":"2026-12-31","days":10,"area":"Mithapukur"},{"cid":715772,"user":"Tarajul3@107","name":"Tarajul (.","phone":"01723***91","status":"Active","pkg":525,"due":0.0,"bill":29,"exp":"2026-12-29","days":8,"area":"Pirgonj"},{"cid":716079,"user":"Abir@SM","name":"Abir (.","phone":"01870***82","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Mithapukur"},{"cid":723906,"user":"Golamazom@105","name":"Golam a.","phone":"01830***91","status":"Active","pkg":630,"due":0.0,"bill":1,"exp":"2027-01-01","days":11,"area":"Pirgonj"},{"cid":729495,"user":"Roman@105","name":"Rom***","phone":"01774***96","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Pirgonj"},{"cid":733338,"user":"Mahabul@105","name":"Md. M.","phone":"01344***74","status":"Active","pkg":525,"due":0.0,"bill":10,"exp":"2027-01-10","days":20,"area":"Pirgonj"},{"cid":734039,"user":"Parvas2@105","name":"Parvas m.","phone":"01986***43","status":"Active","pkg":525,"due":0.0,"bill":12,"exp":"2027-01-12","days":22,"area":"Pirgonj"},{"cid":755827,"user":"Rashed2@SM","name":"Rashed C.","phone":"01724***07","status":"Active","pkg":525,"due":0.0,"bill":3,"exp":"2027-01-03","days":13,"area":"Mithapukur"},{"cid":763290,"user":"Mokarab@105","name":"Md. M.","phone":"01766***34","status":"Active","pkg":525,"due":0.0,"bill":14,"exp":"2027-01-14","days":24,"area":"Pirgonj"},{"cid":764231,"user":"Nasima@105","name":"Mst.Nasima B.","phone":"01401***28","status":"Active","pkg":525,"due":0.0,"bill":11,"exp":"2027-01-11","days":21,"area":"Pirgonj"},{"cid":765902,"user":"Pollob@SM","name":"Pollob M.","phone":"01786***02","status":"Expired","pkg":525,"due":0.0,"bill":17,"exp":"2026-12-17","days":-4,"area":"Mithapukur"}];
+
+const BN = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+const toBn = s => String(s).replace(/[0-9]/g, d => BN[+d]);
+const money = n => '৳' + toBn(Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','));
+const num = n => toBn(String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','));
+const MONTHS = ['জানু','ফেব','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্ট','অক্টো','নভে','ডিসে'];
+const fmtDate = iso => {
+  if (!iso) return '—';
+  const d = new Date(iso + 'T00:00:00');
+  return toBn(d.getDate()) + ' ' + MONTHS[d.getMonth()] + ' ' + toBn(d.getFullYear());
+};
+
+const TICKETS = [
+  {id:'TK-1041', cid:47229, user:'Delowar2', subject:'ইন্টারনেট খুব ধীর, রাতে বেশি', cat:'স্পিড', pri:'উচ্চ', st:'চলমান', t:'আজ ১০:১২', by:'ফিল্ড টিম'},
+  {id:'TK-1040', cid:47233, user:'Mamun@2',  subject:'ONU-তে লাল বাতি জ্বলছে', cat:'লাইন ডাউন', pri:'জরুরি', st:'খোলা', t:'আজ ০৯:৪০', by:'—'},
+  {id:'TK-1039', cid:47241, user:'Tanin',    subject:'বিল পরিশোধ করেছি, লাইন চালু হয়নি', cat:'বিলিং', pri:'উচ্চ', st:'চলমান', t:'আজ ০৯:০৫', by:'অ্যাকাউন্টস'},
+  {id:'TK-1038', cid:47221, user:'Afridi@103', subject:'প্যাকেজ আপগ্রেড করতে চাই (৫২৫ → ৮৪০)', cat:'প্যাকেজ', pri:'সাধারণ', st:'খোলা', t:'গতকাল ২০:৩০', by:'—'},
+  {id:'TK-1037', cid:47230, user:'Robbani',  subject:'রাউটার রিস্টার্ট করলেও কানেক্ট হয় না', cat:'লাইন ডাউন', pri:'জরুরি', st:'সমাধান', t:'গতকাল ১৭:২০', by:'ফিল্ড টিম'},
+  {id:'TK-1036', cid:47120, user:'Sumon@99', subject:'রিয়েল IP চাই', cat:'সেবা', pri:'সাধারণ', st:'সমাধান', t:'২০ ডিসে ১১:০৫', by:'নেটওয়ার্ক'},
+  {id:'TK-1035', cid:47205, user:'Jahid',    subject:'ফাইবার কেবল ঝুলে আছে, মাটিতে লাগছে', cat:'ফিজিক্যাল', pri:'উচ্চ', st:'চলমান', t:'২০ ডিসে ০৯:১৫', by:'ফিল্ড টিম'},
+  {id:'TK-1034', cid:47188, user:'Ripon@7',  subject:'স্পিড টেস্টে অর্ধেক আসছে', cat:'স্পিড', pri:'সাধারণ', st:'সমাধান', t:'১৯ ডিসে ১৬:৪০', by:'নেটওয়ার্ক'}
+];
+
+
+/* English text for the seeded demo tickets (translated at render time) */
+const TK_EN = {
+  'ইন্টারনেট খুব ধীর, রাতে বেশি': 'Internet very slow, worse at night',
+  'ONU-তে লাল বাতি জ্বলছে': 'Red light on the ONU',
+  'বিল পরিশোধ করেছি, লাইন চালু হয়নি': 'I paid the bill, the line is not active',
+  'প্যাকেজ আপগ্রেড করতে চাই (৫২৫ → ৮৪০)': 'I want to upgrade my package (525 → 840)',
+  'রাউটার রিস্টার্ট করলেও কানেক্ট হয় না': 'Restarted the router but it does not connect',
+  'রিয়েল IP চাই': 'I want a real IP',
+  'ফাইবার কেবল ঝুলে আছে, মাটিতে লাগছে': 'Fiber cable is hanging, touching the ground',
+  'স্পিড টেস্টে অর্ধেক আসছে': 'Speed test shows half'
+};
+
+/* ---------- derived stats ---------- */
+const stats = () => {
+  const total = CLIENTS.length;
+  const active = CLIENTS.filter(c => c.status === 'Active').length;
+  const expired = CLIENTS.filter(c => c.status === 'Expired').length;
+  const disabled = CLIENTS.filter(c => c.status === 'Disabled' || c.status === 'Deactive').length;
+  const mrr = CLIENTS.filter(c => c.status === 'Active').reduce((s,c) => s + c.pkg, 0);
+  const due = CLIENTS.reduce((s,c) => s + c.due, 0);
+  const soon = CLIENTS.filter(c => c.status === 'Active' && c.days !== null && c.days >= 0 && c.days <= 7).length;
+  return {total, active, expired, disabled, mrr, due, soon};
+};
+
+const state = {
+  view: 'dash',
+  q: '', status: 'all', pkg: 'all', page: 1, per: 15, sort: 'cid',
+  paid: {},                      // cid -> payment record
+  tickets: TICKETS.slice(),
+  selected: null
+};
+
+const stMeta = s => ({
+  Active:   {cls:'ok',   label:'সক্রিয়'},
+  Expired:  {cls:'mid',  label:'মেয়াদোত্তীর্ণ'},
+  Disabled: {cls:'bad',  label:'বন্ধ'},
+  Deactive: {cls:'gray', label:'নিষ্ক্রিয়'}
+}[s] || {cls:'gray', label:s});
+
+const initials = n => (n || '?').replace(/[^A-Za-z\u0980-\u09FF ]/g,'').trim().charAt(0).toUpperCase() || 'ক';
+const avClass = c => c.status === 'Active' ? '' : (c.status === 'Expired' ? 'r' : 'g');
+
+/* ============================================================
+   ROUTER
+   ============================================================ */
+const TITLES = {
+  dash:    ['ড্যাশবোর্ড','সারসংক্ষেপ'],
+  clients: ['ক্লায়েন্ট ম্যানেজমেন্ট','সব লাইন'],
+  billing: ['বিলিং ও ইনভয়েস','চলতি সাইকেল'],
+  support: ['সাপোর্ট টিকেট','কাস্টমার কেয়ার'],
+  packages:['প্যাকেজ','মূল্য তালিকা'],
+  network: ['নেটওয়ার্ক ও ONU','লাইভ স্ট্যাটাস'],
+  reports: ['রিপোর্ট','বিশ্লেষণ']
+};
+
+function go(v, opts = {}) {
+  state.view = v;
+  if (opts.q !== undefined) { state.q = opts.q; state.page = 1; }
+  document.querySelectorAll('.nav-item').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  const [crumb, title] = TITLES[v];
+  document.getElementById('crumb').textContent = crumb;
+  document.getElementById('pageTitle').textContent = title;
+  document.body.classList.remove('nav');
+  render();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function render() {
+  const v = state.view;
+  const el = document.getElementById('view');
+  if (v === 'dash')     el.innerHTML = viewDash();
+  if (v === 'clients')  el.innerHTML = viewClients();
+  if (v === 'billing')  el.innerHTML = viewBilling();
+  if (v === 'support')  el.innerHTML = viewSupport();
+  if (v === 'packages') el.innerHTML = viewPackages();
+  if (v === 'network')  el.innerHTML = viewNetwork();
+  if (v === 'reports')  el.innerHTML = viewReports();
+  wire();
+}
+
+/* ============================================================
+   DASHBOARD
+   ============================================================ */
+function viewDash() {
+  const s = stats();
+  const p1 = s.active / s.total * 100, p2 = (s.active + s.expired) / s.total * 100, p3 = (s.active + s.expired + s.disabled) / s.total * 100;
+  const soonList = CLIENTS.filter(c => c.status === 'Active' && c.days !== null && c.days >= 0 && c.days <= 7)
+                          .sort((a,b) => a.days - b.days).slice(0,6);
+  const openT = state.tickets.filter(t => t.st !== 'সমাধান');
+  const bars = [58, 66, 61, 72, 69, 84];
+  return `
+  <div class="grid kpis" style="margin-bottom:16px">
+    <div class="kpi b"><div class="lbl">মোট লাইন</div><div class="val">${num(s.total)}</div>
+      <div class="meta">মিঠাপুকুর পপ · রংপুর</div>
+      <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div></div>
+    <div class="kpi g"><div class="lbl">সক্রিয়</div><div class="val">${num(s.active)}</div>
+      <div class="meta">${toBn(Math.round(s.active/s.total*100))}% ${L('লাইন চালু','lines online')}</div>
+      <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg></div></div>
+    <div class="kpi y"><div class="lbl">মাসিক MRR</div><div class="val">${money(s.mrr)}</div>
+      <div class="meta">সক্রিয় লাইনের সমষ্টি</div>
+      <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div></div>
+    <div class="kpi r"><div class="lbl">বকেয়া</div><div class="val">${money(s.due)}</div>
+      <div class="meta">${toBn(CLIENTS.filter(c=>c.due>0).length)}${L('টি লাইনে',' lines with dues')}</div>
+      <div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></div></div>
+  </div>
+
+  ${s.soon ? `<div class="card" style="padding:13px 18px;margin-bottom:16px;border-color:var(--warn);background:linear-gradient(90deg,var(--warn-soft),var(--card));display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E08A00" stroke-width="2.2" stroke-linecap="round"><path d="M12 8v5M12 16h.01"/><circle cx="12" cy="12" r="9"/></svg>
+    <b>${num(s.soon)} ${L('টি সক্রিয় লাইন আগামী ৭ দিনে মেয়াদ শেষ হচ্ছে','active lines expire within the next 7 days')}</b>
+    <span class="muted" style="font-size:12.5px">রিনিউয়াল কল দিলে চার্ন আটকানো যাবে</span>
+    <button class="btn btn-line btn-sm" style="margin-left:auto" data-go="clients" data-q="">তালিকা দেখুন</button>
+  </div>` : ''}
+
+  <div class="dash-2">
+    <div class="card">
+      <div class="card-h"><h2>লাইন স্ট্যাটাস</h2><span class="sub">${num(s.total)}টি লাইন</span></div>
+      <div class="donut-wrap">
+        <div class="donut" style="--a1:${p1}%;--a2:${p2}%;--a3:${p3}%">
+          <div class="donut-c"><div><b>${num(s.active)}</b><span>সক্রিয়</span></div></div>
+        </div>
+        <div class="legend">
+          <div><i style="background:var(--ok)"></i> সক্রিয় <b>${num(s.active)}</b></div>
+          <div><i style="background:var(--red)"></i> মেয়াদোত্তীর্ণ <b>${num(s.expired)}</b></div>
+          <div><i style="background:#9AA9BF"></i> বন্ধ <b>${num(s.disabled)}</b></div>
+          <div><i style="background:#CBD5E5"></i> মোট <b>${num(s.total)}</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>কালেকশন ধারা</h2><span class="sub">শেষ ৬ মাস</span></div>
+      <div class="bars">${bars.map(v => `<div class="bar"><i style="height:${v}%"></i></div>`).join('')}</div>
+      <div class="bars-x">${['জুলাই','আগস্ট','সেপ্ট','অক্টো','নভে','ডিসে'].map(m => `<span>${m}</span>`).join('')}</div>
+    </div>
+  </div>
+
+  <div class="dash-2" style="margin-top:16px">
+    <div class="card">
+      <div class="card-h"><h2>শীঘ্রই মেয়াদ শেষ</h2><span class="sub">${num(soonList.length)} দেখানো হচ্ছে</span></div>
+      ${soonList.map(c => {
+        const m = stMeta(c.status);
+        return `<div class="list-row">
+          <div class="av ${avClass(c)}">${initials(c.name)}</div>
+          <div><b>${c.name}</b> <span class="muted mono">${c.user}</span></div>
+          <div class="r"><span class="chip ${c.days <= 2 ? 'bad' : 'mid'}">${toBn(c.days)} দিন</span><br>
+            <span class="muted" style="font-size:11.5px">${fmtDate(c.exp)}</span></div>
+        </div>`;
+      }).join('')}
+      <div style="padding:12px 18px"><button class="btn btn-line btn-sm" data-go="clients">সব ক্লায়েন্ট</button></div>
+    </div>
+
+    <div class="card">
+      <div class="card-h"><h2>চলমান টিকেট</h2><span class="sub">${num(openT.length)} ${L('টি খোলা','open')}</span></div>
+      ${openT.slice(0,5).map(t => `<div class="list-row">
+        <div class="av r">${initials(t.user)}</div>
+        <div style="min-width:0"><b style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${t.subject}</b>
+          <span class="muted" style="font-size:11.5px">${t.id} · ${t.user}</span></div>
+        <div class="r"><span class="chip ${t.pri === 'জরুরি' ? 'bad' : t.pri === 'উচ্চ' ? 'mid' : 'gray'}">${t.pri}</span></div>
+      </div>`).join('')}
+      <div style="padding:12px 18px"><button class="btn btn-line btn-sm" data-go="support">সব টিকেট</button></div>
+    </div>
+  </div>`;
+}
+
+/* ============================================================
+   CLIENTS
+   ============================================================ */
+function filtered() {
+  let r = CLIENTS.slice();
+  const q = state.q.trim().toLowerCase();
+  if (q) r = r.filter(c => c.name.toLowerCase().includes(q) || c.user.toLowerCase().includes(q) || String(c.cid).includes(q) || c.phone.includes(q));
+  if (state.status !== 'all') r = r.filter(c => state.status === 'Active' ? c.status === 'Active' : c.status !== 'Active');
+  if (state.pkg !== 'all') r = r.filter(c => c.pkg === +state.pkg);
+  r.sort((a,b) => state.sort === 'due' ? b.due - a.due : state.sort === 'exp' ? (a.days ?? 9999) - (b.days ?? 9999) : a.cid - b.cid);
+  return r;
+}
+
+function viewClients() {
+  const rows = filtered();
+  const pages = Math.max(1, Math.ceil(rows.length / state.per));
+  if (state.page > pages) state.page = pages;
+  const start = (state.page - 1) * state.per;
+  const slice = rows.slice(start, start + state.per);
+  const pkgs = [...new Set(CLIENTS.map(c => c.pkg))].sort((a,b) => a-b);
+
+  return `
+  <div class="card">
+    <div class="toolbar">
+      <div class="fld srch grow">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="cq" placeholder="নাম, ইউজারনেম, CID বা ফোন" value="${state.q.replace(/"/g,'&quot;')}">
+      </div>
+      <div class="seg" id="statusSeg">
+        <button data-st="all" class="${state.status==='all'?'on':''}">সব</button>
+        <button data-st="Active" class="${state.status==='Active'?'on':''}">সক্রিয়</button>
+        <button data-st="inactive" class="${state.status==='inactive'?'on':''}">নিষ্ক্রিয়</button>
+      </div>
+      <div class="fld" style="min-width:130px">
+        <select id="pkgSel">
+          <option value="all">সব প্যাকেজ</option>
+          ${pkgs.map(p => `<option value="${p}" ${state.pkg==String(p)?'selected':''}>৳${toBn(p)}</option>`).join('')}
+        </select>
+      </div>
+      <div class="fld" style="min-width:140px">
+        <select id="sortSel">
+          <option value="cid" ${state.sort==='cid'?'selected':''}>CID অনুযায়ী</option>
+          <option value="due" ${state.sort==='due'?'selected':''}>বেশি বাকি আগে</option>
+          <option value="exp" ${state.sort==='exp'?'selected':''}>শীঘ্রই শেষ হবে</option>
+        </select>
+      </div>
+      <button class="btn btn-blue btn-sm" id="exportCsv">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+        CSV এক্সপোর্ট
+      </button>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr>
+          <th>CID</th><th>ক্লায়েন্ট</th><th>প্যাকেজ</th><th>স্ট্যাটাস</th>
+          <th class="right">মাসিক</th><th class="right">বাকি</th><th>মেয়াদ</th><th></th>
+        </tr></thead>
+        <tbody>
+        ${slice.map(c => {
+          const m = stMeta(c.status);
+          const pd = state.paid[c.cid];
+          return `<tr class="clickable" data-cid="${c.cid}">
+            <td class="mono muted">#${c.cid}</td>
+            <td><div class="name-cell"><div class="av ${avClass(c)}">${initials(c.name)}</div>
+              <div><b>${c.name}</b><br><span class="muted mono" style="font-size:11.5px">${c.user}</span></div></div></td>
+            <td><span class="chip blue">৳${toBn(c.pkg)}</span></td>
+            <td><span class="chip ${m.cls}"><span class="dotc"></span>${m.label}</span></td>
+            <td class="right mono">${money(c.pkg)}</td>
+            <td class="right mono" style="color:${c.due > 0 ? 'var(--red)' : 'var(--muted)'};font-weight:${c.due>0?'800':'600'}">${c.due > 0 ? money(c.due) : '—'}</td>
+            <td class="nowrap ${c.days !== null && c.days <= 7 && c.days >= 0 ? '' : 'muted'}" style="font-size:12.5px">
+              ${fmtDate(c.exp)}${c.days !== null && c.days >= 0 ? `<br><span class="muted" style="font-size:11px">${toBn(c.days)} দিন</span>` : ''}</td>
+            <td><button class="btn btn-line btn-sm" data-cid="${c.cid}">বিস্তারিত</button></td>
+          </tr>`;
+        }).join('') || `<tr><td colspan="8"><div class="empty">কোনো ক্লায়েন্ট পাওয়া যায়নি — ফিল্টার বদলে দেখুন</div></td></tr>`}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pager">
+      <span>${num(rows.length)}টির মধ্যে ${num(start+1)}–${num(Math.min(start+state.per, rows.length))} দেখানো হচ্ছে</span>
+      <div style="display:flex;gap:8px;align-items:center">
+        <button data-pg="prev" ${state.page===1?'disabled':''}>← আগের</button>
+        <span>${L('পৃষ্ঠা','Page')} ${toBn(state.page)} / ${toBn(pages)}</span>
+        <button data-pg="next" ${state.page===pages?'disabled':''}>পরের →</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ============================================================
+   BILLING
+   ============================================================ */
+function viewBilling() {
+  const active = CLIENTS.filter(c => c.status === 'Active');
+  const invoiced = active.reduce((s,c) => s + c.pkg, 0);
+  const collected = active.filter(c => !state.paid[c.cid] && c.due === 0).reduce((s,c) => s + c.pkg, 0)
+                  + Object.values(state.paid).reduce((s,p) => s + p.amount, 0);
+  const unpaid = active.filter(c => (c.due > 0 && !state.paid[c.cid]) || (state.paid[c.cid] ? false : c.due > 0));
+  const outstanding = unpaid.reduce((s,c) => s + (c.due || c.pkg), 0);
+  const recent = Object.entries(state.paid).slice(-6).reverse();
+
+  return `
+  <div class="grid kpis" style="margin-bottom:16px">
+    <div class="kpi b"><div class="lbl">চলতি সাইকেলের ইনভয়েস</div><div class="val">${money(invoiced)}</div>
+      <div class="meta">${num(active.length)}টি সক্রিয় লাইন</div></div>
+    <div class="kpi g"><div class="lbl">আদায় হয়েছে</div><div class="val">${money(collected)}</div>
+      <div class="meta">${toBn(Math.round(collected/invoiced*100))}% ${L('কালেকশন','collection')}</div></div>
+    <div class="kpi r"><div class="lbl">বাকি আছে</div><div class="val">${money(outstanding)}</div>
+      <div class="meta">${num(unpaid.length)}টি লাইন</div></div>
+    <div class="kpi y"><div class="lbl">গড় বিল</div><div class="val">${money(invoiced/active.length)}</div>
+      <div class="meta">প্রতি লাইনে</div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-h"><h2>বকেয়া ইনভয়েস</h2><span class="sub">ডিসেম্বর ২০২৬ সাইকেল</span></div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>ইনভয়েস</th><th>ক্লায়েন্ট</th><th>প্যাকেজ</th><th class="right">পরিমাণ</th><th>স্ট্যাটাস</th><th></th></tr></thead>
+      <tbody>
+      ${(unpaid.length ? unpaid : CLIENTS.filter(c=>state.paid[c.cid])).slice(0,12).map(c => {
+        const paid = state.paid[c.cid];
+        return `<tr>
+          <td class="mono">INV-2626-${c.cid}</td>
+          <td><div class="name-cell"><div class="av ${avClass(c)}">${initials(c.name)}</div>
+            <div><b>${c.name}</b><br><span class="muted mono" style="font-size:11.5px">${c.user}</span></div></div></td>
+          <td><span class="chip blue">৳${toBn(c.pkg)}</span></td>
+          <td class="right mono">${money(paid ? paid.amount : (c.due || c.pkg))}</td>
+          <td>${paid ? `<span class="chip ok">পরিশোধিত</span>` : `<span class="chip bad">বাকি</span>`}</td>
+          <td class="right"><button class="btn ${paid?'btn-line':'btn-red'} btn-sm" data-pay="${c.cid}" ${paid?'disabled':''}>${paid?'রিসিট':'পেমেন্ট নিন'}</button></td>
+        </tr>`;
+      }).join('') || `<tr><td colspan="6"><div class="empty">সব বিল পরিশোধিত 🎉</div></td></tr>`}
+      </tbody>
+    </table></div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <div class="card-h"><h2>সাম্প্রতিক পেমেন্ট</h2><span class="sub">এই সেশনে</span></div>
+    ${recent.length ? recent.map(([cid, p]) => {
+      const c = CLIENTS.find(x => x.cid === +cid);
+      return `<div class="list-row"><div class="av g">৳</div>
+        <div><b>${c ? c.name : cid}</b><br><span class="muted" style="font-size:11.5px">${p.method} · ${p.time}</span></div>
+        <div class="r mono" style="color:var(--ok);font-weight:800">+${money(p.amount)}</div></div>`;
+    }).join('') : `<div class="empty">এখনো কোনো পেমেন্ট নেওয়া হয়নি — উপরের তালিকা থেকে "পেমেন্ট নিন" চাপুন</div>`}
+  </div>`;
+}
+
+/* ============================================================
+   SUPPORT
+   ============================================================ */
+function viewSupport() {
+  const open = state.tickets.filter(t => t.st === 'খোলা').length;
+  const run = state.tickets.filter(t => t.st === 'চলমান').length;
+  const done = state.tickets.filter(t => t.st === 'সমাধান').length;
+  return `
+  <div class="grid kpis" style="margin-bottom:16px">
+    <div class="kpi r"><div class="lbl">খোলা</div><div class="val">${num(open)}</div><div class="meta">সাড়া দেওয়া হয়নি</div></div>
+    <div class="kpi y"><div class="lbl">চলমান</div><div class="val">${num(run)}</div><div class="meta">টিম কাজ করছে</div></div>
+    <div class="kpi g"><div class="lbl">সমাধান</div><div class="val">${num(done)}</div><div class="meta">শেষ ৩ দিনে</div></div>
+    <div class="kpi b"><div class="lbl">গড় সমাধান সময়</div><div class="val">${toBn(3.4)} ঘণ্টা</div><div class="meta">লক্ষ্য ৪ ঘণ্টা</div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-h">
+      <h2>টিকেট তালিকা</h2>
+      <button class="btn btn-red btn-sm" id="newTicket">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        নতুন টিকেট
+      </button>
+    </div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>টিকেট</th><th>বিষয়</th><th>ক্লায়েন্ট</th><th>ক্যাটাগরি</th><th>প্রায়োরিটি</th><th>স্ট্যাটাস</th><th></th></tr></thead>
+      <tbody>
+      ${state.tickets.map(t => `<tr>
+        <td class="mono muted">${t.id}<br><span style="font-size:11px">${t.t}</span></td>
+        <td style="max-width:280px"><b>${t.subject}</b><br><span class="muted" style="font-size:11.5px">${t.by !== '—' ? 'অ্যাসাইন: ' + t.by : 'অ্যাসাইন হয়নি'}</span></td>
+        <td class="mono" style="font-size:12px">${t.user}</td>
+        <td><span class="chip gray">${t.cat}</span></td>
+        <td><span class="chip ${t.pri === 'জরুরি' ? 'bad' : t.pri === 'উচ্চ' ? 'mid' : 'gray'}">${t.pri}</span></td>
+        <td><span class="chip ${t.st === 'সমাধান' ? 'ok' : t.st === 'চলমান' ? 'blue' : 'bad'}">${t.st}</span></td>
+        <td class="right nowrap">
+          <button class="btn btn-line btn-sm" data-tk="${t.id}">খুলুন</button>
+        </td>
+      </tr>`).join('')}
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+/* ============================================================
+   PACKAGES / NETWORK / REPORTS
+   ============================================================ */
+function viewPackages() {
+  const by = {};
+  CLIENTS.forEach(c => { by[c.pkg] = (by[c.pkg] || 0) + 1; });
+  const rows = Object.entries(by).sort((a,b) => b[0] - a[0]);
+  const total = CLIENTS.length;
+  return `
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-bottom:16px">
+    ${rows.map(([p, n]) => {
+      const active = CLIENTS.filter(c => c.pkg === +p && c.status === 'Active').length;
+      return `<div class="card" style="padding:18px">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start">
+          <div><div class="muted" style="font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase">প্যাকেজ</div>
+            <div style="font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:2px">৳${toBn(p)}</div></div>
+          <span class="chip ${active ? 'ok' : 'gray'}">${num(active)} সক্রিয়</span>
+        </div>
+        <div style="margin-top:14px;height:6px;border-radius:6px;background:var(--line);overflow:hidden">
+          <div style="height:100%;width:${(n/total*100).toFixed(1)}%;background:linear-gradient(90deg,var(--blue),var(--blue-l));border-radius:6px"></div>
+        </div>
+        <div class="muted" style="font-size:12px;margin-top:8px;display:flex;justify-content:space-between">
+          <span>${num(n)}টি লাইন</span><span>${money(n * +p)} / মাস</span>
+        </div>
+      </div>`;
+    }).join('')}
+  </div>
+  <div class="card"><div class="card-h"><h2>মোট</h2></div>
+    <div style="padding:18px;display:flex;gap:26px;flex-wrap:wrap">
+      <div><div class="muted" style="font-size:12px">প্যাকেজ সংখ্যা</div><b style="font-size:20px">${num(rows.length)}</b></div>
+      <div><div class="muted" style="font-size:12px">মোট লাইন</div><b style="font-size:20px">${num(total)}</b></div>
+      <div><div class="muted" style="font-size:12px">মোট মাসিক মূল্য</div><b style="font-size:20px">${money(CLIENTS.reduce((s,c)=>s+c.pkg,0))}</b></div>
+    </div>
+  </div>`;
+}
+
+function viewNetwork() {
+  return `
+  <div class="card" style="padding:18px;margin-bottom:16px;display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap">
+    <div style="width:38px;height:38px;border-radius:11px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;flex:0 0 auto">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5.6 5.6 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/><path d="M2 9a15 15 0 0 1 20 0"/></svg>
+    </div>
+    <div style="flex:1;min-width:220px">
+      <b>OLT সংযোগ — PWMN ONU পোলিং</b>
+      <div class="muted" style="font-size:12.5px;margin-top:3px">লাইভ রিডিং শেষ পোল থেকে · রিফ্রেশ ৫ মিনিট পরপর</div>
+    </div>
+    <span class="chip ok"><span class="dotc"></span>কানেক্টেড</span>
+  </div>
+  <div class="grid kpis">
+    <div class="kpi b"><div class="lbl">নিবন্ধিত ONU</div><div class="val">১৩৮</div><div class="meta">৪টি পোর্টে বিভক্ত</div></div>
+    <div class="kpi g"><div class="lbl">অনলাইন</div><div class="val">৪৭</div><div class="meta">গত পোল থেকে</div></div>
+    <div class="kpi r"><div class="lbl">অফলাইন</div><div class="val">৬০</div><div class="meta">দুর্বল সিগন্যাল / কাটা</div></div>
+    <div class="kpi y"><div class="lbl">গড় Rx</div><div class="val">−১৮.৪ dBm</div><div class="meta">সর্বনিম্ন −৩০.৫ dBm</div></div>
+  </div>
+  <div class="card" style="margin-top:16px"><div class="card-h"><h2>পোর্ট ভিত্তিক অবস্থা</h2></div>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th>পোর্ট</th><th class="right">ONU</th><th class="right">অনলাইন</th><th class="right">অফলাইন</th><th>অবস্থা</th></tr></thead>
+      <tbody>
+        ${[['PON 1',43,13],['PON 2',38,16],['PON 3',26,18],['PON 4',0,0]].map(([p,t,o]) => `
+        <tr><td><b>${p}</b></td><td class="right mono">${num(t)}</td>
+          <td class="right mono" style="color:var(--ok);font-weight:700">${num(o)}</td>
+          <td class="right mono" style="color:var(--red);font-weight:700">${num(t-o)}</td>
+          <td>${t ? `<span class="chip ${o/t > .5 ? 'ok' : 'mid'}">${o/t > .5 ? 'স্বাভাবিক' : 'নজর দিন'}</span>` : '<span class="chip gray">খালি</span>'}</td></tr>`).join('')}
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+function viewReports() {
+  const areas = {};
+  CLIENTS.forEach(c => { areas[c.area] = (areas[c.area] || 0) + 1; });
+  const areaRows = Object.entries(areas).sort((a,b) => b[1] - a[1]);
+  return `
+  <div class="dash-2">
+    <div class="card"><div class="card-h"><h2>এলাকা ভিত্তিক লাইন</h2><span class="sub">${num(areaRows.length)} এলাকা</span></div>
+      ${areaRows.map(([a, n]) => `<div class="list-row"><b>${a}</b>
+        <div class="r"><span class="mono">${num(n)}</span>
+        <div style="height:5px;width:${Math.round(n/CLIENTS.length*160)}px;background:linear-gradient(90deg,var(--blue),var(--blue-l));border-radius:5px;margin-top:5px;margin-left:auto"></div></div></div>`).join('')}
+    </div>
+    <div class="card"><div class="card-h"><h2>এক্সপোর্ট</h2></div>
+      <div style="padding:18px;display:grid;gap:10px">
+        <button class="btn btn-line" id="exportCsv2">ক্লায়েন্ট তালিকা (CSV)</button>
+        <button class="btn btn-line" id="exportInv">ইনভয়েস তালিকা (CSV)</button>
+        <button class="btn btn-line" id="exportTk">টিকেট তালিকা (CSV)</button>
+        <p class="muted" style="font-size:12px;margin-top:6px">সব এক্সপোর্ট UTF-8 CSV — এক্সেলে বাংলা ঠিকভাবে খুলবে।</p>
+      </div>
+    </div>
+  </div>`;
+}
+
+/* ============================================================
+   DRAWER / MODAL / ACTIONS
+   ============================================================ */
+function openClient(cid) {
+  const c = CLIENTS.find(x => x.cid === cid);
+  if (!c) return;
+  state.selected = c;
+  const m = stMeta(c.status);
+  document.getElementById('drawerHead').innerHTML = `
+    <div class="av ${avClass(c)}">${initials(c.name)}</div>
+    <div><b>${c.name}</b><small>${c.user} · CID #${c.cid}</small></div>
+    <button id="drawerX">✕</button>`;
+  document.getElementById('drawerBody').innerHTML = `
+    <div style="display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap">
+      <span class="chip ${m.cls}"><span class="dotc"></span>${m.label}</span>
+      <span class="chip blue">৳${toBn(c.pkg)} প্যাকেজ</span>
+      ${c.due > 0 ? `<span class="chip bad">বাকি ${money(c.due)}</span>` : `<span class="chip ok">বিল পরিশোধিত</span>`}
+    </div>
+    <dl class="dl">
+      <dt>মোবাইল</dt><dd class="mono">${c.phone}</dd>
+      <dt>এলাকা</dt><dd>${c.area}, রংপুর</dd>
+      <dt>প্যাকেজ</dt><dd>৳${toBn(c.pkg)} / মাস</dd>
+      <dt>${L('বিলিং তারিখ','Billing date')}</dt><dd>${L('প্রতি মাসের ','')}${toBn(c.bill)}${L(' তারিখ',' of the month')}</dd>
+      <dt>মেয়াদ শেষ</dt><dd>${fmtDate(c.exp)}${c.days !== null ? ` <span class="muted">(${toBn(c.days)} দিন)</span>` : ''}</dd>
+      <dt>PPPoE ইউজার</dt><dd class="mono">${c.user}</dd>
+      <dt>সংযোগ</dt><dd>ফাইবার · PPPoE</dd>
+    </dl>
+    <div class="sec-t">দ্রুত কাজ</div>
+    <div class="act-grid">
+      <button class="act" data-act="call"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>কল করুন</button>
+      <button class="act" data-act="sms"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v10Z"/></svg>SMS পাঠান</button>
+      <button class="act" data-act="restart"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg>লাইন রিস্টার্ট</button>
+      <button class="act" data-act="pwd"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>পাসওয়ার্ড</button>
+      <button class="act" data-act="bill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>ইনভয়েস</button>
+      <button class="act danger" data-act="suspend"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg>লাইন বন্ধ</button>
+    </div>
+    <div class="sec-t">বিলিং হিস্ট্রি</div>
+    ${API.live ? '<div id="drawerInv"><p class="muted" style="font-size:12.5px;padding:8px 0">লোড হচ্ছে…</p></div>'
+      : [1,2,3].map(i => `<div class="list-row" style="padding-left:0;padding-right:0">
+      <div><b>INV-2626-${c.cid}-${i}</b><br><span class="muted" style="font-size:11.5px">সাইকেল ${toBn(i)} মাস আগে</span></div>
+      <div class="r"><span class="mono">${money(c.pkg)}</span><br><span class="chip ok" style="font-size:10.5px">পরিশোধিত</span></div>
+    </div>`).join('')}`;
+  document.getElementById('drawerFoot').innerHTML = `
+    <button class="btn btn-blue" style="flex:1" data-pay="${c.cid}">বিল নিন ${c.due > 0 ? money(c.due) : money(c.pkg)}</button>
+    <button class="btn btn-line" id="drawerClose">বন্ধ</button>`;
+  document.getElementById('drawer').classList.add('on');
+  document.getElementById('scrim').classList.add('on');
+  document.getElementById('drawerX').onclick = closeDrawer;
+  document.getElementById('drawerClose').onclick = closeDrawer;
+  API.openClient(cid);
+  document.querySelectorAll('[data-act]').forEach(b => b.onclick = () => clientAction(c, b.dataset.act));
+  const payBtn = document.querySelector('#drawerFoot [data-pay]');
+  if (payBtn) payBtn.onclick = () => openPay(c);
+}
+
+function closeDrawer() {
+  document.getElementById('drawer').classList.remove('on');
+  document.getElementById('scrim').classList.remove('on');
+}
+
+function clientAction(c, act) {
+  const msgs = {
+    call: 'কলিং: ' + c.phone + ' (ফোন থেকে ডায়াল হবে)',
+    sms: 'SMS পাঠানো হয়েছে — বিলের লিংক সহ',
+    restart: 'রিস্টার্ট কমান্ড পাঠানো হয়েছে — ONU ৩০ সেকেন্ডে ফিরবে',
+    pwd: 'PPPoE পাসওয়ার্ড রিসেট হয়েছে — ক্লায়েন্টের ফোনে এসএমএস গেছে',
+    bill: 'ইনভয়েস তৈরি হয়েছে: INV-2626-' + c.cid,
+    suspend: 'লাইন বন্ধের অনুরোধ ধরে রাখা হয়েছে — পলিসি অনুমোদনের পর কার্যকর হবে'
+  };
+  if (act === 'suspend') {
+    showModal(`<h3>লাইন বন্ধ করবেন?</h3>
+      <div class="mb"><p class="muted" style="font-size:13.5px">${L(`${c.name} (${c.user}) এর লাইন বন্ধ হলে ইন্টারনেট বন্ধ হবে। ডানিং পলিসি অনুমোদিত না হওয়া পর্যন্ত এই কাজটা ম্যানুয়াল অনুমোদন ছাড়া হবে না।`, `Suspending the line of ${c.name} (${c.user}) cuts their internet. Until the dunning policy is signed off this action needs manual approval.`)}</p></div>
+      <div class="mf"><button class="btn btn-line" data-x>বাতিল</button>
+      <button class="btn btn-red" data-ok>অনুরোধ জমা দিন</button></div>`);
+    document.querySelector('[data-ok]').onclick = () => { closeModal(); toast('অনুরোধ জমা হয়েছে — অনুমোদনের অপেক্ষায়'); };
+    document.querySelector('[data-x]').onclick = closeModal;
+    return;
+  }
+  toast(msgs[act] || 'সম্পন্ন');
+}
+
+function openPay(c) {
+  const amount = c.due > 0 ? c.due : c.pkg;
+  showModal(`<h3>পেমেন্ট নিন</h3>
+    <div class="mb">
+      <div class="form-row"><label>ক্লায়েন্ট</label><input value="${c.name} · ${c.user}" disabled></div>
+      <div class="form-row"><label>পরিমাণ (৳)</label><input id="payAmt" type="number" value="${amount}" min="1"></div>
+      <div class="form-row"><label>মাধ্যম</label>
+        <select id="payMethod"><option>বিকাশ</option><option>নগদ</option><option>ক্যাশ (অফিস)</option><option>ব্যাংক</option></select></div>
+      <div class="form-row"><label>নোট (ঐচ্ছিক)</label><input id="payNote" placeholder="রেফারেন্স / TrxID"></div>
+    </div>
+    <div class="mf"><button class="btn btn-line" data-x>বাতিল</button>
+      <button class="btn btn-red" data-ok>পেমেন্ট নিশ্চিত করুন</button></div>`);
+  document.querySelector('[data-x]').onclick = closeModal;
+  document.querySelector('[data-ok]').onclick = () => {
+    const amt = +document.getElementById('payAmt').value || amount;
+    const method = document.getElementById('payMethod').value;
+    const note = (document.getElementById('payNote') || {}).value || '';
+    if (API.live) {
+      API.pay(c.cid, amt, method, note).then(r => {
+        closeModal(); closeDrawer();
+        toast(money(amt) + ' গ্রহণ করা হয়েছে · ' + method + ' · DB-তে সেভ হয়েছে');
+        API.openClient(c.cid);
+      }).catch(e => toast('পেমেন্ট ব্যর্থ: ' + e.message));
+      return;
+    }
+    state.paid[c.cid] = {amount: amt, method, time: 'এখন'};
+    c.due = 0;
+    closeModal(); closeDrawer();
+    toast(money(amt) + ' গ্রহণ করা হয়েছে · ' + method);
+    render();
+  };
+}
+
+function openTicket(id) {
+  const t = state.tickets.find(x => x.id === id);
+  if (!t) return;
+  showModal(`<h3>${t.id} — ${L(t.subject, TK_EN[t.subject] || t.subject)}</h3>
+    <div class="mb">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+        <span class="chip ${t.pri === 'জরুরি' ? 'bad' : t.pri === 'উচ্চ' ? 'mid' : 'gray'}">${t.pri}</span>
+        <span class="chip gray">${t.cat}</span>
+        <span class="chip ${t.st === 'সমাধান' ? 'ok' : t.st === 'চলমান' ? 'blue' : 'bad'}">${t.st}</span>
+      </div>
+      <dl class="dl"><dt>ক্লায়েন্ট</dt><dd>${t.user}</dd><dt>সময়</dt><dd>${t.t}</dd><dt>অ্যাসাইন</dt><dd>${t.by}</dd></dl>
+      <div class="form-row"><label>রিপ্লাই লিখুন</label><textarea placeholder="ক্লায়েন্টকে যা জানাতে চান..."></textarea></div>
+    </div>
+    <div class="mf">
+      <button class="btn btn-line" data-x>বন্ধ</button>
+      <button class="btn btn-line" data-run>চলমান করুন</button>
+      <button class="btn btn-blue" data-done>সমাধান চিহ্নিত করুন</button>
+    </div>`);
+  document.querySelector('[data-x]').onclick = closeModal;
+  const setSt = (st, msg) => {
+    if (API.live) {
+      API.ticketStatus(t.id, st).then(() => { closeModal(); toast(msg); })
+        .catch(e => toast('ব্যর্থ: ' + e.message));
+      return;
+    }
+    t.st = st; if (st === 'চলমান') t.by = 'ম্যানেজার';
+    closeModal(); render(); toast(msg);
+  };
+  document.querySelector('[data-run]').onclick = () => setSt('চলমান', 'টিকেট চলমান হিসেবে চিহ্নিত');
+  document.querySelector('[data-done]').onclick = () => setSt('সমাধান', 'টিকেট সমাধান হয়েছে ✓');
+}
+
+function newTicket() {
+  showModal(`<h3>নতুন টিকেট</h3>
+    <div class="mb">
+      <div class="form-row"><label>ক্লায়েন্ট</label>
+        <select id="tkCli">${CLIENTS.slice(0,40).map(c => `<option value="${c.cid}">${c.user} — ${c.name}</option>`).join('')}</select></div>
+      <div class="form-row"><label>বিষয়</label><input id="tkSub" placeholder="যেমন: ইন্টারনেট ডাউন"></div>
+      <div class="form-row"><label>ক্যাটাগরি</label>
+        <select id="tkCat"><option>লাইন ডাউন</option><option>স্পিড</option><option>বিলিং</option><option>প্যাকেজ</option><option>ফিজিক্যাল</option><option>সেবা</option></select></div>
+      <div class="form-row"><label>প্রায়োরিটি</label>
+        <select id="tkPri"><option>সাধারণ</option><option>উচ্চ</option><option>জরুরি</option></select></div>
+    </div>
+    <div class="mf"><button class="btn btn-line" data-x>বাতিল</button>
+      <button class="btn btn-red" data-ok>টিকেট খুলুন</button></div>`);
+  document.querySelector('[data-x]').onclick = closeModal;
+  document.querySelector('[data-ok]').onclick = () => {
+    const cid = +document.getElementById('tkCli').value;
+    const c = CLIENTS.find(x => x.cid === cid);
+    const sub = document.getElementById('tkSub').value.trim() || 'নতুন সমস্যা';
+    const cat = document.getElementById('tkCat').value;
+    const pri = document.getElementById('tkPri').value;
+    if (API.live) {
+      API.ticket({cid, subject: sub, category: cat, priority: pri}).then(r => {
+        closeModal(); toast('টিকেট তৈরি হয়েছে: ' + r.id + ' · DB-তে সেভ');
+      }).catch(e => toast('ব্যর্থ: ' + e.message));
+      return;
+    }
+    const id = 'TK-' + (1042 + state.tickets.length);
+    state.tickets.unshift({id, cid, user: c.user, subject: sub, cat, pri,
+      st: 'খোলা', t: 'এখন', by: '—'});
+    closeModal(); render(); toast('টিকেট তৈরি হয়েছে: ' + id);
+  };
+}
+
+/* ---------- modal plumbing ---------- */
+function showModal(html) {
+  document.getElementById('modalBox').innerHTML = html;
+  document.getElementById('modal').classList.add('on');
+  document.getElementById('scrim').classList.add('on');
+  document.querySelectorAll('#modalBox [data-x]').forEach(b => b.onclick = closeModal);
+}
+function closeModal() {
+  document.getElementById('modal').classList.remove('on');
+  document.getElementById('scrim').classList.remove('on');
+}
+let toastT;
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg>' + msg;
+  t.classList.add('on');
+  clearTimeout(toastT);
+  toastT = setTimeout(() => t.classList.remove('on'), 3200);
+}
+
+/* ---------- CSV ---------- */
+function downloadCsv(name, rows) {
+  const csv = rows.map(r => r.map(v => `"${String(v).replace(/"/g,'""')}"`).join(',')).join('\n');
+  const blob = new Blob(['\ufeff' + csv], {type:'text/csv;charset=utf-8;'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  toast(name + ' ডাউনলোড হচ্ছে');
+}
+
+/* ---------- wiring ---------- */
+function wire() {
+  document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go, {q: b.dataset.q}));
+
+  // clients view
+  const cq = document.getElementById('cq');
+  if (cq) {
+    let t;
+    cq.oninput = () => { clearTimeout(t); t = setTimeout(() => { state.q = cq.value; state.page = 1; render(); const el = document.getElementById('cq'); if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); } }, 220); };
+  }
+  document.querySelectorAll('#statusSeg button').forEach(b => b.onclick = () => { state.status = b.dataset.st; state.page = 1; render(); });
+  const pkgSel = document.getElementById('pkgSel');
+  if (pkgSel) pkgSel.onchange = () => { state.pkg = pkgSel.value; state.page = 1; render(); };
+  const sortSel = document.getElementById('sortSel');
+  if (sortSel) sortSel.onchange = () => { state.sort = sortSel.value; render(); };
+  document.querySelectorAll('[data-pg]').forEach(b => b.onclick = () => {
+    state.page += b.dataset.pg === 'next' ? 1 : -1; render();
+  });
+  document.querySelectorAll('tr[data-cid]').forEach(tr => tr.onclick = (e) => {
+    if (e.target.tagName === 'BUTTON') return;
+    openClient(+tr.dataset.cid);
+  });
+  document.querySelectorAll('button[data-cid]').forEach(b => b.onclick = (e) => { e.stopPropagation(); openClient(+b.dataset.cid); });
+
+  // payments
+  document.querySelectorAll('[data-pay]').forEach(b => b.onclick = (e) => {
+    e.stopPropagation();
+    const c = CLIENTS.find(x => x.cid === +b.dataset.pay);
+    if (c) openPay(c);
+  });
+
+  // tickets
+  document.querySelectorAll('[data-tk]').forEach(b => b.onclick = () => openTicket(b.dataset.tk));
+  const nt = document.getElementById('newTicket');
+  if (nt) nt.onclick = newTicket;
+
+  // exports
+  const ex = (id, fn) => { const b = document.getElementById(id); if (b) b.onclick = fn; };
+  const clientRows = () => [['CID','ইউজার','নাম','ফোন','স্ট্যাটাস','প্যাকেজ','বাকি','মেয়াদ','এলাকা'],
+      ...filtered().map(c => [c.cid, c.user, c.name, c.phone, c.status, c.pkg, c.due, c.exp || '', c.area])];
+  const invRows = () => [['ইনভয়েস','ইউজার','প্যাকেজ','পরিমাণ','স্ট্যাটাস'],
+      ...CLIENTS.filter(c => c.status === 'Active').map(c => ['INV-2626-' + c.cid, c.user, c.pkg, state.paid[c.cid] ? state.paid[c.cid].amount : (c.due || c.pkg), state.paid[c.cid] ? 'পরিশোধিত' : 'বাকি'])];
+  const tkRows = () => [['টিকেট','বিষয়','ইউজার','ক্যাটাগরি','প্রায়োরিটি','স্ট্যাটাস'],
+      ...state.tickets.map(t => [t.id, t.subject, t.user, t.cat, t.pri, t.st])];
+  ex('exportCsv',  () => downloadCsv('clients.csv', clientRows()));
+  ex('exportCsv2', () => downloadCsv('clients.csv', clientRows()));
+  ex('exportInv',  () => downloadCsv('invoices.csv', invRows()));
+  ex('exportTk',   () => downloadCsv('tickets.csv', tkRows()));
+}
+
+/* ---------- boot ---------- */
+document.querySelectorAll('.nav-item').forEach(b => b.onclick = () => go(b.dataset.v));
+document.getElementById('burger').onclick = () => document.body.classList.toggle('nav');
+document.getElementById('scrim').onclick = () => { closeDrawer(); closeModal(); };
+
+const gs = document.getElementById('globalSearch');
+gs.addEventListener('keydown', e => {
+  if (e.key === 'Enter') { go('clients', {q: gs.value}); gs.value = ''; }
+});
+gs.addEventListener('input', () => {
+  if (gs.value.length > 1) { state.q = gs.value; if (state.view !== 'clients') go('clients', {q: gs.value}); else render(); }
+});
+
+/* ---------- voice agent ---------- */
+const vaBtn = document.getElementById('vaBtn'), vaPanel = document.getElementById('vaPanel');
+vaBtn.onclick = () => {
+  vaPanel.classList.toggle('on');
+  if (vaPanel.classList.contains('on')) {
+    const a = document.getElementById('vaAudio');
+    if (a) a.play().catch(() => {});
+  }
+};
+
+document.getElementById('navTickets').textContent = toBn(state.tickets.filter(t => t.st !== 'সমাধান').length);
+document.getElementById('navClients').textContent = toBn(CLIENTS.length);
+render();
+
+/* re-render the current view when the language changes so generated text follows */
+if (window.DLT && DLT.onLangChange) DLT.onLangChange(function () {
+  try { render(); } catch (e) {}
+});
+
+/* ============================================================
+   LIVE DATA — panel/api.py + PostgreSQL
+   The console is one static file; if it is served by the panel API
+   (/api/health answers) it switches to the real database, otherwise it
+   keeps running on the embedded demo data. Nothing else changes.
+   ============================================================ */
+const API = {
+  live: false,
+  base: '/api',
+  version: null,
+  detail: null,
+  selectedCid: null,
+
+  async req(path, opts) {
+    const r = await fetch(this.base + path, Object.assign({
+      headers: { 'Content-Type': 'application/json' }
+    }, opts || {}));
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || ('HTTP ' + r.status));
+    return data;
+  },
+
+  async boot() {
+    try {
+      const h = await this.req('/health');
+      if (!h || !h.ok) throw new Error('no api');
+      this.live = true;
+      this.version = h.version;
+      await this.refresh();
+    } catch (e) {
+      this.live = false;
+    }
+    paintSource();
+  },
+
+  async refresh() {
+    const d = await this.req('/bootstrap');
+    CLIENTS.length = 0;
+    d.clients.forEach(c => CLIENTS.push(c));
+    state.tickets.length = 0;
+    d.tickets.forEach(t => state.tickets.push(t));
+    this.stats = d.stats;
+    this.tenant = d.tenant;
+    this.packages = d.packages;
+    if (this.selectedCid != null) await this.openClient(this.selectedCid);
+    render();
+    paintSource();
+  },
+
+  async openClient(cid) {
+    this.selectedCid = cid;
+    if (!this.live) return;
+    try {
+      this.detail = await this.req('/clients/' + cid);
+      renderDrawerInvoices();
+    } catch (e) { /* drawer stays as it is */ }
+  },
+
+  async pay(cid, amount, method, note) {
+    const r = await this.req('/payments', {
+      method: 'POST',
+      body: JSON.stringify({ cid, amount, method, note })
+    });
+    await this.refresh();
+    return r;
+  },
+
+  async ticket(payload) {
+    const r = await this.req('/tickets', { method: 'POST', body: JSON.stringify(payload) });
+    await this.refresh();
+    return r;
+  },
+
+  async ticketStatus(id, status) {
+    const r = await this.req('/tickets/' + encodeURIComponent(id), {
+      method: 'PATCH',
+      body: JSON.stringify({ status })
+    });
+    await this.refresh();
+    return r;
+  }
+};
+
+function paintSource() {
+  const el = document.getElementById('srcBadge');
+  if (!el) return;
+  el.textContent = API.live ? 'LIVE · DB' : 'DEMO';
+  el.classList.toggle('live', API.live);
+  el.title = API.live
+    ? 'PostgreSQL থেকে লাইভ ডেটা — পেমেন্ট ও টিকেট সত্যিই সেভ হচ্ছে'
+    : 'এমবেড করা ডেমো ডেটা — প্যানেল API চলছে না';
+}
+
+function renderDrawerInvoices() {
+  const box = document.getElementById('drawerInv');
+  const d = API.detail;
+  if (!box || !d) return;
+  const inv = d.invoices || [];
+  const pay = d.payments || [];
+  const statusChip = st => st === 'PAID'
+    ? '<span class="chip ok" style="font-size:10.5px">পরিশোধিত</span>'
+    : st === 'PARTIAL'
+      ? '<span class="chip mid" style="font-size:10.5px">আংশিক</span>'
+      : '<span class="chip bad" style="font-size:10.5px">বাকি</span>';
+  box.innerHTML = inv.map(i => `
+    <div class="list-row" style="padding-left:0;padding-right:0">
+      <div><b>${i.period}</b><br><span class="muted" style="font-size:11.5px">ডিউ ${i.due_date}</span></div>
+      <div class="r"><span class="mono">${money(i.charged)}</span><br>${statusChip(i.status)}</div>
+    </div>`).join('') + (pay.length ? `
+    <div class="sec-t" style="margin:14px 0 6px">সাম্প্রতিক পেমেন্ট</div>
+    ${pay.slice(0, 3).map(p => `<div class="list-row" style="padding-left:0;padding-right:0">
+      <div><b>${money(p.amount)}</b><br><span class="muted" style="font-size:11.5px">${p.method}${p.ref ? ' · ' + p.ref : ''}</span></div>
+      <div class="r"><span class="muted" style="font-size:11.5px">${p.at}</span></div>
+    </div>`).join('')}` : '');
+}
+
+/* boot: try the panel API once, then hand over */
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => API.boot());
+} else {
+  API.boot();
+}
+
+</script>
+</body>
+</html>
